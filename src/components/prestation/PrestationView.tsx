@@ -13,7 +13,11 @@ import { generalGuides, guides } from "@/lib/guides-data";
 import type { Prestation } from "@/lib/prestations-data";
 
 export function PrestationView({ p }: { p: Prestation }) {
-  const guide = guides.find((g) => g.prestation === p.slug || g.alsoFor?.includes(p.slug));
+  // Guides liés : d'abord celui dédié à la prestation, puis ceux qui la citent.
+  const relatedGuides = guides
+    .filter((g) => g.prestation === p.slug || g.alsoFor?.includes(p.slug))
+    .sort((a, b) => Number(b.prestation === p.slug) - Number(a.prestation === p.slug))
+    .slice(0, 2);
   return (
     <>
       <Header />
@@ -62,12 +66,17 @@ export function PrestationView({ p }: { p: Prestation }) {
               MISI est une entreprise spécialisée dans {p.serviceNoun}. Nous intervenons partout en France, notamment à Paris, en
               Île-de-France, dans l&apos;Yonne (89), l&apos;Aube (10) et le Loiret (45).
             </p>
-            {guide && (
+            {relatedGuides.length > 0 && (
               <p className="mb-5 leading-7 text-white/60">
                 À lire aussi :{" "}
-                <Link href={`/guides/${guide.slug}`} className="text-white underline hover:text-red-light">
-                  {guide.title}
-                </Link>
+                {relatedGuides.map((g, i) => (
+                  <span key={g.slug}>
+                    {i > 0 && " — "}
+                    <Link href={`/guides/${g.slug}`} className="text-white underline hover:text-red-light">
+                      {g.title}
+                    </Link>
+                  </span>
+                ))}
               </p>
             )}
 

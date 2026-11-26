@@ -293,6 +293,178 @@ export const guides: Guide[] = [
     ],
     sources: [],
   },
+  {
+    slug: "exutoires-desenfumage-verification",
+    title: "Exutoires de désenfumage : quelles vérifications et quel entretien ?",
+    titleTag: "Exutoires de désenfumage : vérification et entretien | MISI",
+    description:
+      "Exutoires et ouvrants de désenfumage : à quoi ils servent, à quelle fréquence les vérifier en ERP, en entreprise ou en habitation, et ce qui est contrôlé.",
+    answer:
+      "Au moins une fois par an, avec un essai de fonctionnement. C'est imposé dans les ERP et dans les immeubles d'habitation concernés, et c'est ce que demande l'INRS pour les lieux de travail.",
+    prestation: "desenfumage",
+    sections: [
+      {
+        h2: "À quoi sert un exutoire ?",
+        paragraphs: [
+          "Un exutoire est un ouvrant placé en toiture ou en haut de façade : lanterneau, trappe ou fenêtre haute. En cas d'incendie, il s'ouvre pour évacuer les fumées et la chaleur. Il fonctionne avec une commande, manuelle ou automatique, et avec des amenées d'air en partie basse.",
+          "Le but est de garder l'air respirable le plus longtemps possible pour évacuer les personnes et faciliter l'intervention des pompiers. Selon l'INRS, l'évacuation des fumées doit commencer le plus tôt possible : un désenfumage qui se déclenche trop tard sert peu.",
+        ],
+      },
+      {
+        h2: "Ce que disent les textes",
+        bullets: [
+          "ERP : les installations de sécurité sont vérifiées au moins une fois par an en cours d'exploitation (article MS 73). Si l'établissement a un système de sécurité incendie de catégorie A ou B, ce système est en plus vérifié tous les trois ans par un organisme agréé.",
+          "Immeubles d'habitation : le propriétaire fait vérifier le désenfumage au moins une fois par an, par des organismes ou techniciens compétents, et s'assure que les ouvertures en haut des escaliers fonctionnent (articles 101 et 103 de l'arrêté du 31 janvier 1986).",
+          "Lieux de travail : l'INRS demande des inspections visuelles régulières, une vérification annuelle et des essais au moins annuels, réalisés par des personnes compétentes.",
+          "Dimensionnement sur les lieux de travail : la surface des exutoires doit atteindre au moins 1/100 de la surface du local, et leur surface utile au moins 1/200 (article R4216-14 du Code du travail et article 14 de l'arrêté du 5 août 1992). Les entrepôts classés ICPE ont leurs propres règles, souvent plus exigeantes.",
+        ],
+      },
+      {
+        h2: "Ce qui est contrôlé",
+        bullets: [
+          "Le fonctionnement de chaque élément : commandes, exutoires, ouvrants et réseau qui les relie.",
+          "L'état du matériel, par un contrôle visuel.",
+          "Les amenées d'air : elles ne doivent pas être bouchées, par exemple par du stockage.",
+          "L'adaptation de l'installation aux changements du bâtiment et de l'activité : nouvelles cloisons, nouveaux stockages.",
+          "Pour le désenfumage mécanique : l'étanchéité des conduits et la mesure des vitesses et des débits.",
+        ],
+      },
+      {
+        h2: "Après la vérification",
+        paragraphs: [
+          "Chaque passage donne lieu à un rapport, à classer dans le registre de sécurité. Les anomalies sont listées avec nos préconisations, pour que vous sachiez quoi réparer en priorité.",
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: "INRS, brochure ED 6061, « Désenfumage » (2e édition, 2025)",
+        url: "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6061.pdf",
+      },
+      MS,
+      HABITATION,
+      { label: "Code du travail, article R4216-14", url: "https://code.travail.gouv.fr/code-du-travail/r4216-14" },
+    ],
+  },
+  {
+    slug: "poteau-bache-incendie-prive-controle",
+    title: "Poteau ou bâche incendie privé : qui le contrôle, et tous les combien ?",
+    titleTag: "Poteau et bâche incendie privés : contrôle et fréquence | MISI",
+    description:
+      "Poteaux, bouches et réserves d'eau incendie privés : ce qui est à la charge du propriétaire, la fréquence des contrôles dans l'Yonne et en Seine-et-Marne, et ce qui est mesuré.",
+    answer:
+      "Si le poteau ou la réserve d'eau vous appartient, l'entretien et les contrôles sont à votre charge. La fréquence dépend du règlement de votre département : au plus tous les trois ans dans l'Yonne, au moins tous les deux ans en Seine-et-Marne.",
+    prestation: "hydrants",
+    alsoFor: ["baches"],
+    sections: [
+      {
+        h2: "Un point d'eau incendie, c'est quoi ?",
+        paragraphs: [
+          "C'est un équipement qui alimente en eau les engins des pompiers : poteau, bouche, réserve artificielle comme une bâche souple ou une citerne, ou point d'eau naturel aménagé. Ces points d'eau font partie de la défense extérieure contre l'incendie (DECI), encadrée par le Code général des collectivités territoriales et par un règlement propre à chaque département.",
+        ],
+      },
+      {
+        h2: "Public ou privé : qui paie ?",
+        bullets: [
+          "Les points d'eau publics relèvent du service public de la DECI, en général la commune ou l'intercommunalité.",
+          "Les points d'eau privés relèvent de leur propriétaire : achat, installation, entretien, signalisation et contrôle sont à sa charge (articles 202 et 203 du règlement de l'Yonne).",
+          "La maintenance préventive et les réparations sont aussi à la charge du propriétaire. Elles peuvent être confiées à la collectivité par une convention (article 215).",
+          "Pour une réserve, le premier remplissage et le remplissage après une intervention des pompiers sont à la charge du propriétaire (article 185).",
+        ],
+      },
+      {
+        h2: "Tous les combien ?",
+        bullets: [
+          "Yonne (89) : contrôle technique au plus tous les trois ans. Le compte rendu est envoyé dans les deux mois au maire, au service public de la DECI et au SDIS (articles 218 et 219). Les pompiers font en plus un passage visuel chaque année, sans manœuvrer le poteau (articles 222 et 223).",
+          "Seine-et-Marne (77) : contrôle technique au moins tous les deux ans, par des mesures sur le terrain, en alternance avec les passages des pompiers. Il peut être fait par un prestataire extérieur compétent, et le compte rendu est adressé au maire.",
+          "Ailleurs : la fréquence est fixée par le règlement départemental de DECI, disponible auprès du SDIS ou de la préfecture.",
+        ],
+      },
+      {
+        h2: "Ce qui est contrôlé",
+        bullets: [
+          "Pour un poteau ou une bouche : le débit sous 1 bar, la pression et la présence d'eau.",
+          "Pour une réserve : le volume et l'aménagement du point d'aspiration.",
+          "Pour tous : l'état général, le fonctionnement des appareils et l'accès pour les engins.",
+        ],
+      },
+      {
+        h2: "Ce que nous faisons",
+        paragraphs: [
+          "Nous réalisons l'essai hydraulique des poteaux (débit et pression), la manœuvre et le graissage des organes et le dégagement des accès. Pour les bâches, nous contrôlons le niveau, le volume et l'étanchéité. Vous recevez un rapport avec les mesures, à transmettre selon les règles de votre département.",
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: "SDIS 89, règlement départemental de DECI de l'Yonne (2018)",
+        url: "https://www.sdis89.fr/wp-content/uploads/2023/03/RDECI-version-definitive-04052018-avec-fusion.pdf",
+      },
+      {
+        label: "SDIS 77, guide technique du règlement départemental de DECI (septembre 2026)",
+        url: "https://www.sdis77.fr/wp-content/uploads/2026/09/Guide-technique-du-RDDECI-version-du-4-septembre-2026.pdf",
+      },
+      {
+        label: "Légifrance, Code général des collectivités territoriales, articles R2225-1 et suivants",
+        url: "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070633/LEGISCTA000006149391/",
+      },
+    ],
+  },
+  {
+    slug: "batiment-plusieurs-occupants-copropriete-securite-incendie",
+    title: "Plusieurs entreprises ou une copropriété dans un bâtiment : qui gère la sécurité incendie ?",
+    titleTag: "ERP à plusieurs exploitants, copropriété : qui gère la sécurité ? | MISI",
+    description:
+      "Plusieurs ERP dans un bâtiment, commerce en pied d'immeuble, copropriété : qui est responsable de la sécurité incendie et des vérifications annuelles, selon les textes.",
+    answer:
+      "Cela dépend du bâtiment. Plusieurs ERP regroupés dans un même bâtiment doivent avoir une direction unique, responsable de la sécurité. Dans un immeuble d'habitation, le propriétaire fait vérifier chaque année les équipements communs.",
+    sections: [
+      {
+        h2: "Plusieurs ERP dans un même bâtiment",
+        paragraphs: [
+          "Plusieurs établissements recevant du public peuvent partager un bâtiment, même si chacun, pris seul, ne respecterait pas les règles d'implantation et d'isolement. Ce regroupement n'est autorisé que s'ils sont placés sous une direction unique, responsable auprès des autorités de la sécurité de l'ensemble et de chaque établissement (article R143-21 du Code de la construction et de l'habitation). On parle souvent de responsable unique de sécurité.",
+          "Concrètement, il faut savoir qui commande les vérifications des équipements communs, comme l'alarme, le désenfumage ou l'éclairage de sécurité, et qui tient le registre de sécurité.",
+        ],
+      },
+      {
+        h2: "Les vérifications en ERP (article MS 73)",
+        bullets: [
+          "Avant leur mise en service, les installations fixes sont vérifiées, fonctionnement compris.",
+          "En cours d'exploitation, ces installations et les appareils mobiles, comme les extincteurs, sont vérifiés au moins une fois par an.",
+          "Les systèmes de sécurité incendie de catégories A et B et les sprinkleurs sont en plus vérifiés tous les trois ans par une personne ou un organisme agréé.",
+        ],
+      },
+      {
+        h2: "Immeuble d'habitation et copropriété",
+        bullets: [
+          "Le propriétaire, ou la personne qu'il désigne, fait vérifier au moins une fois par an la détection, le désenfumage, la ventilation, les installations automatiques et les colonnes sèches (article 101 de l'arrêté du 31 janvier 1986).",
+          "Il s'assure du bon fonctionnement des portes coupe-feu, des ferme-portes et des ouvertures en haut des escaliers.",
+          "Les vérifications sont faites par des organismes ou techniciens compétents qu'il choisit. Le registre de sécurité contient les rapports de vérification, d'entretien et de maintenance (article 103).",
+          "En copropriété, c'est en pratique le syndic qui organise ces vérifications pour les parties communes, au nom du syndicat des copropriétaires.",
+        ],
+      },
+      {
+        h2: "Un commerce ou un cabinet en pied d'immeuble",
+        paragraphs: [
+          "Un local qui reçoit du public reste un ERP : son exploitant applique le règlement ERP dans ses propres locaux. Les parties communes de l'immeuble restent suivies par le propriétaire ou le syndic. Chacun a donc ses vérifications à faire.",
+        ],
+      },
+      {
+        h2: "Besoin d'y voir clair ?",
+        paragraphs: [
+          "Ces situations se mélangent souvent, et les règles varient selon la catégorie et l'usage du bâtiment. Nous pouvons faire le point sur place lors d'un devis.",
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: "Légifrance, article R143-21 du Code de la construction et de l'habitation",
+        url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043818981",
+      },
+      MS,
+      HABITATION,
+    ],
+  },
 ];
 
 export function getGuide(slug: string) {
@@ -301,5 +473,10 @@ export function getGuide(slug: string) {
 
 /** Guides utiles quel que soit le service ou la zone. */
 export const generalGuides = guides.filter((g) =>
-  ["obligations-securite-incendie-erp-entreprise-copropriete", "registre-de-securite", "prix-et-deroulement-intervention"].includes(g.slug),
+  [
+    "obligations-securite-incendie-erp-entreprise-copropriete",
+    "batiment-plusieurs-occupants-copropriete-securite-incendie",
+    "registre-de-securite",
+    "prix-et-deroulement-intervention",
+  ].includes(g.slug),
 );
