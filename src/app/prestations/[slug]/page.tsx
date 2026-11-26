@@ -22,7 +22,7 @@ export async function generateMetadata({
   // starter renvoyait toujours "/") — corrige aussi les prestations existantes.
   return buildMetadata({
     title: p.titleTag,
-    description: p.intro,
+    description: p.metaDescription ?? p.intro,
     url: `/prestations/${p.slug}`,
   });
 }

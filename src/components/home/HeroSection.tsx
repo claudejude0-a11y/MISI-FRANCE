@@ -82,11 +82,11 @@ export function HeroSection() {
         <AnimatedHeading
           tag="h1"
           delayIn={120}
-          className="mx-auto max-w-3xl text-5xl leading-tight font-extrabold tracking-tight text-white md:text-6xl"
+          className="mx-auto max-w-3xl text-4xl leading-tight font-extrabold tracking-tight text-white sm:text-5xl md:text-6xl"
         >
-          Votre sécurité incendie,
+          Entreprise de sécurité incendie,
           <br />
-          <em className="text-red not-italic">notre expertise</em>
+          <em className="text-red not-italic">Paris, Île-de-France, Yonne</em>
         </AnimatedHeading>
 
         <Inview

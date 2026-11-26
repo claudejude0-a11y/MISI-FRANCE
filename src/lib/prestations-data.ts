@@ -33,6 +33,8 @@ export type Prestation = {
   heroImage: string;
   heroAlt: string;
   intro: string;
+  /** Texte affiché dans Google, si l'intro ne convient pas (160 caractères environ). */
+  metaDescription?: string;
   h2: string;
   paragraphs: string[];
   gallery: { src: string; alt: string }[];
@@ -114,6 +116,8 @@ export const prestations: Prestation[] = [
     Icon: IconDroplets,
     heroImage: "/images/ria-ingeprotect.jpg",
     heroAlt: "RIA — Dévidoir incendie rouge mural",
+    metaDescription:
+      "Installation, vérification et maintenance de RIA (robinets d'incendie armés) à Paris, en Île-de-France et dans l'Yonne. Rapport à chaque passage. Devis gratuit.",
     intro:
       "Le Robinet d'Incendie Armé (RIA) est un équipement fixe de lutte contre l'incendie raccordé en permanence au réseau d'eau. Il se compose d'un robinet d'arrêt, d'un dévidoir, d'un tuyau semi-rigide et d'une lance.",
     h2: "Qu'est-ce qu'un RIA ?",
@@ -413,6 +417,8 @@ export const prestations: Prestation[] = [
     Icon: IconServer,
     heroImage: "/images/reflex-o-feu.jpg",
     heroAlt: "Cylindre Réflex O Feu et armoire électrique protégée",
+    metaDescription:
+      "Réflex O Feu : installation et maintenance de l'extinction automatique pour armoires électriques. Paris, Île-de-France, Yonne et partout en France. Devis gratuit.",
     intro:
       "Réflex O Feu (ROF) est un système autonome de détection et d'extinction dédié aux armoires électriques industrielles. Nous l'installons et en assurons la maintenance, avec une extinction ciblée au plus près des composants à risque, en moins de 3 secondes et sans résidu.",
     h2: "Qu'est-ce que Réflex O Feu ?",
