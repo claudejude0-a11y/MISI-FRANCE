@@ -9,9 +9,9 @@ import {
 import { HomeView } from "@/views/home";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Entreprise de sécurité incendie en France : Paris, Île-de-France, Yonne | MISI",
+  title: "Entreprise de sécurité incendie Yonne, Seine-et-Marne, Paris | MISI",
   description:
-    "Entreprise de sécurité incendie : vente et pose d'extincteurs, maintenance RIA, BAES, désenfumage. Paris, Île-de-France, Yonne et partout en France. Devis gratuit.",
+    "Entreprise de sécurité incendie : vente et pose d'extincteurs, RIA, BAES, désenfumage. Yonne, Seine-et-Marne, Île-de-France et toute la France. Devis gratuit.",
   url: "/",
 });
 

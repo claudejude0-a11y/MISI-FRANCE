@@ -86,7 +86,7 @@ export function HeroSection() {
         >
           Entreprise de sécurité incendie,
           <br />
-          <em className="text-red not-italic">Paris, Île-de-France, Yonne</em>
+          <em className="text-red not-italic">Yonne, Seine-et-Marne, Île-de-France</em>
         </AnimatedHeading>
 
         <Inview
