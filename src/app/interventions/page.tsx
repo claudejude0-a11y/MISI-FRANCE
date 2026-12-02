@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 import { Eyebrow } from "@/components/common/Eyebrow";
+import { InterventionSentence } from "@/components/common/InterventionSentence";
 import { FooterMini } from "@/components/site/FooterMini";
 import { Header } from "@/components/site/Header";
 import {
   interventionGroups,
   interventionsCityCount,
   interventionsCount,
-  typesLabel,
   type InterventionGroup,
 } from "@/lib/interventions-data";
 import { generateMetadata as buildMetadata } from "@/utils/seo/generate-page-metadata";
@@ -17,7 +17,7 @@ import { getBreadcrumbStructuredData } from "@/utils/seo/structured-data";
 export const metadata: Metadata = buildMetadata({
   title: "Nos interventions sécurité incendie : Yonne, Seine-et-Marne, Île-de-France | MISI",
   description:
-    "Les villes où MISI est intervenue en 2026 : vérification préventive d'extincteurs, BAES, RIA, poteaux incendie, CATI et désenfumage. Yonne, Seine-et-Marne, Île-de-France et ailleurs.",
+    "Les villes où MISI est intervenue en 2026 : vérification d'extincteurs, BAES, RIA, poteaux incendie, alarmes type 4, CATI et désenfumage, de l'Yonne à l'Île-de-France.",
   url: "/interventions",
 });
 
@@ -31,7 +31,7 @@ const sections: { titre: string; groupes: InterventionGroup[] }[] = [
   },
   { titre: "Île-de-France", groupes: interventionGroups.filter((g) => ileDeFrance.includes(g.code)) },
   {
-    titre: "Dans le reste de la France",
+    titre: "Partout en France",
     groupes: interventionGroups.filter((g) => !proches.includes(g.code) && !ileDeFrance.includes(g.code)),
   },
 ];
@@ -50,14 +50,12 @@ export default function InterventionsPage() {
         <div className="relative overflow-hidden border-b border-white/8 pt-[140px] pb-16">
           <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_60%_80%_at_0%_50%,rgba(230,48,48,0.1)_0%,transparent_60%)]" />
           <div className="relative mx-auto max-w-[880px] px-8">
-            <Eyebrow className="mb-6">Nos interventions</Eyebrow>
-            <h1 className="text-4xl font-extrabold tracking-tight text-white md:text-5xl">
-              Où nous intervenons : Yonne, Seine-et-Marne, Île-de-France et partout en France
-            </h1>
+            <Eyebrow className="mb-6">Références</Eyebrow>
+            <h1 className="text-4xl font-extrabold tracking-tight text-white md:text-5xl">Nos interventions</h1>
             <p className="mt-5 text-lg text-white/70">
-              En 2026, nos techniciens ont réalisé {interventionsCount} vérifications préventives dans {interventionsCityCount} villes,
-              réparties dans {`${interventionGroups.length} départements`}. Pour la confidentialité de nos clients, nous n&apos;indiquons ni
-              leur nom ni leur adresse.
+              Les villes où les techniciens MISI sont intervenus en 2026, et ce qu&apos;ils y ont réalisé :{" "}
+              {`${interventionsCount} vérifications préventives dans ${interventionsCityCount} villes`}, de l&apos;Yonne à
+              l&apos;Île-de-France et partout en France.
             </p>
           </div>
         </div>
@@ -66,16 +64,17 @@ export default function InterventionsPage() {
           <section key={s.titre} className="border-b border-white/8 py-14">
             <div className="mx-auto max-w-[880px] px-8">
               <h2 className="mb-6 text-2xl font-bold text-white">{s.titre}</h2>
-              <div className="grid gap-4 md:grid-cols-2">
+              <div className="flex flex-col gap-4">
                 {s.groupes.map((g) => (
                   <div key={g.code} className="rounded-2xl border border-white/8 bg-surface p-6">
-                    <h3 className="mb-3 text-base font-semibold text-white">
-                      {g.departement} ({g.code})
-                    </h3>
-                    <ul className="flex flex-col gap-2 text-sm">
+                    <h3 className="mb-4 text-lg font-semibold text-white">{`${g.departement} (${g.code})`}</h3>
+                    <ul className="grid gap-x-8 gap-y-4 sm:grid-cols-2">
                       {g.cities.map((c) => (
-                        <li key={c.ville} className="text-white/60">
-                          <span className="font-semibold text-white">{c.ville}</span> : {typesLabel(c.types)}
+                        <li key={c.ville} className="border-l-2 border-red/40 pl-3">
+                          <p className="font-semibold text-white">{c.ville}</p>
+                          <p className="mt-1 text-sm leading-6 text-white/60">
+                            <InterventionSentence types={c.types} />
+                          </p>
                         </li>
                       ))}
                     </ul>
@@ -88,10 +87,10 @@ export default function InterventionsPage() {
 
         <section className="py-14">
           <div className="mx-auto max-w-[880px] px-8">
-            <h2 className="mb-3 text-2xl font-bold text-white">Votre ville n&apos;est pas dans la liste ?</h2>
+            <h2 className="mb-3 text-2xl font-bold text-white">Une intervention près de chez vous ?</h2>
             <p className="mb-6 leading-7 text-white/60">
               Nous intervenons partout en France. Chaque passage donne lieu à un rapport d&apos;intervention pour votre registre de
-              sécurité. Le devis est gratuit.
+              sécurité, et le devis est gratuit.
             </p>
             <Link
               href="/#devis"
