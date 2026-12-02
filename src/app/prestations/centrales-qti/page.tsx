@@ -6,6 +6,7 @@ import { Eyebrow } from "@/components/common/Eyebrow";
 import { RevealItem } from "@/components/common/RevealItem";
 import { ZoomImage } from "@/components/common/ZoomImage";
 import { IconArrowRight } from "@/components/icons";
+import { PrestationCta } from "@/components/prestation/PrestationCta";
 import { PrestationHeroPhoto } from "@/components/prestation/PrestationHeroPhoto";
 import { FooterMini } from "@/components/site/FooterMini";
 import { Header } from "@/components/site/Header";
@@ -13,9 +14,9 @@ import { generateMetadata as buildMetadata } from "@/utils/seo/generate-page-met
 import { getBreadcrumbStructuredData, getServiceStructuredData } from "@/utils/seo/structured-data";
 
 export const metadata: Metadata = buildMetadata({
-  title: "CATI — Centrale d'alarme incendie, Paris, Île-de-France, Yonne | MISI",
+  title: "CATI, centrale d'alarme incendie — Yonne, Île-de-France",
   description:
-    "Pilotez l'ensemble de la sécurité de votre bâtiment depuis un seul point avec la CATI — supervision temps réel de vos alarmes et équipements incendie.",
+    "CATI radio : installation, programmation et vérification des détecteurs, déclencheurs et sirènes, piles et batteries. Yonne, Île-de-France.",
   url: "/prestations/centrales-qti",
 });
 
@@ -140,6 +141,7 @@ export default function CatiPage() {
                 </RevealItem>
               ))}
             </div>
+            <PrestationCta title="Un projet de CATI ou une vérification à prévoir ?" />
           </div>
 
           <aside className="flex flex-col gap-4">

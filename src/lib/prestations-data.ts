@@ -18,6 +18,16 @@ import {
 
 export type PrestationListItem = { text: string };
 
+/** Section de contenu facultative, affichée après l'introduction de la page. */
+export type PrestationSection = {
+  h2: string;
+  paragraphs?: string[];
+  bullets?: string[];
+  table?: { head: string[]; rows: string[][] };
+  /** Texte affiché sous le tableau. */
+  note?: string;
+};
+
 export type Prestation = {
   slug: string;
   title: string;
@@ -37,6 +47,7 @@ export type Prestation = {
   metaDescription?: string;
   h2: string;
   paragraphs: string[];
+  sections?: PrestationSection[];
   gallery: { src: string; alt: string }[];
   regleTitle: string;
   regleText: string;
@@ -53,7 +64,9 @@ export const prestations: Prestation[] = [
     title: "Extincteurs",
     h1: "Vente, installation et vérification d'extincteurs",
     serviceNoun: "la vente, l'installation, la vérification et la maintenance d'extincteurs",
-    titleTag: "Vente et vérification d'extincteurs — Paris, Île-de-France, Yonne | MISI",
+    titleTag: "Vente et vérification d'extincteurs — Yonne, Île-de-France",
+    metaDescription:
+      "Vente, pose et vérification annuelle d'extincteurs, recharge à 5 et 15 ans, révision à 10 ans. Yonne, Seine-et-Marne, Île-de-France. Devis gratuit.",
     label: "Premier secours",
     breadcrumbLabel: "Extincteurs",
     badgeText: "Vente, installation & maintenance",
@@ -61,11 +74,56 @@ export const prestations: Prestation[] = [
     heroImage: "/images/extincteurs.jpg",
     heroAlt: "Extincteurs de sécurité incendie",
     intro:
-      "Vente et installation d'extincteurs portatifs et sur roues, vérification annuelle, recharge et maintenance approfondie à 5 et 15 ans, selon les normes en vigueur. Devis gratuit.",
+      "Vente et installation d'extincteurs portatifs et sur roues, vérification annuelle, recharge à 5 et 15 ans et révision à 10 ans selon le type d'appareil. Devis gratuit.",
     h2: "Qu'est-ce qu'un extincteur ?",
     paragraphs: [
       "L'extincteur est le premier moyen de lutte contre l'incendie à la disposition de toute personne présente sur un site. Portatif ou sur roues, il permet d'intervenir immédiatement dès les premières secondes d'un départ de feu, avant que celui-ci ne se propage.",
       "Il en existe plusieurs types selon l'agent extincteur utilisé : eau pulvérisée, eau avec additif, CO₂, poudre ABC, poudre BC, ou agents spéciaux pour feux de classe F (huiles et graisses de cuisson). Le choix dépend des classes de feu présentes dans l'établissement : classe A (solides), classe B (liquides), classe C (gaz), classe D (métaux), classe F (huiles de cuisson). Un extincteur CO₂ ou poudre ne remplace pas un extincteur eau sur un feu de classe A, et un extincteur eau est contre-indiqué sur un feu électrique.",
+    ],
+    sections: [
+      {
+        h2: "Vente et installation : comment nous procédons",
+        bullets: [
+          "Visite de votre site : nous relevons les risques de chaque local et nous repérons l'emplacement de chaque appareil sur votre plan.",
+          "Devis détaillé, accompagné si vous le souhaitez d'un contrat de maintenance.",
+          "Pose des extincteurs et de leur signalétique.",
+          "Remise d'un rapport d'installation et d'un plan d'implantation des appareils.",
+        ],
+      },
+      {
+        h2: "La vérification annuelle, étape par étape",
+        paragraphs: [
+          "Chaque extincteur est vérifié au moins une fois par an, quel que soit son type. Voici ce que fait notre technicien sur chaque appareil :",
+        ],
+        bullets: [
+          "Scellé et goupille de sécurité : présents et intacts.",
+          "État extérieur : corrosion, chocs, déformations du corps.",
+          "Extincteur CO₂ : pesée ; au-delà de 10 % de perte, l'appareil est rechargé.",
+          "Tuyau, lance ou diffuseur, et consignes d'utilisation lisibles.",
+          "Tête de commande, joints et rondelles ; la membrane est remplacée à chaque visite.",
+          "Appareil à pression auxiliaire : ouverture, contrôle intérieur, poudre vérifiée (elle ne doit pas former de mottes) et cartouche de gaz pesée, remplacée au-delà de 10 % de perte.",
+          "Appareil à pression permanente : contrôle du manomètre.",
+          "Pose d'un nouveau scellé et d'une étiquette de maintenance datée.",
+        ],
+      },
+      {
+        h2: "Recharge, révision et durée de vie selon le type",
+        table: {
+          head: ["Type d'extincteur", "Visite", "Opérations périodiques", "Durée de vie"],
+          rows: [
+            ["Eau avec additif", "Tous les ans", "Recharge à 5 et 15 ans, révision en atelier à 10 ans", "20 ans"],
+            ["Poudre", "Tous les ans", "Contrôle intérieur lors de la visite (pression auxiliaire)", "20 ans"],
+            ["CO₂", "Tous les ans", "Pesée à chaque visite, pas de recharge à 5 ans", "Non fixée"],
+          ],
+        },
+        note: "Après une utilisation, même partielle, l'extincteur est rechargé ou remplacé sans attendre. Arrivé en fin de vie, il est remplacé par un appareil neuf.",
+      },
+      {
+        h2: "Après notre passage",
+        paragraphs: [
+          "Vous recevez un rapport d'intervention qui liste chaque appareil, son emplacement, son état et les actions réalisées. Il se joint au registre de sécurité et vous sert lors d'un contrôle ou d'une visite de la commission de sécurité.",
+        ],
+      },
     ],
     gallery: [
       { src: "/images/extincteurs.jpg", alt: "Extincteur poudre ABC 6kg" },
@@ -79,9 +137,9 @@ export const prestations: Prestation[] = [
     list: [
       { text: "Vente — extincteurs adaptés aux risques de votre établissement, prix sur devis" },
       { text: "Installation — pose et fixation de vos extincteurs, avec conseil sur leur emplacement" },
-      { text: "Vérification annuelle — contrôle visuel, pression, accessibilité, signalisation, date de péremption" },
+      { text: "Vérification annuelle — scellés, état extérieur, pesée des CO₂, pression, consignes, étiquette de maintenance" },
       { text: "Recharge — après utilisation ou en fin de vie de l'agent extincteur" },
-      { text: "Maintenance approfondie à 5 et 15 ans — démontage, remplacement des joints et des pièces d'usure" },
+      { text: "Recharge à 5 et 15 ans et révision en atelier à 10 ans pour les extincteurs à eau avec additif" },
       { text: "Remplacement — fourniture et pose de nouveaux appareils conformes" },
       { text: "Implantation & signalétique — conseil sur le positionnement optimal et pose des panneaux" },
       { text: "Rapport d'intervention — remis à chaque passage pour mise à jour du registre de sécurité" },
@@ -92,7 +150,7 @@ export const prestations: Prestation[] = [
       "Installation et pose",
       "Vérification annuelle",
       "Recharge après utilisation",
-      "Maintenance approfondie à 5 et 15 ans",
+      "Recharge à 5 et 15 ans, révision à 10 ans",
       "Remplacement d'appareils",
       "Conseil en implantation",
       "Mise à jour registre",
@@ -109,15 +167,15 @@ export const prestations: Prestation[] = [
     title: "RIA — Robinets d'Incendie Armés",
     h1: "Installation et entretien des RIA incendie",
     serviceNoun: "l'installation et l'entretien des RIA (robinets d'incendie armés)",
-    titleTag: "RIA — Robinets d'Incendie Armés, Paris, Île-de-France, Yonne | MISI",
+    titleTag: "RIA, robinets d'incendie armés — Yonne, Île-de-France | MISI",
+    metaDescription:
+      "Vérification des RIA selon la NF EN 671-3 : contrôles trimestriels, essai annuel de pression, joints à 5 ans, surpresseur. Yonne, Île-de-France.",
     label: "Eau sous pression",
     breadcrumbLabel: "RIA — Robinets d'Incendie Armés",
     badgeText: "Installation & entretien",
     Icon: IconDroplets,
     heroImage: "/images/ria-ingeprotect.jpg",
     heroAlt: "RIA — Dévidoir incendie rouge mural",
-    metaDescription:
-      "Installation, vérification et maintenance de RIA (robinets d'incendie armés) à Paris, en Île-de-France et dans l'Yonne. Rapport à chaque passage. Devis gratuit.",
     intro:
       "Le Robinet d'Incendie Armé (RIA) est un équipement fixe de lutte contre l'incendie raccordé en permanence au réseau d'eau. Il se compose d'un robinet d'arrêt, d'un dévidoir, d'un tuyau semi-rigide et d'une lance.",
     h2: "Qu'est-ce qu'un RIA ?",
@@ -165,7 +223,9 @@ export const prestations: Prestation[] = [
     title: "BAES — Blocs d'éclairage de sécurité",
     h1: "Vérification et remplacement des BAES",
     serviceNoun: "la vérification et le remplacement des BAES (blocs d'éclairage de sécurité)",
-    titleTag: "BAES — Éclairage de sécurité, Paris, Île-de-France, Yonne | MISI",
+    titleTag: "BAES, éclairage de sécurité — Yonne, Île-de-France | MISI",
+    metaDescription:
+      "Vérification annuelle des BAES : coupure secteur, autonomie d'une heure, batteries, pictogrammes, registre. Yonne, Seine-et-Marne, Île-de-France.",
     label: "Éclairage de sécurité",
     breadcrumbLabel: "BAES — Blocs d'éclairage de sécurité",
     badgeText: "Vérification & remplacement",
@@ -216,7 +276,9 @@ export const prestations: Prestation[] = [
     title: "Poteaux incendie",
     h1: "Contrôle des poteaux incendie",
     serviceNoun: "le contrôle et l'essai hydraulique des poteaux incendie",
-    titleTag: "Poteaux incendie — Paris, Île-de-France, Yonne | MISI",
+    titleTag: "Contrôle des poteaux incendie — Yonne, Île-de-France | MISI",
+    metaDescription:
+      "Contrôle des poteaux incendie privés : pression statique, débit à 1 bar, étanchéité, graissage, rapport. Yonne, Seine-et-Marne, Île-de-France.",
     label: "DECI",
     breadcrumbLabel: "Poteaux incendie",
     badgeText: "Contrôle & essai hydraulique",
@@ -264,7 +326,9 @@ export const prestations: Prestation[] = [
     title: "Bâches incendie",
     h1: "Inspection et contrôle des bâches incendie",
     serviceNoun: "l'inspection et le contrôle des bâches incendie",
-    titleTag: "Bâches incendie — Paris, Île-de-France, Yonne | MISI",
+    titleTag: "Contrôle des bâches incendie — Yonne, Île-de-France | MISI",
+    metaDescription:
+      "Inspection des bâches et réserves d'eau incendie : accès des secours, niveau, étanchéité, vannes et raccords. Yonne, Île-de-France. Devis gratuit.",
     label: "Réserve d'eau",
     breadcrumbLabel: "Bâches incendie",
     badgeText: "Inspection & contrôle",
@@ -313,7 +377,9 @@ export const prestations: Prestation[] = [
     title: "Portes coupe-feu (PCF)",
     h1: "Installation et maintenance de portes coupe-feu",
     serviceNoun: "l'installation et la maintenance de portes coupe-feu",
-    titleTag: "Portes coupe-feu (PCF) — Paris, Île-de-France, Yonne | MISI",
+    titleTag: "Portes coupe-feu : maintenance — Yonne, Île-de-France | MISI",
+    metaDescription:
+      "Maintenance des portes coupe-feu battantes et coulissantes : ferme-porte, joints, déclencheurs, vitesse de fermeture. Yonne, Île-de-France.",
     label: "Compartimentage",
     breadcrumbLabel: "Portes coupe-feu (PCF)",
     badgeText: "Installation & maintenance",
@@ -364,7 +430,9 @@ export const prestations: Prestation[] = [
     title: "Désenfumage",
     h1: "Vérification et entretien du désenfumage",
     serviceNoun: "la vérification et l'entretien des installations de désenfumage",
-    titleTag: "Entretien et maintenance du désenfumage — Paris, Île-de-France, Yonne | MISI",
+    titleTag: "Maintenance du désenfumage — Yonne, Île-de-France | MISI",
+    metaDescription:
+      "Vérification annuelle du désenfumage et des exutoires : commandes mécaniques, pneumatiques et électriques. Yonne, Seine-et-Marne, Île-de-France.",
     label: "Désenfumage",
     breadcrumbLabel: "Désenfumage",
     badgeText: "Vérification & entretien",
@@ -414,15 +482,15 @@ export const prestations: Prestation[] = [
     title: "Réflex O Feu — Extinction pour armoires électriques",
     h1: "Réflex O Feu — Extinction pour armoires électriques",
     serviceNoun: "la détection et l'extinction automatique pour armoires électriques",
-    titleTag: "Réflex O Feu — Armoires électriques, Paris, Île-de-France, Yonne | MISI",
+    titleTag: "Réflex O Feu, armoires électriques — Yonne, Île-de-France",
+    metaDescription:
+      "Réflex O Feu : extinction automatique des armoires électriques. Installation, contrôle de la bouteille et du report d'alarme. Yonne, Île-de-France.",
     label: "Armoires électriques",
     breadcrumbLabel: "Réflex O Feu",
     badgeText: "Détection & extinction automatique",
     Icon: IconServer,
     heroImage: "/images/reflex-o-feu.jpg",
     heroAlt: "Cylindre Réflex O Feu et armoire électrique protégée",
-    metaDescription:
-      "Réflex O Feu : installation et maintenance de l'extinction automatique pour armoires électriques. Paris, Île-de-France, Yonne et partout en France. Devis gratuit.",
     intro:
       "Réflex O Feu (ROF) est un système autonome de détection et d'extinction dédié aux armoires électriques industrielles. Nous l'installons et en assurons la maintenance, avec une extinction ciblée au plus près des composants à risque, en moins de 3 secondes et sans résidu.",
     h2: "Qu'est-ce que Réflex O Feu ?",

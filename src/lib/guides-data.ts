@@ -242,19 +242,52 @@ export const guides: Guide[] = [
   {
     slug: "plan-evacuation-obligatoire",
     title: "Un plan d'évacuation est-il obligatoire ?",
-    titleTag: "Plan d'évacuation obligatoire ? ERP, entreprise, copropriété | MISI",
+    titleTag: "Plan d'évacuation obligatoire ? ERP, entreprises | MISI",
     description:
-      "Plan d'évacuation et consignes : ce qui est demandé dans les ERP, les entreprises et les immeubles d'habitation, et la différence avec le plan d'intervention.",
+      "Consigne incendie, plan d'évacuation, plan d'intervention : ce qu'exigent le Code du travail, le règlement ERP et l'habitation, et ce qu'ils contiennent.",
     answer:
-      "Oui, sous une forme qui dépend du bâtiment : consignes et instructions d'évacuation sur les lieux de travail, plan d'intervention à l'entrée dans les ERP, plans et consignes dans les halls d'immeuble.",
+      "Oui, sous une forme qui dépend du bâtiment : consigne de sécurité incendie ou instructions d'évacuation sur les lieux de travail, plan d'intervention à chaque entrée dans les ERP, consignes et plans dans les halls des immeubles d'habitation.",
     prestation: "plans-signaletique",
     sections: [
       {
         h2: "Selon votre bâtiment",
         bullets: [
-          "Lieu de travail : une consigne de sécurité incendie est établie et affichée de manière très apparente dans les établissements concernés (article R4227-37). Dans les autres, des instructions assurent l'évacuation des personnes.",
-          "ERP : un plan schématique, sous forme de pancarte inaltérable, est installé à chaque entrée du bâtiment pour les sapeurs-pompiers (article MS 41).",
+          "Lieu de travail de plus de 50 personnes, ou où l'on manipule des matières inflammables : une consigne de sécurité incendie est établie et affichée de manière très apparente, dans chaque local de plus de cinq personnes, sinon dans chaque local ou dans le dégagement qui dessert un groupe de locaux (articles R4227-34 et R4227-37).",
+          "Autres lieux de travail : des instructions sont établies pour assurer l'évacuation des personnes présentes (article R4227-37).",
+          "ERP : un plan schématique, sous forme de pancarte inaltérable, est installé à chaque entrée de bâtiment pour faciliter l'intervention des sapeurs-pompiers (article MS 41).",
           "Habitation : les consignes et plans sont affichés dans les halls d'entrée (article 100 de l'arrêté de 1986).",
+        ],
+      },
+      {
+        h2: "Ce que doit indiquer la consigne de sécurité incendie",
+        paragraphs: ["Sur un lieu de travail, l'article R4227-38 fixe le contenu de la consigne. Elle indique :"],
+        bullets: [
+          "le matériel d'extinction et de secours présent dans le local ou à ses abords, et les personnes chargées de le mettre en action ;",
+          "pour chaque local, les personnes chargées de diriger l'évacuation des travailleurs et, le cas échéant, du public ;",
+          "les mesures prévues pour les personnes handicapées, notamment le nombre et l'emplacement des espaces d'attente sécurisés ;",
+          "les moyens d'alerte et les personnes chargées d'appeler les sapeurs-pompiers dès le début d'un incendie ;",
+          "l'adresse et le numéro d'appel du service de secours, en caractères apparents ;",
+          "le devoir, pour toute personne qui aperçoit un début d'incendie, de donner l'alarme et d'utiliser les moyens de premier secours sans attendre.",
+        ],
+      },
+      {
+        h2: "Ce que montre le plan d'intervention d'un ERP",
+        paragraphs: [
+          "L'article MS 41 renvoie à la norme NF S 60-303 sur les plans et consignes de protection contre l'incendie. Le plan représente au minimum le sous-sol, le rez-de-chaussée et chaque étage, ou l'étage courant.",
+        ],
+        bullets: [
+          "les dégagements, les espaces d'attente sécurisés et les cloisonnements principaux ;",
+          "les locaux techniques et les locaux à risques particuliers ;",
+          "les dispositifs et commandes de sécurité ;",
+          "les organes de coupure des fluides et des sources d'énergie ;",
+          "les moyens d'extinction fixes et d'alarme.",
+        ],
+      },
+      {
+        h2: "Ce que contient un plan d'évacuation lisible",
+        paragraphs: [
+          "Le plan d'évacuation s'adresse aux occupants. Les normes NF X 08-070 et ISO 23601 en précisent la présentation : un repère « Vous êtes ici » à l'endroit exact où le plan est affiché, un plan orienté dans le sens de lecture, les cheminements vers les sorties, l'emplacement des extincteurs et des déclencheurs manuels d'alarme, et des pictogrammes conformes à la norme ISO 7010.",
+          "Un plan d'évacuation n'a de valeur que s'il correspond aux locaux. Après un réaménagement, un cloisonnement ou le déplacement d'un équipement, il doit être mis à jour.",
         ],
       },
       {
@@ -263,13 +296,28 @@ export const guides: Guide[] = [
           "Le plan d'évacuation guide les occupants vers la sortie. Le plan d'intervention aide les secours à repérer le bâtiment, ses dégagements, ses locaux à risques et ses organes de coupure.",
         ],
       },
+      {
+        h2: "Les exercices d'évacuation",
+        paragraphs: [
+          "Sur un lieu de travail, la consigne prévoit des essais et visites du matériel, et des exercices au cours desquels les salariés apprennent à reconnaître le signal d'alarme, à rejoindre les espaces d'attente sécurisés et à se servir des moyens de premier secours. Ces exercices ont lieu au moins tous les six mois. Leur date et leurs observations sont notées dans un registre tenu à la disposition de l'inspection du travail (article R4227-39).",
+        ],
+      },
+      {
+        h2: "Ce que fait MISI",
+        paragraphs: [
+          "Nous relevons vos locaux, concevons vos plans d'évacuation, plans d'intervention et consignes, les imprimons sur un support durable et les posons. Nous les mettons à jour quand vos locaux ou vos équipements changent.",
+        ],
+      },
     ],
     sources: [
       {
         label: "Légifrance, article MS 41 du règlement de sécurité ERP",
         url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000021231064",
       },
+      { label: "Code du travail, article R4227-34", url: "https://code.travail.gouv.fr/code-du-travail/r4227-34" },
       { label: "Code du travail, article R4227-37", url: "https://code.travail.gouv.fr/code-du-travail/r4227-37" },
+      { label: "Code du travail, article R4227-38", url: "https://code.travail.gouv.fr/code-du-travail/r4227-38" },
+      { label: "Code du travail, article R4227-39", url: "https://code.travail.gouv.fr/code-du-travail/r4227-39" },
       HABITATION,
     ],
   },

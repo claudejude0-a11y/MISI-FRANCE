@@ -6,6 +6,7 @@ import { Eyebrow } from "@/components/common/Eyebrow";
 import { RevealItem } from "@/components/common/RevealItem";
 import { ZoomImage } from "@/components/common/ZoomImage";
 import { IconArrowRight } from "@/components/icons";
+import { PrestationCta } from "@/components/prestation/PrestationCta";
 import { PrestationHeroPhoto } from "@/components/prestation/PrestationHeroPhoto";
 import { FooterMini } from "@/components/site/FooterMini";
 import { Header } from "@/components/site/Header";
@@ -66,6 +67,51 @@ export function PrestationView({ p }: { p: Prestation }) {
               MISI est une entreprise spécialisée dans {p.serviceNoun}. Nous intervenons partout en France, notamment à Paris, en
               Île-de-France, dans l&apos;Yonne (89), l&apos;Aube (10) et le Loiret (45).
             </p>
+            <PrestationCta title={`Besoin d'un devis : ${p.title.toLowerCase()} ?`} />
+            {p.sections?.map((s) => (
+              <section key={s.h2} className="mt-10">
+                <h2 className="mb-4 text-2xl font-bold text-white">{s.h2}</h2>
+                {s.paragraphs?.map((para, i) => (
+                  <p key={i} className="mb-4 leading-7 text-white/60">
+                    {para}
+                  </p>
+                ))}
+                {s.bullets && (
+                  <ul className="mb-4 flex list-disc flex-col gap-2 pl-5 text-white/60 marker:text-red">
+                    {s.bullets.map((b) => (
+                      <li key={b} className="leading-7">{b}</li>
+                    ))}
+                  </ul>
+                )}
+                {s.table && (
+                  <div className="mb-4 overflow-x-auto rounded-xl border border-white/8">
+                    <table className="w-full min-w-[520px] text-left text-sm">
+                      <thead className="bg-surface-2 text-white">
+                        <tr>
+                          {s.table.head.map((h) => (
+                            <th key={h} scope="col" className="px-4 py-3 font-semibold">{h}</th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {s.table.rows.map((row) => (
+                          <tr key={row[0]} className="border-t border-white/8">
+                            {row.map((cell, i) =>
+                              i === 0 ? (
+                                <th key={i} scope="row" className="px-4 py-3 font-medium text-white">{cell}</th>
+                              ) : (
+                                <td key={i} className="px-4 py-3 text-white/60">{cell}</td>
+                              ),
+                            )}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
+                {s.note && <p className="mb-4 leading-7 text-white/60">{s.note}</p>}
+              </section>
+            ))}
             {relatedGuides.length > 0 && (
               <p className="mb-5 leading-7 text-white/60">
                 À lire aussi :{" "}
@@ -110,6 +156,7 @@ export function PrestationView({ p }: { p: Prestation }) {
                 </Inview>
               ))}
             </div>
+            <PrestationCta title="Un devis, une question ? Parlons-en." />
           </div>
 
           <aside className="flex flex-col gap-4">

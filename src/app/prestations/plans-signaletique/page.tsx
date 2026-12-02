@@ -5,6 +5,7 @@ import { Eyebrow } from "@/components/common/Eyebrow";
 import { RevealItem } from "@/components/common/RevealItem";
 import { ZoomImage } from "@/components/common/ZoomImage";
 import { IconArrowRight, IconMapPin } from "@/components/icons";
+import { PrestationCta } from "@/components/prestation/PrestationCta";
 import { PrestationHeroPhoto } from "@/components/prestation/PrestationHeroPhoto";
 import { FooterMini } from "@/components/site/FooterMini";
 import { Header } from "@/components/site/Header";
@@ -12,9 +13,9 @@ import { generateMetadata as buildMetadata } from "@/utils/seo/generate-page-met
 import { getBreadcrumbStructuredData, getServiceStructuredData } from "@/utils/seo/structured-data";
 
 export const metadata = buildMetadata({
-  title: "Plans d'évacuation & signalétique — Paris, Île-de-France, Yonne | MISI",
+  title: "Plans d'évacuation et signalétique — Yonne, Île-de-France",
   description:
-    "MISI conçoit, imprime et pose vos plans d'évacuation, plans d'intervention, plans de chambre, consignes de sécurité et votre signalétique incendie — conformes NF X08-070 et NF EN ISO 7010.",
+    "Plans d'évacuation et d'intervention, consignes et signalétique incendie, conçus sur relevé et posés. Yonne, Seine-et-Marne, Île-de-France.",
   url: "/prestations/plans-signaletique",
 });
 
@@ -267,6 +268,7 @@ export default function PlansSignaletiquePage() {
             {/* ÉTABLISSEMENTS CONCERNÉS */}
             <h3 className="mt-9 mb-3.5 text-lg font-semibold text-white">Établissements concernés</h3>
             <SimpleList items={plansConcernes} />
+            <PrestationCta title="Des plans ou une signalétique à mettre à jour ?" />
           </div>
 
           <aside className="flex flex-col gap-4">

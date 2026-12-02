@@ -6,6 +6,7 @@ import { Eyebrow } from "@/components/common/Eyebrow";
 import { RevealItem } from "@/components/common/RevealItem";
 import { ZoomImage } from "@/components/common/ZoomImage";
 import { IconArrowRight, IconClipboardList } from "@/components/icons";
+import { PrestationCta } from "@/components/prestation/PrestationCta";
 import { PrestationHeroPhoto } from "@/components/prestation/PrestationHeroPhoto";
 import { FooterMini } from "@/components/site/FooterMini";
 import { Header } from "@/components/site/Header";
@@ -13,9 +14,9 @@ import { generateMetadata as buildMetadata } from "@/utils/seo/generate-page-met
 import { getBreadcrumbStructuredData, getServiceStructuredData } from "@/utils/seo/structured-data";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Alarme Type 4 & PPMS — Paris, Île-de-France, Yonne | MISI",
+  title: "Alarme type 4 et PPMS — Yonne, Île-de-France | MISI",
   description:
-    "MISI installe et maintient l'alarme Type 4 pour l'évacuation incendie et l'alarme PPMS pour le confinement en cas d'attentat, d'intrusion ou de risque majeur.",
+    "Alarme incendie type 4 et alarme PPMS : installation, essais et vérification annuelle pour écoles et ERP. Yonne, Seine-et-Marne, Île-de-France.",
   url: "/prestations/ppms",
 });
 
@@ -230,6 +231,7 @@ export default function PpmsPage() {
 
             <h3 className="mt-9 mb-3.5 text-lg font-semibold text-white">Nos prestations — Alarme PPMS</h3>
             <SimpleList items={ppmsPrestations} />
+            <PrestationCta title="Une alarme type 4 ou PPMS à installer ou à vérifier ?" />
           </div>
 
           <aside className="flex flex-col gap-4">
