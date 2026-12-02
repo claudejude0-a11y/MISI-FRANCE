@@ -104,4 +104,55 @@ h4 {
 }
 
 @layer components {
+  /* Bande qui défile (composant Marquee) */
+  .misi-marquee {
+    min-width: 0;
+    flex: 1;
+    overflow: hidden;
+    mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+  }
+  .misi-marquee-track {
+    display: flex;
+    width: max-content;
+    animation: misi-marquee var(--misi-marquee-duration, 40s) linear infinite;
+  }
+  .misi-marquee-reverse {
+    animation-direction: reverse;
+  }
+  .misi-marquee:hover .misi-marquee-track,
+  .misi-marquee:focus-within .misi-marquee-track {
+    animation-play-state: paused;
+  }
+  .misi-marquee-list {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 2rem;
+    padding-right: 2rem;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .misi-marquee {
+      mask-image: none;
+    }
+    .misi-marquee-track {
+      width: auto;
+      animation: none;
+    }
+    .misi-marquee-list {
+      flex-wrap: wrap;
+      row-gap: 0.5rem;
+    }
+    .misi-marquee-list[aria-hidden="true"] {
+      display: none;
+    }
+  }
+}
+
+@keyframes misi-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
 }
