@@ -364,7 +364,7 @@ export const prestations: Prestation[] = [
     title: "Désenfumage",
     h1: "Vérification et entretien du désenfumage",
     serviceNoun: "la vérification et l'entretien des installations de désenfumage",
-    titleTag: "Désenfumage — Exutoires et ouvrants, Paris, Île-de-France, Yonne | MISI",
+    titleTag: "Entretien et maintenance du désenfumage — Paris, Île-de-France, Yonne | MISI",
     label: "Désenfumage",
     breadcrumbLabel: "Désenfumage",
     badgeText: "Vérification & entretien",

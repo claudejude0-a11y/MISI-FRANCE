@@ -156,6 +156,21 @@ export const guides: Guide[] = [
         ],
       },
       {
+        h2: "Article MS 73 : ce qu'il impose",
+        bullets: [
+          "Avant leur mise en service, les appareils et installations fixes sont vérifiés, fonctionnement compris.",
+          "En cours d'exploitation, ces installations et les appareils mobiles, comme les extincteurs, sont vérifiés au moins une fois par an.",
+          "Les systèmes de sécurité incendie de catégories A et B et les sprinkleurs sont toujours vérifiés par une personne ou un organisme agréé : avant leur mise en service, puis tous les trois ans.",
+        ],
+      },
+      {
+        h2: "ERP en copropriété",
+        paragraphs: [
+          "Un commerce, un cabinet ou un bureau qui reçoit du public dans un immeuble en copropriété reste un ERP : son exploitant applique le règlement ERP dans ses propres locaux, dont les vérifications annuelles de l'article MS 73.",
+          "Les parties communes de l'immeuble suivent les règles des bâtiments d'habitation : le propriétaire, en pratique le syndic, fait vérifier chaque année les équipements communs et tient le registre de sécurité (articles 101 et 103 de l'arrêté du 31 janvier 1986).",
+        ],
+      },
+      {
         h2: "Entreprise et lieu de travail",
         bullets: [
           "Au moins un extincteur portatif à eau pulvérisée pour 200 m² et par niveau, plus des appareils adaptés aux risques particuliers (article R4227-29).",
@@ -296,11 +311,11 @@ export const guides: Guide[] = [
   {
     slug: "exutoires-desenfumage-verification",
     title: "Exutoires de désenfumage : quelles vérifications et quel entretien ?",
-    titleTag: "Exutoires de désenfumage : vérification et entretien | MISI",
+    titleTag: "Exutoires de fumée : vérification et entretien du désenfumage | MISI",
     description:
       "Exutoires et ouvrants de désenfumage : à quoi ils servent, à quelle fréquence les vérifier en ERP, en entreprise ou en habitation, et ce qui est contrôlé.",
     answer:
-      "Au moins une fois par an, avec un essai de fonctionnement. C'est imposé dans les ERP et dans les immeubles d'habitation concernés, et c'est ce que demande l'INRS pour les lieux de travail.",
+      "Un exutoire de fumée se vérifie au moins une fois par an, avec un essai de fonctionnement. C'est imposé dans les ERP et dans les immeubles d'habitation concernés, et c'est ce que demande l'INRS pour les lieux de travail.",
     prestation: "desenfumage",
     sections: [
       {
@@ -327,6 +342,14 @@ export const guides: Guide[] = [
           "Les amenées d'air : elles ne doivent pas être bouchées, par exemple par du stockage.",
           "L'adaptation de l'installation aux changements du bâtiment et de l'activité : nouvelles cloisons, nouveaux stockages.",
           "Pour le désenfumage mécanique : l'étanchéité des conduits et la mesure des vitesses et des débits.",
+        ],
+      },
+      {
+        h2: "Les trois types de commande que nous vérifions",
+        bullets: [
+          "Commande mécanique (tirez-lâchez) : ouverture de l'exutoire, usure, liaison et tension du câble, fixation des poulies de renvoi, fusibles, graissage, puis fermeture et plombage.",
+          "Commande pneumatique (cartouche de CO2) : déclenchement par percussion, remplacement de la cartouche, treuil, percuteur, canalisation en cuivre, câble et fusible thermique.",
+          "Commande électrique : déclenchement par le boîtier bris de glace ou par la détection, treuil, électro-aimant, câble, fusible thermique et détecteurs.",
         ],
       },
       {
