@@ -56,7 +56,7 @@ export default function InterventionsPage() {
             </h1>
             <p className="mt-5 text-lg text-white/70">
               En 2026, nos techniciens ont réalisé {interventionsCount} vérifications préventives dans {interventionsCityCount} villes,
-              réparties dans {interventionGroups.length} départements. Pour la confidentialité de nos clients, nous n&apos;indiquons ni
+              réparties dans {`${interventionGroups.length} départements`}. Pour la confidentialité de nos clients, nous n&apos;indiquons ni
               leur nom ni leur adresse.
             </p>
           </div>
