@@ -7,11 +7,13 @@ import { IconArrowRight } from "@/components/icons";
 import { FooterMini } from "@/components/site/FooterMini";
 import { Header } from "@/components/site/Header";
 import { generalGuides } from "@/lib/guides-data";
+import { getInterventionGroups, typesLabel, zoneDepartments } from "@/lib/interventions-data";
 import { zonePrestationLinks, zones, type Zone } from "@/lib/zones-data";
 import { getLocalBusinessStructuredData } from "@/utils/seo/structured-data";
 
 export function ZoneView({ z }: { z: Zone }) {
   const otherZones = zones.filter((other) => other.slug !== z.slug);
+  const interventions = getInterventionGroups(zoneDepartments[z.slug] ?? []);
 
   return (
     <>
@@ -55,6 +57,33 @@ export function ZoneView({ z }: { z: Zone }) {
                 {para}
               </p>
             ))}
+
+            {interventions.length > 0 && (
+              <div className="my-8 rounded-2xl border border-white/8 bg-surface p-6">
+                <h3 className="mb-4 text-lg font-semibold text-white">Où nous sommes intervenus en 2026</h3>
+                <div className="flex flex-col gap-4 text-sm">
+                  {interventions.map((g) => (
+                    <div key={g.code}>
+                      <p className="mb-2 font-semibold text-white">
+                        {g.departement} ({g.code})
+                      </p>
+                      <ul className="flex flex-col gap-1.5 text-white/60">
+                        {g.cities.map((c) => (
+                          <li key={c.ville}>
+                            <span className="text-white">{c.ville}</span> : {typesLabel(c.types)}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
+                <p className="mt-4 text-sm text-white/60">
+                  <Link href="/interventions" className="text-white underline hover:text-red-light">
+                    Voir toutes nos interventions
+                  </Link>
+                </p>
+              </div>
+            )}
 
             <Inview
               from={{ opacity: 0, y: 18 }}

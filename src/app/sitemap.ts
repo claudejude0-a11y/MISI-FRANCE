@@ -14,7 +14,7 @@ export const dynamic = "force-static";
  * listing them would send Google conflicting signals; they stay out.
  */
 export default function sitemap(): MetadataRoute.Sitemap {
-  const staticRoutes = ["", "/a-propos", "/contact", "/guides"];
+  const staticRoutes = ["", "/a-propos", "/contact", "/guides", "/interventions"];
   const prestationRoutes = [
     ...prestations.map((p) => `/prestations/${p.slug}`),
     "/prestations/centrales-qti",

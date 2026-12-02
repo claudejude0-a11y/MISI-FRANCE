@@ -53,6 +53,9 @@ export function FooterMini() {
         <Link href="/guides" className="transition hover:text-white">
           Guides et questions
         </Link>
+        <Link href="/interventions" className="transition hover:text-white">
+          Nos interventions
+        </Link>
         <Link href="/" className="text-red transition hover:text-white">
           ← Retour à l&apos;accueil
         </Link>

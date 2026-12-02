@@ -56,6 +56,7 @@ export function Footer() {
               <li><Link href="/contact" className="transition hover:text-white">Formulaire de contact</Link></li>
               <li><Link href="/a-propos" className="transition hover:text-white">À propos</Link></li>
               <li><Link href="/guides" className="transition hover:text-white">Guides et questions</Link></li>
+              <li><Link href="/interventions" className="transition hover:text-white">Nos interventions</Link></li>
               <li><Link href="/#devis" className="transition hover:text-white">Demander un devis</Link></li>
               <li>1 bis Chemin de la Renauderie, 89150 Dollot</li>
               <li>Lundi au vendredi, 8h30–17h30</li>
