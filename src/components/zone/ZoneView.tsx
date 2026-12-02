@@ -10,7 +10,7 @@ import { generalGuides } from "@/lib/guides-data";
 import { InterventionSentence } from "@/components/common/InterventionSentence";
 import { getInterventionGroups, zoneDepartments } from "@/lib/interventions-data";
 import { zonePrestationLinks, zones, type Zone } from "@/lib/zones-data";
-import { getLocalBusinessStructuredData } from "@/utils/seo/structured-data";
+import { getFaqStructuredData, getLocalBusinessStructuredData } from "@/utils/seo/structured-data";
 
 export function ZoneView({ z }: { z: Zone }) {
   const otherZones = zones.filter((other) => other.slug !== z.slug);
@@ -24,6 +24,12 @@ export function ZoneView({ z }: { z: Zone }) {
           __html: JSON.stringify(getLocalBusinessStructuredData(z.areaServed)),
         }}
       />
+      {z.faq && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(getFaqStructuredData(z.faq)) }}
+        />
+      )}
 
       <Header />
       <main id="contenu">
@@ -57,6 +63,27 @@ export function ZoneView({ z }: { z: Zone }) {
               <p key={i} className="mb-5 leading-7 text-white/60">
                 {para}
               </p>
+            ))}
+
+            {z.sections?.map((s) => (
+              <div key={s.h2} className="mt-10">
+                <h2 className="mb-4 text-2xl font-bold text-white">{s.h2}</h2>
+                {s.paragraphs?.map((para, i) => (
+                  <p key={i} className="mb-4 leading-7 text-white/60">
+                    {para}
+                  </p>
+                ))}
+                {s.bullets && (
+                  <ul className="flex flex-col gap-3">
+                    {s.bullets.map((b) => (
+                      <li key={b} className="flex gap-3 leading-7 text-white/60">
+                        <span className="mt-1 text-xs text-red">→</span>
+                        <span>{b}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
             ))}
 
             {interventions.length > 0 && (
@@ -132,6 +159,20 @@ export function ZoneView({ z }: { z: Zone }) {
                 </Inview>
               ))}
             </div>
+
+            {z.faq && (
+              <div className="mt-12">
+                <h2 className="mb-5 text-2xl font-bold text-white">Questions fréquentes</h2>
+                <div className="flex flex-col gap-4">
+                  {z.faq.map((f) => (
+                    <div key={f.q} className="rounded-2xl border border-white/8 bg-surface p-5">
+                      <h3 className="mb-2 font-semibold text-white">{f.q}</h3>
+                      <p className="text-sm leading-6 text-white/60">{f.a}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
           </div>
 
           <aside className="flex flex-col gap-4">

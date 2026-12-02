@@ -32,6 +32,10 @@ export type Zone = {
   communes: string[];
   /** Value emphasised in the LocalBusiness areaServed for this page. */
   areaServed: string;
+  /** Sections supplémentaires (méthode, réglementation locale…). */
+  sections?: { h2: string; paragraphs?: string[]; bullets?: string[] }[];
+  /** Questions fréquentes affichées sur la page et balisées pour Google. */
+  faq?: { q: string; a: string }[];
 };
 
 /** Services linked from every zone page (slug under `/prestations/`). */
@@ -170,19 +174,53 @@ export const zones: Zone[] = [
     slug: "sens",
     name: "Sens",
     kind: "city",
-    titleTag: "Sécurité incendie à Sens (89) — Extincteurs, BAES, RIA | MISI",
+    titleTag: "Entreprise de sécurité incendie à Sens (89) : extincteurs, BAES, RIA | MISI",
     metaDescription:
-      "MISI intervient à Sens et son agglomération pour la maintenance et l'installation d'extincteurs, RIA, BAES, désenfumage et alarme incendie. Devis gratuit sous 24h.",
+      "MISI, entreprise de sécurité incendie près de Sens : vérification et installation d'extincteurs, BAES, RIA, alarmes et poteaux incendie. Devis gratuit.",
     label: "Yonne (89)",
-    h1: "Sécurité incendie à Sens",
+    h1: "Entreprise de sécurité incendie à Sens",
     intro:
-      "MISI assure la sécurité incendie des établissements de Sens et du Grand Sénonais : maintenance réglementaire et installation de tous vos équipements.",
-    h2: "Maintenance incendie à Sens et dans le Sénonais",
+      "Basée à Dollot, tout près de Sens, MISI vérifie, entretient et installe les équipements de sécurité incendie des entreprises, commerces, établissements recevant du public et copropriétés de Sens et du Sénonais.",
+    h2: "Vos équipements de sécurité incendie à Sens et dans le Sénonais",
     paragraphs: [
-      "Deuxième ville de l'Yonne, aux portes de l'Île-de-France, Sens regroupe commerces, industries et établissements recevant du public qui doivent maintenir leurs équipements de sécurité incendie en parfait état. MISI prend en charge la vérification annuelle des extincteurs, la maintenance des BAES et RIA, le contrôle du désenfumage et des portes coupe-feu.",
-      "Notre position géographique nous permet d'intervenir aussi bien dans l'Yonne qu'en Île-de-France limitrophe, pour un suivi de proximité de votre parc d'équipements.",
+      "Sous-préfecture de l'Yonne, Sens accueille des commerces, des entreprises industrielles et des établissements recevant du public qui doivent faire vérifier leurs équipements chaque année. Nous intervenons sur l'ensemble de ces équipements : extincteurs, blocs de secours (BAES), robinets d'incendie armés (RIA), désenfumage, portes coupe-feu, alarmes incendie type 4 et poteaux incendie.",
+      "Notre base de Dollot est proche de Sens : nous pouvons organiser vos passages réguliers comme une intervention ponctuelle, avec un rapport à chaque visite pour votre registre de sécurité.",
     ],
-    communes: ["Sens", "Saint-Clément", "Paron", "Maillot", "Gron", "Villeneuve-la-Guyard"],
+    sections: [
+      {
+        h2: "Comment se passe une intervention",
+        bullets: [
+          "Nouveau client : nous prenons rendez-vous et faisons une étude sur place du matériel, de son emplacement, des locaux à risque et des circulations. Le devis est gratuit.",
+          "Client suivi : le technicien arrive en connaissant déjà le nombre, le type et l'emplacement de votre matériel, réalise la vérification et remplit le registre de sécurité.",
+          "Vous recevez le rapport d'intervention par e-mail sous 24 heures, 48 heures au maximum.",
+        ],
+      },
+      {
+        h2: "Poteaux incendie privés dans l'Yonne",
+        paragraphs: [
+          "Si un poteau incendie ou une réserve d'eau se trouve sur votre terrain et vous appartient, son entretien et ses contrôles sont à votre charge. Le règlement départemental de défense extérieure contre l'incendie de l'Yonne prévoit un contrôle technique au plus tous les trois ans, avec un compte rendu envoyé à la mairie, au service public de la DECI et au SDIS. Nous réalisons l'essai de débit et de pression et vous remettons le rapport avec les mesures.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Intervenez-vous à Sens et dans les communes autour ?",
+        a: "Oui. Nous intervenons à Sens, dans tout le Sénonais et le reste de l'Yonne, ainsi qu'en Seine-et-Marne voisine.",
+      },
+      {
+        q: "À quelle fréquence faire vérifier ses extincteurs ?",
+        a: "Au moins une fois par an. C'est imposé dans les établissements recevant du public (article MS 73) et c'est la référence professionnelle pour les autres locaux.",
+      },
+      {
+        q: "Combien coûte une vérification ?",
+        a: "Le prix dépend du nombre et du type d'équipements. Le devis est gratuit, après une étude sur place pour un nouveau client.",
+      },
+      {
+        q: "Quand reçoit-on le rapport d'intervention ?",
+        a: "Par e-mail, sous 24 heures et au plus tard 48 heures après le passage du technicien.",
+      },
+    ],
+    communes: ["Sens", "Saint-Clément", "Paron", "Maillot", "Gron", "Villeneuve-la-Guyard", "Pont-sur-Yonne", "Chéroy", "Villeneuve-sur-Yonne"],
     areaServed: "Sens",
   },
   {
@@ -246,17 +284,51 @@ export const zones: Zone[] = [
     slug: "ile-de-france",
     name: "Île-de-France",
     kind: "region",
-    titleTag: "Entreprise de sécurité incendie en Île-de-France (75, 77, 78, 91 à 95) — MISI",
+    titleTag: "Entreprise de sécurité incendie en Île-de-France (75, 77, 78, 91 à 95) | MISI",
     metaDescription:
-      "MISI intervient en Île-de-France pour la maintenance et l'installation d'équipements de sécurité incendie : extincteurs, RIA, BAES, désenfumage, alarme. Devis gratuit.",
+      "MISI intervient dans toute l'Île-de-France : extincteurs, BAES, RIA, désenfumage, alarmes et CATI. Interventions à Paris, en 77, 91, 93 et 94. Devis gratuit.",
     label: "Zone d'intervention",
-    h1: "Sécurité incendie en Île-de-France",
+    h1: "Entreprise de sécurité incendie en Île-de-France",
     intro:
-      "MISI, entreprise de sécurité incendie, intervient dans toute l'Île-de-France : Paris, Seine-et-Marne, Yvelines, Essonne, Hauts-de-Seine, Seine-Saint-Denis, Val-de-Marne et Val-d'Oise.",
+      "MISI vérifie, entretient et installe les équipements de sécurité incendie des entreprises, établissements recevant du public, établissements de santé et copropriétés dans les huit départements d'Île-de-France.",
     h2: "Vos équipements de sécurité incendie en Île-de-France",
     paragraphs: [
-      "MISI intervient auprès des entreprises, ERP et collectivités franciliens pour la vérification, la maintenance et l'installation de leurs équipements de sécurité incendie. Nous couvrons les huit départements franciliens : 75, 77, 78, 91, 92, 93, 94 et 95.",
-      "Extincteurs, RIA, BAES, désenfumage, portes coupe-feu, alarme incendie : nous assurons la conformité complète de votre établissement, avec rapport d'intervention et suivi de votre registre de sécurité.",
+      "Extincteurs, blocs de secours (BAES), robinets d'incendie armés (RIA), désenfumage, portes coupe-feu, alarmes incendie type 4, centrales d'alarme technique (CATI) et poteaux incendie : nous suivons l'ensemble de vos équipements, avec un rapport à chaque passage et la mise à jour de votre registre de sécurité.",
+      "En 2026, nos techniciens sont intervenus à Paris, en Seine-et-Marne, en Essonne, en Seine-Saint-Denis et dans le Val-de-Marne. Nous assurons par exemple la vérification des extincteurs et des blocs de secours d'un EHPAD à La Courneuve, et la maintenance de la détection incendie d'un château en Seine-et-Marne. Nous intervenons aussi dans les Yvelines, les Hauts-de-Seine et le Val-d'Oise.",
+    ],
+    sections: [
+      {
+        h2: "Comment se passe une intervention",
+        bullets: [
+          "Nouveau client : nous prenons rendez-vous et faisons une étude sur place du matériel, de son emplacement, des locaux à risque et des circulations. Le devis est gratuit.",
+          "Client suivi : le technicien arrive en connaissant déjà le nombre, le type et l'emplacement de votre matériel, réalise la vérification et remplit le registre de sécurité.",
+          "Vous recevez le rapport d'intervention par e-mail sous 24 heures, 48 heures au maximum.",
+        ],
+      },
+      {
+        h2: "Poteaux incendie privés en Seine-et-Marne",
+        paragraphs: [
+          "Le guide technique du règlement départemental de défense extérieure contre l'incendie de Seine-et-Marne prévoit un contrôle des poteaux et réserves d'eau privés au moins tous les deux ans, par des mesures sur le terrain, en alternance avec les passages des pompiers. Le compte rendu est adressé au maire. Nous réalisons l'essai de débit et de pression et vous remettons le rapport avec les mesures.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Intervenez-vous dans toute l'Île-de-France ?",
+        a: "Oui, dans les huit départements : Paris, Seine-et-Marne, Yvelines, Essonne, Hauts-de-Seine, Seine-Saint-Denis, Val-de-Marne et Val-d'Oise.",
+      },
+      {
+        q: "Quelles vérifications sont obligatoires dans un ERP ?",
+        a: "Les installations de sécurité et les extincteurs se vérifient au moins une fois par an (article MS 73). Les systèmes de sécurité incendie de catégorie A ou B sont en plus vérifiés tous les trois ans par un organisme agréé.",
+      },
+      {
+        q: "Combien coûte une vérification ?",
+        a: "Le prix dépend du nombre et du type d'équipements. Le devis est gratuit, après une étude sur place pour un nouveau client.",
+      },
+      {
+        q: "Quand reçoit-on le rapport d'intervention ?",
+        a: "Par e-mail, sous 24 heures et au plus tard 48 heures après le passage du technicien.",
+      },
     ],
     communes: [
       "Paris (75)",
