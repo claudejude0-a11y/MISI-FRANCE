@@ -1,7 +1,7 @@
 import Link from "next/link";
 
-import { Marquee } from "@/components/common/Marquee";
-import { namedDepartments, zones } from "@/lib/zones-data";
+import { interventionGroups, interventionsCityCount, interventionsCount, zoneDepartments } from "@/lib/interventions-data";
+import { zones } from "@/lib/zones-data";
 
 const serviceLinks = [
   { href: "/prestations/extincteurs", label: "Extincteurs" },
@@ -18,43 +18,80 @@ const serviceLinks = [
 ];
 
 const label = "font-tech shrink-0 text-[11px] font-medium tracking-[0.15em] text-red-light uppercase";
-const otherDepartments = namedDepartments.filter((d) => !zones.some((z) => z.name === d));
-const dot = <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-red/70" />;
+const inYonne = (slug: string) => zoneDepartments[slug]?.includes("89") ?? false;
+const zoneGroups = [
+  { title: "Yonne", zones: zones.filter((z) => inYonne(z.slug)) },
+  { title: "Île-de-France", zones: zones.filter((z) => !inYonne(z.slug)) },
+];
+// Départements où nous sommes réellement intervenus, hors Yonne et Île-de-France.
+const ileDeFrance = ["75", "77", "78", "91", "92", "93", "94", "95"];
+const elsewhere = interventionGroups
+  .filter((g) => g.code !== "89" && !ileDeFrance.includes(g.code))
+  .map((g) => g.departement);
 
 export function FooterMini() {
   return (
     <footer className="border-t border-white/8 bg-surface">
-      {/* Liens vers les pages de villes : sans eux, seules les pages de zones se
-          citaient entre elles et Google les explorait peu. */}
-      <nav aria-label="Zones d'intervention" className="border-b border-white/8 py-4">
-        <div className="mx-auto flex max-w-[1240px] flex-col gap-3 px-8 md:flex-row md:items-center md:gap-8">
-          <p className={label}>Zones d&apos;intervention</p>
-          <Marquee duration={35}>
-            {zones.map((z) => (
-              <li key={z.slug} className="flex items-center gap-3 text-sm whitespace-nowrap">
-                {dot}
-                <Link href={`/zones/${z.slug}`} className="inline-block py-1.5 text-white/70 transition hover:text-white">
-                  {z.name}
+      {/* Une seule zone « où intervenons-nous » : carte réelle (IGN Admin Express)
+          + liens fixes vers les pages de villes, sans défilement. */}
+      <nav aria-labelledby="footer-zones" className="border-b border-white/8 py-10">
+        <div className="mx-auto grid max-w-[1240px] items-center gap-8 px-8 md:grid-cols-[minmax(0,420px)_minmax(0,1fr)] md:gap-14">
+          <figure className="order-2 md:order-1">
+            <img
+              src="/images/carte-interventions.svg"
+              alt={`Carte de France : ${interventionsCityCount} villes où MISI est intervenu et son établissement de Dollot (Yonne)`}
+              width={600}
+              height={578}
+              loading="lazy"
+              decoding="async"
+              className="h-auto w-full max-w-[420px]"
+            />
+            <figcaption className="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-xs text-white/60">
+              <span className="flex items-center gap-2">
+                <span aria-hidden="true" className="h-2.5 w-2.5 rounded-full bg-red-light" />
+                Ville où nous sommes intervenus
+              </span>
+              <span className="flex items-center gap-2">
+                <span aria-hidden="true" className="h-2.5 w-2.5 rounded-full border-2 border-red bg-white" />
+                Notre établissement, Dollot (89)
+              </span>
+            </figcaption>
+          </figure>
+
+          <div className="order-1 md:order-2">
+            <p id="footer-zones" className={label}>
+              Zones d&apos;intervention — partout en France
+            </p>
+            <p className="mt-3 text-sm leading-6 text-white/60">
+              Basés à Dollot, dans l&apos;Yonne, nous avons réalisé {interventionsCount} vérifications préventives
+              dans {interventionsCityCount} villes en 2026.
+            </p>
+            <div className="mt-6 grid gap-6 sm:grid-cols-3">
+              {zoneGroups.map((group) => (
+                <div key={group.title}>
+                  <p className="mb-2 text-sm font-semibold text-white">{group.title}</p>
+                  <ul className="flex flex-col text-sm">
+                    {group.zones.map((z) => (
+                      <li key={z.slug}>
+                        <Link href={`/zones/${z.slug}`} className="inline-block py-1.5 text-white/60 transition hover:text-white">
+                          {z.name}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+              <div>
+                <p className="mb-2 text-sm font-semibold text-white">Partout en France</p>
+                <p className="text-sm leading-6 text-white/60">{elsewhere.join(", ")}…</p>
+                <Link href="/interventions" className="mt-1 inline-block py-1.5 text-sm text-red-light transition hover:text-white">
+                  Toutes nos interventions →
                 </Link>
-              </li>
-            ))}
-          </Marquee>
+              </div>
+            </div>
+          </div>
         </div>
       </nav>
-
-      <div className="border-b border-white/8 py-4">
-        <div className="mx-auto flex max-w-[1240px] flex-col gap-3 px-8 md:flex-row md:items-center md:gap-8">
-          <p className={label}>Partout en France</p>
-          <Marquee reverse duration={45}>
-            {otherDepartments.map((d) => (
-              <li key={d} className="flex items-center gap-3 text-sm whitespace-nowrap text-white/60">
-                {dot}
-                {d}
-              </li>
-            ))}
-          </Marquee>
-        </div>
-      </div>
 
       <nav aria-label="Prestations" className="mx-auto max-w-[1240px] px-8 py-6">
         <p className={`${label} mb-3`}>Prestations</p>

@@ -63,6 +63,8 @@ export default function MentionsLegalesPage() {
             <h2 className="mb-3 text-xl font-bold text-white">Propriété intellectuelle</h2>
             <p className="leading-7 text-white/60">
               L&apos;ensemble des contenus de ce site (textes, images, logo, charte graphique) est la propriété exclusive de MISI, sauf mention contraire. Toute reproduction, représentation ou diffusion, totale ou partielle, sans autorisation écrite préalable est interdite et constituerait une contrefaçon au sens des articles L.335-2 et suivants du Code de la propriété intellectuelle.
+              <br />
+              Fond de la carte des interventions : IGN, Admin Express (Licence Ouverte Etalab).
             </p>
           </div>
 
