@@ -39,7 +39,7 @@ export const guides: Guide[] = [
   {
     slug: "verification-extincteurs-obligatoire",
     title: "La vérification des extincteurs est-elle obligatoire ?",
-    titleTag: "Vérification des extincteurs : obligatoire et tous les combien ? | MISI",
+    titleTag: "Vérification des extincteurs : obligatoire, fréquence | MISI",
     description:
       "Vérification annuelle des extincteurs : ce que prévoient le règlement ERP, le Code du travail et les normes, et ce qui se passe à 5, 10 et 15 ans.",
     answer:
@@ -75,9 +75,9 @@ export const guides: Guide[] = [
   {
     slug: "verification-baes",
     title: "Quelles vérifications pour les BAES ?",
-    titleTag: "Vérification des BAES : tous les mois, tous les 6 mois, tous les ans | MISI",
+    titleTag: "Vérification des BAES : mensuelle, semestrielle, annuelle",
     description:
-      "Blocs d'éclairage de sécurité : essai de basculement, contrôle d'autonomie et vérification annuelle. Les fréquences à respecter, en ERP et en lieu de travail.",
+      "Blocs d'éclairage de sécurité : essai de basculement, contrôle d'autonomie et vérification annuelle. Les fréquences à respecter en ERP et au travail.",
     answer:
       "Un BAES se contrôle à trois rythmes : un essai de basculement chaque mois, un contrôle d'autonomie tous les six mois et une vérification générale chaque année.",
     prestation: "baes",
@@ -110,7 +110,7 @@ export const guides: Guide[] = [
     slug: "verification-ria-desenfumage-portes-coupe-feu",
     title: "RIA, désenfumage, portes coupe-feu : quelles vérifications ?",
     alsoFor: ["ria", "desenfumage", "portes-coupe-feu"],
-    titleTag: "RIA, désenfumage, portes coupe-feu : quelles vérifications ? | MISI",
+    titleTag: "RIA, désenfumage, portes coupe-feu : vérifications | MISI",
     description:
       "Les fréquences de vérification à connaître pour les RIA, le désenfumage et les portes coupe-feu, selon le type de bâtiment.",
     answer:
@@ -140,7 +140,7 @@ export const guides: Guide[] = [
   {
     slug: "obligations-securite-incendie-erp-entreprise-copropriete",
     title: "Quelles obligations pour un ERP, une entreprise ou une copropriété ?",
-    titleTag: "Sécurité incendie : obligations ERP, entreprise, copropriété | MISI",
+    titleTag: "Obligations incendie : ERP, entreprise, copropriété | MISI",
     description:
       "Les principales obligations de sécurité incendie selon votre bâtiment : établissement recevant du public, lieu de travail ou immeuble d'habitation.",
     answer:
@@ -203,9 +203,9 @@ export const guides: Guide[] = [
   {
     slug: "registre-de-securite",
     title: "Qu'est-ce qu'un registre de sécurité, et qui doit en avoir un ?",
-    titleTag: "Registre de sécurité incendie : à quoi il sert, qui doit l'avoir | MISI",
+    titleTag: "Registre de sécurité incendie : rôle, qui doit l'avoir",
     description:
-      "Le registre de sécurité rassemble les vérifications et les travaux de sécurité incendie. Qui doit le tenir en ERP, en copropriété, et que doit-il contenir ?",
+      "Le registre de sécurité rassemble les vérifications et travaux de sécurité incendie. Qui doit le tenir en ERP, en copropriété, et que contient-il ?",
     answer:
       "C'est le dossier qui prouve le suivi de la sécurité incendie d'un bâtiment. Il est exigé dans les ERP de catégories 1 à 4 et dans les immeubles d'habitation concernés par l'arrêté de 1986.",
     sections: [
@@ -324,9 +324,9 @@ export const guides: Guide[] = [
   {
     slug: "prix-et-deroulement-intervention",
     title: "Combien ça coûte, et comment se passe une intervention ?",
-    titleTag: "Prix et déroulement d'une intervention de sécurité incendie | MISI",
+    titleTag: "Prix et déroulement d'une intervention incendie | MISI",
     description:
-      "Tarif sur devis selon le nombre et le type d'équipements. Étude sur place pour un nouveau client, rendez-vous et rapport envoyé sous 24 à 48 h pour un client suivi.",
+      "Tarif sur devis selon le nombre et le type d'équipements. Étude sur place pour un nouveau client, rapport envoyé sous 24 à 48 h pour un client suivi.",
     answer:
       "Le prix se fait sur devis, selon le nombre et le type d'équipements. Chaque intervention se fait sur rendez-vous. Pour un nouveau client, nous commençons par une étude sur place.",
     sections: [
@@ -359,9 +359,9 @@ export const guides: Guide[] = [
   {
     slug: "exutoires-desenfumage-verification",
     title: "Exutoires de désenfumage : quelles vérifications et quel entretien ?",
-    titleTag: "Exutoires de fumée : vérification et entretien du désenfumage | MISI",
+    titleTag: "Exutoires de fumée : vérification et entretien | MISI",
     description:
-      "Exutoires et ouvrants de désenfumage : à quoi ils servent, à quelle fréquence les vérifier en ERP, en entreprise ou en habitation, et ce qui est contrôlé.",
+      "Exutoires et ouvrants de désenfumage : à quoi ils servent, à quelle fréquence les vérifier en ERP, en entreprise ou en habitation.",
     answer:
       "Un exutoire de fumée se vérifie au moins une fois par an, avec un essai de fonctionnement. C'est imposé dans les ERP et dans les immeubles d'habitation concernés, et c'est ce que demande l'INRS pour les lieux de travail.",
     prestation: "desenfumage",
@@ -420,9 +420,9 @@ export const guides: Guide[] = [
   {
     slug: "poteau-bache-incendie-prive-controle",
     title: "Poteau ou bâche incendie privé : qui le contrôle, et tous les combien ?",
-    titleTag: "Poteau et bâche incendie privés : contrôle et fréquence | MISI",
+    titleTag: "Poteau et bâche incendie privés : contrôle, fréquence",
     description:
-      "Poteaux, bouches et réserves d'eau incendie privés : ce qui est à la charge du propriétaire, la fréquence des contrôles dans l'Yonne et en Seine-et-Marne, et ce qui est mesuré.",
+      "Poteaux, bouches et réserves d'eau incendie privés : charge du propriétaire, fréquence des contrôles dans l'Yonne et en Seine-et-Marne, points mesurés.",
     answer:
       "Si le poteau ou la réserve d'eau vous appartient, l'entretien et les contrôles sont à votre charge. La fréquence dépend du règlement de votre département : au plus tous les trois ans dans l'Yonne, au moins tous les deux ans en Seine-et-Marne.",
     prestation: "hydrants",
@@ -484,9 +484,9 @@ export const guides: Guide[] = [
   {
     slug: "batiment-plusieurs-occupants-copropriete-securite-incendie",
     title: "Plusieurs entreprises ou une copropriété dans un bâtiment : qui gère la sécurité incendie ?",
-    titleTag: "ERP à plusieurs exploitants, copropriété : qui gère la sécurité ? | MISI",
+    titleTag: "Copropriété, plusieurs exploitants : qui gère ? | MISI",
     description:
-      "Plusieurs ERP dans un bâtiment, commerce en pied d'immeuble, copropriété : qui est responsable de la sécurité incendie et des vérifications annuelles, selon les textes.",
+      "Plusieurs ERP dans un bâtiment, commerce en pied d'immeuble, copropriété : qui est responsable de la sécurité incendie et des vérifications annuelles ?",
     answer:
       "Cela dépend du bâtiment. Plusieurs ERP regroupés dans un même bâtiment doivent avoir une direction unique, responsable de la sécurité. Dans un immeuble d'habitation, le propriétaire fait vérifier chaque année les équipements communs.",
     sections: [

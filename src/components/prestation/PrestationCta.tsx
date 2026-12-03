@@ -1,5 +1,25 @@
 import Link from "next/link";
 
+/** Boutons d'appel placés sous l'introduction, visibles sans défiler sur mobile. */
+export function HeroCta() {
+  return (
+    <div className="mt-6 flex flex-wrap gap-3">
+      <a
+        href="tel:+33750644854"
+        className="rounded-xl bg-red-strong px-5 py-3 text-sm font-semibold text-white transition hover:bg-red-dark"
+      >
+        Appeler le 07 50 64 48 54
+      </a>
+      <Link
+        href="/#devis"
+        className="rounded-xl border border-white/20 px-5 py-3 text-sm font-semibold text-white transition hover:border-white/40"
+      >
+        Devis gratuit
+      </Link>
+    </div>
+  );
+}
+
 /** Bloc d'appel à l'action placé dans le corps des pages de prestation. */
 export function PrestationCta({ title }: { title: string }) {
   return (

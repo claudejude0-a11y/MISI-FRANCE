@@ -5,7 +5,7 @@ import { Eyebrow } from "@/components/common/Eyebrow";
 import { RevealItem } from "@/components/common/RevealItem";
 import { ZoomImage } from "@/components/common/ZoomImage";
 import { IconArrowRight, IconMapPin } from "@/components/icons";
-import { PrestationCta } from "@/components/prestation/PrestationCta";
+import { HeroCta, PrestationCta } from "@/components/prestation/PrestationCta";
 import { PrestationHeroPhoto } from "@/components/prestation/PrestationHeroPhoto";
 import { FooterMini } from "@/components/site/FooterMini";
 import { Header } from "@/components/site/Header";
@@ -170,6 +170,7 @@ export default function PlansSignaletiquePage() {
               <p className="max-w-[560px] text-lg text-white/60">
                 Relevé sur site, conception, impression et pose de vos plans d&apos;évacuation, plans d&apos;intervention, plans de chambre, consignes de sécurité et de votre signalétique incendie — conformes aux normes en vigueur (NF X08-070, NF EN ISO 7010).
               </p>
+              <HeroCta />
             </div>
             <PrestationHeroPhoto
               heroImage="/images/plans/plans-general.jpg"

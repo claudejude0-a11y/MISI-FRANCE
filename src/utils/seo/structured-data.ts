@@ -25,6 +25,8 @@ export function getSiteStructuredData() {
         // Logo carré sur fond transparent (rend proprement sur le fond blanc du
         // panneau Google). 512×512 > minimum 112×112 recommandé par Google.
         logo: `${siteConfig.url}/logo.png`,
+        email: siteConfig.business.email,
+        ...(siteConfig.business.phone ? { telephone: siteConfig.business.phone } : {}),
       },
       {
         "@type": "WebSite",
@@ -59,6 +61,8 @@ export function getLocalBusinessStructuredData(areaServed?: string) {
     "@id": `${url}/#localbusiness`,
     name,
     legalName: business.legalName,
+    // L'établissement de Dollot appartient à la société (siège à Courtoin).
+    parentOrganization: { "@id": `${url}/#organization` },
     description,
     url,
     image: `${url}${ogImage}`,
@@ -97,21 +101,8 @@ export function getServiceStructuredData(name: string, description: string, path
     description,
     url: `${url}${path}`,
     serviceType: name,
-    provider: {
-      "@type": "LocalBusiness",
-      "@id": `${url}/#localbusiness`,
-      name: siteConfig.name,
-      telephone: business.phone,
-      url,
-      image: `${url}${siteConfig.ogImage}`,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: business.address.street,
-        addressLocality: business.address.locality,
-        postalCode: business.address.postalCode,
-        addressCountry: business.address.country,
-      },
-    },
+    // Référence à l'entité complète publiée sur l'accueil et les pages villes.
+    provider: { "@type": "LocalBusiness", "@id": `${url}/#localbusiness`, name: siteConfig.name },
     areaServed: business.areaServed.map((a) => ({ "@type": "AdministrativeArea", name: a })),
   };
 }

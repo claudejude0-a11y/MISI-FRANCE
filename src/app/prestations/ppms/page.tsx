@@ -6,7 +6,7 @@ import { Eyebrow } from "@/components/common/Eyebrow";
 import { RevealItem } from "@/components/common/RevealItem";
 import { ZoomImage } from "@/components/common/ZoomImage";
 import { IconArrowRight, IconClipboardList } from "@/components/icons";
-import { PrestationCta } from "@/components/prestation/PrestationCta";
+import { HeroCta, PrestationCta } from "@/components/prestation/PrestationCta";
 import { PrestationHeroPhoto } from "@/components/prestation/PrestationHeroPhoto";
 import { FooterMini } from "@/components/site/FooterMini";
 import { Header } from "@/components/site/Header";
@@ -136,6 +136,7 @@ export default function PpmsPage() {
               <p className="max-w-[560px] text-lg text-white/60">
                 MISI installe et maintient deux systèmes d&apos;alerte complémentaires : l&apos;alarme Type 4 pour l&apos;évacuation incendie, et l&apos;alarme PPMS pour le confinement en cas d&apos;attentat, d&apos;intrusion ou de risque majeur — deux signaux distincts, deux réflexes de protection différents.
               </p>
+              <HeroCta />
             </div>
             <PrestationHeroPhoto
               heroImage="/images/ppms.jpg"

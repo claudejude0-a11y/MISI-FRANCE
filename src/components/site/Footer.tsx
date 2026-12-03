@@ -21,44 +21,44 @@ export function Footer() {
             <p className="mb-4 text-xs font-bold tracking-widest text-white/60 uppercase">Prestations</p>
             {/* Listes <ul>/<li> : des liens frères sans séparateur se collaient dans
                 l'extrait Google (« 07 50 64 48 54direction@…comFormulaire »). */}
-            <ul className="flex flex-col gap-2.5 text-sm text-white/45">
-              <li><Link href="/prestations/extincteurs" className="transition hover:text-white">Extincteurs</Link></li>
-              <li><Link href="/prestations/ria" className="transition hover:text-white">RIA</Link></li>
-              <li><Link href="/prestations/baes" className="transition hover:text-white">BAES</Link></li>
-              <li><Link href="/prestations/hydrants" className="transition hover:text-white">Poteaux incendie</Link></li>
-              <li><Link href="/prestations/portes-coupe-feu" className="transition hover:text-white">Portes coupe-feu</Link></li>
+            <ul className="flex flex-col gap-0.5 text-sm text-white/45">
+              <li><Link href="/prestations/extincteurs" className="inline-block py-1.5 transition hover:text-white">Extincteurs</Link></li>
+              <li><Link href="/prestations/ria" className="inline-block py-1.5 transition hover:text-white">RIA</Link></li>
+              <li><Link href="/prestations/baes" className="inline-block py-1.5 transition hover:text-white">BAES</Link></li>
+              <li><Link href="/prestations/hydrants" className="inline-block py-1.5 transition hover:text-white">Poteaux incendie</Link></li>
+              <li><Link href="/prestations/portes-coupe-feu" className="inline-block py-1.5 transition hover:text-white">Portes coupe-feu</Link></li>
             </ul>
           </div>
           <div>
             <p className="mb-4 text-xs font-bold tracking-widest text-white/60 uppercase">Autres services</p>
-            <ul className="flex flex-col gap-2.5 text-sm text-white/45">
-              <li><Link href="/prestations/desenfumage" className="transition hover:text-white">Désenfumage</Link></li>
-              <li><Link href="/prestations/centrales-qti" className="transition hover:text-white">CATI</Link></li>
-              <li><Link href="/prestations/baches" className="transition hover:text-white">Bâches incendie</Link></li>
-              <li><Link href="/prestations/ppms" className="transition hover:text-white">PPMS</Link></li>
-              <li><Link href="/prestations/reflex-o-feu" className="transition hover:text-white">Réflex O Feu</Link></li>
-              <li><Link href="/prestations/plans-signaletique" className="transition hover:text-white">Plans &amp; signalétique</Link></li>
+            <ul className="flex flex-col gap-0.5 text-sm text-white/45">
+              <li><Link href="/prestations/desenfumage" className="inline-block py-1.5 transition hover:text-white">Désenfumage</Link></li>
+              <li><Link href="/prestations/centrales-qti" className="inline-block py-1.5 transition hover:text-white">CATI</Link></li>
+              <li><Link href="/prestations/baches" className="inline-block py-1.5 transition hover:text-white">Bâches incendie</Link></li>
+              <li><Link href="/prestations/ppms" className="inline-block py-1.5 transition hover:text-white">PPMS</Link></li>
+              <li><Link href="/prestations/reflex-o-feu" className="inline-block py-1.5 transition hover:text-white">Réflex O Feu</Link></li>
+              <li><Link href="/prestations/plans-signaletique" className="inline-block py-1.5 transition hover:text-white">Plans &amp; signalétique</Link></li>
             </ul>
           </div>
           <div>
             <p className="mb-4 text-xs font-bold tracking-widest text-white/60 uppercase">Zones d&apos;intervention</p>
-            <ul className="flex flex-col gap-2.5 text-sm text-white/45">
+            <ul className="flex flex-col gap-0.5 text-sm text-white/45">
               {zones.map((z) => (
-                <li key={z.slug}><Link href={`/zones/${z.slug}`} className="transition hover:text-white">{z.name}</Link></li>
+                <li key={z.slug}><Link href={`/zones/${z.slug}`} className="inline-block py-1.5 transition hover:text-white">{z.name}</Link></li>
               ))}
             </ul>
           </div>
           <div>
             <p className="mb-4 text-xs font-bold tracking-widest text-white/60 uppercase">Contact</p>
-            <ul className="flex flex-col gap-2.5 text-sm text-white/45">
+            <ul className="flex flex-col gap-0.5 text-sm text-white/45">
               <li><a href="tel:+33750644854" className="font-tech transition hover:text-white">07 50 64 48 54</a></li>
-              <li><a href="mailto:direction@misifrance.com" className="transition hover:text-white">direction@misifrance.com</a></li>
-              <li><Link href="/contact" className="transition hover:text-white">Formulaire de contact</Link></li>
-              <li><Link href="/a-propos" className="transition hover:text-white">À propos</Link></li>
-              <li><Link href="/guides" className="transition hover:text-white">Guides et questions</Link></li>
-              <li><Link href="/interventions" className="transition hover:text-white">Nos interventions</Link></li>
-              <li><Link href="/#devis" className="transition hover:text-white">Demander un devis</Link></li>
-              <li>1 bis Chemin de la Renauderie, 89150 Dollot</li>
+              <li><a href="mailto:direction@misifrance.com" className="inline-block py-1.5 transition hover:text-white">direction@misifrance.com</a></li>
+              <li><Link href="/contact" className="inline-block py-1.5 transition hover:text-white">Formulaire de contact</Link></li>
+              <li><Link href="/a-propos" className="inline-block py-1.5 transition hover:text-white">À propos</Link></li>
+              <li><Link href="/guides" className="inline-block py-1.5 transition hover:text-white">Guides et questions</Link></li>
+              <li><Link href="/interventions" className="inline-block py-1.5 transition hover:text-white">Nos interventions</Link></li>
+              <li><Link href="/#devis" className="inline-block py-1.5 transition hover:text-white">Demander un devis</Link></li>
+              <li>1 chemin de la Renauderie, 89150 Dollot</li>
               <li>Lundi au vendredi, 8h30–17h30</li>
             </ul>
           </div>

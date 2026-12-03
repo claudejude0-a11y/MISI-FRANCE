@@ -4,7 +4,7 @@
 
 Téléphone : 07 50 64 48 54
 E-mail : direction@misifrance.com
-Établissement : 1 bis Chemin de la Renauderie, 89150 Dollot
+Établissement : 1 chemin de la Renauderie, 89150 Dollot
 
 ## Prestations
 
@@ -24,11 +24,27 @@ E-mail : direction@misifrance.com
 
 - [Paris (75)](https://www.misifrance.fr/zones/paris)
 - [Yonne (89)](https://www.misifrance.fr/zones/yonne-89)
+- [Seine-et-Marne (77)](https://www.misifrance.fr/zones/seine-et-marne-77)
+- [Auxerre](https://www.misifrance.fr/zones/auxerre)
+- [Sens](https://www.misifrance.fr/zones/sens)
+- [Joigny](https://www.misifrance.fr/zones/joigny)
+- [Avallon](https://www.misifrance.fr/zones/avallon)
+- [Migennes](https://www.misifrance.fr/zones/migennes)
 - [Île-de-France](https://www.misifrance.fr/zones/ile-de-france)
 
 ## Guides
 
-- [Vos questions sur la sécurité incendie](https://www.misifrance.fr/guides)
+- [Toutes les questions sur la sécurité incendie](https://www.misifrance.fr/guides)
+- [La vérification des extincteurs est-elle obligatoire ?](https://www.misifrance.fr/guides/verification-extincteurs-obligatoire)
+- [Quelles vérifications pour les BAES ?](https://www.misifrance.fr/guides/verification-baes)
+- [RIA, désenfumage, portes coupe-feu : quelles vérifications ?](https://www.misifrance.fr/guides/verification-ria-desenfumage-portes-coupe-feu)
+- [Quelles obligations pour un ERP, une entreprise ou une copropriété ?](https://www.misifrance.fr/guides/obligations-securite-incendie-erp-entreprise-copropriete)
+- [Qu'est-ce qu'un registre de sécurité, et qui doit en avoir un ?](https://www.misifrance.fr/guides/registre-de-securite)
+- [Un plan d'évacuation est-il obligatoire ?](https://www.misifrance.fr/guides/plan-evacuation-obligatoire)
+- [Combien ça coûte, et comment se passe une intervention ?](https://www.misifrance.fr/guides/prix-et-deroulement-intervention)
+- [Exutoires de désenfumage : quelles vérifications et quel entretien ?](https://www.misifrance.fr/guides/exutoires-desenfumage-verification)
+- [Poteau ou bâche incendie privé : qui le contrôle, et tous les combien ?](https://www.misifrance.fr/guides/poteau-bache-incendie-prive-controle)
+- [Plusieurs entreprises ou une copropriété dans un bâtiment : qui gère la sécurité incendie ?](https://www.misifrance.fr/guides/batiment-plusieurs-occupants-copropriete-securite-incendie)
 - [Nos interventions : villes et types de vérifications](https://www.misifrance.fr/interventions)
 
 ## Contact

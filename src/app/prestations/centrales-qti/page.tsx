@@ -6,7 +6,7 @@ import { Eyebrow } from "@/components/common/Eyebrow";
 import { RevealItem } from "@/components/common/RevealItem";
 import { ZoomImage } from "@/components/common/ZoomImage";
 import { IconArrowRight } from "@/components/icons";
-import { PrestationCta } from "@/components/prestation/PrestationCta";
+import { HeroCta, PrestationCta } from "@/components/prestation/PrestationCta";
 import { PrestationHeroPhoto } from "@/components/prestation/PrestationHeroPhoto";
 import { FooterMini } from "@/components/site/FooterMini";
 import { Header } from "@/components/site/Header";
@@ -74,6 +74,7 @@ export default function CatiPage() {
               <p className="max-w-[560px] text-lg text-white/60">
                 Pilotez l&apos;ensemble de la sécurité de votre bâtiment depuis un seul point. La CATI centralise en temps réel toutes vos alarmes, vos équipements de protection incendie et vos installations techniques — pour ne jamais rater un signal critique.
               </p>
+              <HeroCta />
             </div>
             <PrestationHeroPhoto
               heroImage="/images/alarme-mercury.png"

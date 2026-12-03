@@ -6,7 +6,7 @@ import { Eyebrow } from "@/components/common/Eyebrow";
 import { RevealItem } from "@/components/common/RevealItem";
 import { ZoomImage } from "@/components/common/ZoomImage";
 import { IconArrowRight } from "@/components/icons";
-import { PrestationCta } from "@/components/prestation/PrestationCta";
+import { HeroCta, PrestationCta } from "@/components/prestation/PrestationCta";
 import { PrestationHeroPhoto } from "@/components/prestation/PrestationHeroPhoto";
 import { FooterMini } from "@/components/site/FooterMini";
 import { Header } from "@/components/site/Header";
@@ -48,6 +48,7 @@ export function PrestationView({ p }: { p: Prestation }) {
                 {p.h1}
               </AnimatedHeading>
               <p className="max-w-[560px] text-lg text-white/60">{p.intro}</p>
+              <HeroCta />
             </div>
             <PrestationHeroPhoto heroImage={p.heroImage} heroAlt={p.heroAlt} badgeText={p.badgeText} icon={<p.Icon width={16} height={16} />} />
           </div>

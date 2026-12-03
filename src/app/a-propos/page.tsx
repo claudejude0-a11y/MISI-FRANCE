@@ -9,9 +9,9 @@ import { generateMetadata as buildMetadata } from "@/utils/seo/generate-page-met
 import { getBreadcrumbStructuredData } from "@/utils/seo/structured-data";
 
 export const metadata: Metadata = buildMetadata({
-  title: "À propos de MISI — 3 techniciens, 8 ans d'expérience en sécurité incendie",
+  title: "À propos de MISI — sécurité incendie depuis 2021",
   description:
-    "MISI, c'est une équipe de 3 techniciens et 8 ans d'expérience en sécurité incendie. Exemples d'interventions : extincteurs, BAES, RIA, poteaux, détection incendie.",
+    "MISI, société de sécurité incendie créée en 2021 : une équipe de 3 techniciens. Exemples d'interventions : extincteurs, BAES, RIA, poteaux, détection.",
   url: "/a-propos",
 });
 
@@ -91,7 +91,7 @@ export default function AProposPage() {
           <div className="relative mx-auto max-w-[880px] px-8">
             <Eyebrow className="mb-6">À propos</Eyebrow>
             <h1 className="text-4xl font-extrabold tracking-tight text-white md:text-5xl">
-              Trois techniciens, huit ans d&apos;expérience en sécurité incendie
+              Trois techniciens en sécurité incendie, depuis 2021
             </h1>
             <p className="mt-5 text-lg text-white/60">
               MISI assure la maintenance, l&apos;installation et la vérification de vos équipements de sécurité
@@ -105,7 +105,7 @@ export default function AProposPage() {
             <div>
               <h2 className="mb-3 text-2xl font-bold text-white">Notre équipe</h2>
               <p className="leading-7 text-white/60">
-                Notre équipe compte trois techniciens, avec huit ans d&apos;expérience dans la sécurité incendie.
+                MISI a été créée en 2021. Notre équipe compte trois techniciens spécialisés en sécurité incendie.
                 Nous intervenons sur des sites variés : établissements recevant du public, sites patrimoniaux et
                 sites industriels classés ICPE.
               </p>
@@ -148,7 +148,7 @@ export default function AProposPage() {
             <div>
               <h2 className="mb-3 text-2xl font-bold text-white">Nous contacter</h2>
               <p className="leading-7 text-white/60">
-                1 bis Chemin de la Renauderie, 89150 Dollot
+                1 chemin de la Renauderie, 89150 Dollot
                 <br />
                 Du lundi au vendredi, de 8h30 à 17h30
                 <br />

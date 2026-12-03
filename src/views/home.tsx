@@ -210,7 +210,7 @@ export const HomeView = () => {
                   "Devis gratuit et sans engagement",
                   "Réponse sous 24h ouvrées",
                   "Conseil réglementaire inclus",
-                  "Tarification transparente",
+                  "Prix sur devis, détaillé poste par poste",
                   "Intervention partout en France",
                 ].map((perk) => (
                   <div key={perk} className="flex items-center gap-3 text-sm text-white/60">

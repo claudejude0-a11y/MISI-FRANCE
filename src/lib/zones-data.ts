@@ -71,9 +71,9 @@ export const zones: Zone[] = [
     slug: "paris",
     name: "Paris (75)",
     kind: "city",
-    titleTag: "Entreprise de sécurité incendie à Paris (75) — Extincteurs, BAES, RIA | MISI",
+    titleTag: "Sécurité incendie à Paris (75) | MISI",
     metaDescription:
-      "MISI, entreprise de sécurité incendie à Paris : vérification et maintenance d'extincteurs, BAES, RIA, désenfumage et portes coupe-feu. Devis gratuit.",
+      "MISI, entreprise de sécurité incendie à Paris : vérification et maintenance d'extincteurs, BAES, RIA, désenfumage, portes coupe-feu. Devis gratuit.",
     label: "Zone d'intervention",
     h1: "Sécurité incendie à Paris",
     intro:
@@ -90,9 +90,9 @@ export const zones: Zone[] = [
     slug: "yonne-89",
     name: "Yonne (89)",
     kind: "department",
-    titleTag: "Entreprise de sécurité incendie dans l'Yonne (89) | MISI",
+    titleTag: "Sécurité incendie dans l'Yonne (89) | MISI",
     metaDescription:
-      "MISI, votre entreprise de sécurité incendie dans l'Yonne (89) : maintenance et installation d'extincteurs, RIA, BAES, désenfumage, alarme incendie. Devis gratuit.",
+      "MISI, sécurité incendie dans l'Yonne (89) : maintenance et installation d'extincteurs, RIA, BAES, désenfumage, alarme incendie. Devis gratuit.",
     label: "Zone d'intervention",
     h1: "Sécurité incendie dans l'Yonne (89)",
     intro:
@@ -122,9 +122,9 @@ export const zones: Zone[] = [
     slug: "seine-et-marne-77",
     name: "Seine-et-Marne (77)",
     kind: "department",
-    titleTag: "Entreprise de sécurité incendie en Seine-et-Marne (77) | MISI",
+    titleTag: "Sécurité incendie en Seine-et-Marne (77) | MISI",
     metaDescription:
-      "Sécurité incendie en Seine-et-Marne (77) : extincteurs, RIA, BAES, désenfumage, poteaux incendie. MISI est basée à Dollot, tout près du 77. Devis gratuit.",
+      "Extincteurs, RIA, BAES, désenfumage, poteaux incendie en Seine-et-Marne (77). MISI est basée à Dollot, près du 77. Devis gratuit.",
     label: "Zone d'intervention",
     h1: "Sécurité incendie en Seine-et-Marne (77)",
     intro:
@@ -155,9 +155,9 @@ export const zones: Zone[] = [
     slug: "auxerre",
     name: "Auxerre",
     kind: "city",
-    titleTag: "Sécurité incendie à Auxerre (89) — Extincteurs, BAES, RIA | MISI",
+    titleTag: "Sécurité incendie à Auxerre (89) | MISI",
     metaDescription:
-      "Maintenance et installation d'équipements de sécurité incendie à Auxerre : extincteurs, RIA, BAES, désenfumage, alarme incendie. Intervention rapide, devis gratuit.",
+      "Maintenance et installation d'équipements de sécurité incendie à Auxerre : extincteurs, RIA, BAES, désenfumage, alarme. Devis gratuit.",
     label: "Yonne (89)",
     h1: "Sécurité incendie à Auxerre",
     intro:
@@ -174,9 +174,9 @@ export const zones: Zone[] = [
     slug: "sens",
     name: "Sens",
     kind: "city",
-    titleTag: "Entreprise de sécurité incendie à Sens (89) : extincteurs, BAES, RIA | MISI",
+    titleTag: "Sécurité incendie à Sens (89) | MISI",
     metaDescription:
-      "MISI, entreprise de sécurité incendie près de Sens : vérification et installation d'extincteurs, BAES, RIA, alarmes et poteaux incendie. Devis gratuit.",
+      "MISI, près de Sens : vérification et installation d'extincteurs, BAES, RIA, alarmes et poteaux incendie. Devis gratuit.",
     label: "Yonne (89)",
     h1: "Entreprise de sécurité incendie à Sens",
     intro:
@@ -227,9 +227,9 @@ export const zones: Zone[] = [
     slug: "joigny",
     name: "Joigny",
     kind: "city",
-    titleTag: "Sécurité incendie à Joigny (89) — Extincteurs, BAES, RIA | MISI",
+    titleTag: "Sécurité incendie à Joigny (89) | MISI",
     metaDescription:
-      "Entreprise de sécurité incendie à Joigny (89) : maintenance et installation d'extincteurs, RIA, BAES, désenfumage, alarme incendie. Intervention rapide, devis gratuit.",
+      "Sécurité incendie à Joigny (89) : maintenance et installation d'extincteurs, RIA, BAES, désenfumage, alarme incendie. Devis gratuit.",
     label: "Yonne (89)",
     h1: "Sécurité incendie à Joigny",
     intro:
@@ -246,9 +246,9 @@ export const zones: Zone[] = [
     slug: "avallon",
     name: "Avallon",
     kind: "city",
-    titleTag: "Sécurité incendie à Avallon (89) — Extincteurs, BAES, RIA | MISI",
+    titleTag: "Sécurité incendie à Avallon (89) | MISI",
     metaDescription:
-      "MISI intervient à Avallon et dans l'Avallonnais pour la maintenance et l'installation d'extincteurs, RIA, BAES, désenfumage et alarme incendie. Devis gratuit.",
+      "MISI intervient à Avallon et dans l'Avallonnais : extincteurs, RIA, BAES, désenfumage et alarme incendie. Devis gratuit.",
     label: "Yonne (89)",
     h1: "Sécurité incendie à Avallon",
     intro:
@@ -265,9 +265,9 @@ export const zones: Zone[] = [
     slug: "migennes",
     name: "Migennes",
     kind: "city",
-    titleTag: "Sécurité incendie à Migennes (89) — Extincteurs, BAES, RIA | MISI",
+    titleTag: "Sécurité incendie à Migennes (89) | MISI",
     metaDescription:
-      "Sécurité incendie à Migennes (89) : maintenance et installation d'extincteurs, RIA, BAES, désenfumage, alarme incendie pour ERP et industries. Devis gratuit.",
+      "Maintenance et installation d'extincteurs, RIA, BAES, désenfumage et alarme incendie à Migennes, pour ERP et industries. Devis gratuit.",
     label: "Yonne (89)",
     h1: "Sécurité incendie à Migennes",
     intro:
@@ -284,9 +284,9 @@ export const zones: Zone[] = [
     slug: "ile-de-france",
     name: "Île-de-France",
     kind: "region",
-    titleTag: "Entreprise de sécurité incendie en Île-de-France (75, 77, 78, 91 à 95) | MISI",
+    titleTag: "Sécurité incendie en Île-de-France | MISI",
     metaDescription:
-      "MISI intervient dans toute l'Île-de-France : extincteurs, BAES, RIA, désenfumage, alarmes et CATI. Interventions à Paris, en 77, 91, 93 et 94. Devis gratuit.",
+      "MISI intervient en Île-de-France : extincteurs, BAES, RIA, désenfumage, alarmes, CATI. Interventions faites à Paris, en 77, 91, 93 et 94. Devis gratuit.",
     label: "Zone d'intervention",
     h1: "Entreprise de sécurité incendie en Île-de-France",
     intro:

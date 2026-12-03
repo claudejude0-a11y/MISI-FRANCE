@@ -76,7 +76,7 @@ export function FooterMini() {
         <div className="mx-auto flex max-w-[1240px] flex-col gap-4 px-8 text-sm text-white/60 md:flex-row md:items-center md:justify-between">
           <div className="text-center md:text-left">
             <p>© 2026 MISI — Maintenance Installation Sécurité Incendie</p>
-            <p className="mt-1">1 bis Chemin de la Renauderie, 89150 Dollot — du lundi au vendredi, 8h30–17h30</p>
+            <p className="mt-1">1 chemin de la Renauderie, 89150 Dollot — du lundi au vendredi, 8h30–17h30</p>
           </div>
           <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
             <a href="tel:+33750644854" className="font-semibold text-white transition hover:text-red-light">

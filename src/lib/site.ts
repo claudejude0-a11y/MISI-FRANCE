@@ -46,7 +46,7 @@ export const siteConfig = {
     /** Numéro public au format E.164 (confirmé : identique aux mentions légales, footer et page contact). */
     phone: "+33750644854",
     address: {
-      street: "1 bis Chemin de la Renauderie",
+      street: "1 chemin de la Renauderie",
       locality: "Dollot",
       postalCode: "89150",
       region: "Bourgogne-Franche-Comté",

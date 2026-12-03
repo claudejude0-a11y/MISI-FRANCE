@@ -9,9 +9,9 @@ import { generateMetadata as buildMetadata } from "@/utils/seo/generate-page-met
 import { getBreadcrumbStructuredData } from "@/utils/seo/structured-data";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Guides sécurité incendie : obligations, vérifications, registre | MISI",
+  title: "Guides sécurité incendie : obligations, contrôles | MISI",
   description:
-    "Nos réponses aux questions fréquentes : vérification des extincteurs et des BAES, obligations, registre de sécurité, plan d'évacuation, prix et intervention.",
+    "Réponses aux questions fréquentes : vérification des extincteurs et BAES, obligations, registre de sécurité, plan d'évacuation, prix d'une intervention.",
   url: "/guides",
 });
 

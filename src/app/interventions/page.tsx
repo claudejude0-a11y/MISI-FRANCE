@@ -15,9 +15,9 @@ import { generateMetadata as buildMetadata } from "@/utils/seo/generate-page-met
 import { getBreadcrumbStructuredData } from "@/utils/seo/structured-data";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Nos interventions sécurité incendie : Yonne, Seine-et-Marne, Île-de-France | MISI",
+  title: "Nos interventions incendie : Yonne, Île-de-France | MISI",
   description:
-    "Les villes où MISI est intervenue en 2026 : vérification d'extincteurs, BAES, RIA, poteaux incendie, alarmes type 4, CATI et désenfumage, de l'Yonne à l'Île-de-France.",
+    "Villes où MISI est intervenue en 2026 : extincteurs, BAES, RIA, poteaux incendie, alarmes type 4, CATI et désenfumage, de l'Yonne à l'Île-de-France.",
   url: "/interventions",
 });
 

@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   title: "Mentions légales | MISI",
   description: "Mentions légales du site MISI — Maintenance Installation Sécurité Incendie.",
   robots: { index: false },
+  alternates: { canonical: "/mentions-legales" },
 };
 
 export default function MentionsLegalesPage() {
@@ -33,6 +34,8 @@ export default function MentionsLegalesPage() {
               Société par actions simplifiée (SAS) au capital de 500 €
               <br />
               Siège social : 22 lieu-dit Les Chevillots, 89150 Courtoin
+              <br />
+              Établissement : 1 chemin de la Renauderie, 89150 Dollot — SIRET : 904 532 777 00037
               <br />
               RCS Sens 904 532 777 — SIRET : 904 532 777 00029 — Code APE 4669C
               <br />
