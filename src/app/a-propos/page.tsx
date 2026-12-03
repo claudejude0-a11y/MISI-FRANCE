@@ -102,7 +102,7 @@ export default function AProposPage() {
             <div>
               <h2 className="mb-3 text-2xl font-bold text-white">Notre équipe</h2>
               <p className="leading-7 text-white/60">
-                MISI a été créée en 2021. Notre équipe compte trois techniciens spécialisés en sécurité incendie, formés et qualifiés sur l&apos;ensemble des équipements que nous vérifions.
+                MISI a été créée en 2021 et est dirigée par son président, Vincent Adobet. Notre équipe compte trois techniciens spécialisés en sécurité incendie, formés et qualifiés sur l&apos;ensemble des équipements que nous vérifions.
                 Nous intervenons sur des sites variés : établissements recevant du public, sites patrimoniaux et
                 sites industriels classés ICPE.
               </p>
