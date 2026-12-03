@@ -35,17 +35,31 @@ export function FooterMini() {
       {/* Une seule zone « où intervenons-nous » : carte réelle (IGN Admin Express)
           + liens fixes vers les pages de villes, sans défilement. */}
       <nav aria-labelledby="footer-zones" className="border-b border-white/8 py-10">
-        <div className="mx-auto grid max-w-[1240px] items-center gap-8 px-8 md:grid-cols-[minmax(0,420px)_minmax(0,1fr)] md:gap-14">
+        <div className="mx-auto grid max-w-[1240px] items-center gap-8 px-8 md:grid-cols-[minmax(0,560px)_minmax(0,1fr)] md:gap-14">
           <figure className="order-2 md:order-1">
-            <img
-              src="/images/carte-interventions.svg"
-              alt={`Carte de France : ${interventionsCityCount} villes où MISI est intervenu et son établissement de Dollot (Yonne)`}
-              width={600}
-              height={578}
-              loading="lazy"
-              decoding="async"
-              className="h-auto w-full max-w-[420px]"
-            />
+            <div className="flex flex-col gap-4 sm:flex-row sm:items-end">
+              <img
+                src="/images/carte-interventions.svg"
+                alt={`Carte de France : ${interventionsCityCount} villes où MISI est intervenu et son établissement de Dollot (Yonne)`}
+                width={600}
+                height={578}
+                loading="lazy"
+                decoding="async"
+                className="h-auto w-full sm:w-[62%]"
+              />
+              <div className="w-full max-w-[300px] sm:w-[38%]">
+                <p className="mb-1.5 text-xs text-white/60">Zoom : Île-de-France et nord de l&apos;Yonne</p>
+                <img
+                  src="/images/carte-ile-de-france.svg"
+                  alt="Zoom sur l'Île-de-France et le nord de l'Yonne, avec les villes où MISI est intervenu"
+                  width={300}
+                  height={249}
+                  loading="lazy"
+                  decoding="async"
+                  className="h-auto w-full rounded-sm"
+                />
+              </div>
+            </div>
             <figcaption className="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-xs text-white/60">
               <span className="flex items-center gap-2">
                 <span aria-hidden="true" className="h-2.5 w-2.5 rounded-full bg-red-light" />
