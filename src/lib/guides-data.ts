@@ -20,6 +20,11 @@ export type Guide = {
   prestation?: string;
   /** Autres prestations qui renvoient vers ce guide. */
   alsoFor?: string[];
+  /** Guides proposés en « À lire aussi » (slugs). */
+  related: string[];
+  /** Dates réelles de publication et de dernière mise à jour (AAAA-MM-JJ). */
+  datePublished: string;
+  dateModified: string;
 };
 
 const INRS = {
@@ -45,6 +50,9 @@ export const guides: Guide[] = [
     answer:
       "Oui. Il faut prévoir une vérification tous les ans : elle est imposée au moins une fois par an dans les établissements recevant du public (ERP), et c'est la référence professionnelle dans les autres locaux.",
     prestation: "extincteurs",
+    related: ["registre-de-securite", "prix-et-deroulement-intervention", "obligations-securite-incendie-erp-entreprise-copropriete"],
+    datePublished: "2026-11-06",
+    dateModified: "2026-12-03",
     sections: [
       {
         h2: "Ce que disent les textes",
@@ -55,18 +63,51 @@ export const guides: Guide[] = [
         ],
       },
       {
-        h2: "Ce qui s'ajoute avec le temps",
+        h2: "Quel extincteur pour quel feu ?",
         bullets: [
-          "Inspection régulière : au moins tous les trois mois, de préférence tous les mois.",
-          "Maintenance approfondie : à 5 ans et à 15 ans.",
-          "Révision en atelier : à 10 ans.",
-          "Durée de vie : 20 ans pour les appareils à eau ou à poudre, selon la norme citée par l'INRS.",
+          "Eau pulvérisée avec additif : feux de solides (classe A) et de liquides (classe B). C'est l'appareil de base des bureaux, commerces et parties communes.",
+          "Poudre ABC : feux de solides, de liquides et de gaz (classes A, B et C). On la trouve souvent dans les parkings, les chaufferies et les ateliers.",
+          "CO₂ : feux de liquides et équipements électriques. Il ne laisse pas de résidu, d'où sa place près des armoires électriques et des salles informatiques.",
+        ],
+      },
+      {
+        h2: "Ce que contrôle le technicien pendant la visite annuelle",
+        paragraphs: [
+          "Chaque appareil est contrôlé un par un, selon notre procédure de maintenance :",
+        ],
+        bullets: [
+          "la présence du scellé et de la goupille de sécurité ;",
+          "l'état extérieur du corps : corrosion, chocs, déformations ;",
+          "la lisibilité du mode d'emploi, le flexible ou le diffuseur, la tête de commande ;",
+          "pour un CO₂, la pesée : au-delà de 10 % de perte, l'appareil est rechargé ;",
+          "pour un appareil à pression auxiliaire, l'ouverture et l'inspection intérieure, le contrôle de la poudre (pas de prise en masse) et la pesée de la cartouche de gaz, remplacée au-delà de 10 % de perte ;",
+          "pour un appareil à pression permanente, le contrôle du manomètre ;",
+          "le remplacement des joints, avec une membrane toujours neuve, puis la pose d'un nouveau scellé et d'une étiquette de maintenance datée.",
+        ],
+      },
+      {
+        h2: "Les échéances selon le type d'appareil",
+        bullets: [
+          "Inspection régulière par l'exploitant : au moins tous les trois mois, de préférence tous les mois (INRS).",
+          "Eau avec additif : visite chaque année, renouvellement de la charge à 5 ans et à 15 ans, révision en atelier à 10 ans, durée de vie de 20 ans.",
+          "Poudre : visite chaque année, durée de vie de 20 ans.",
+          "CO₂ : visite chaque année avec pesée, sans maintenance à 5 ans ; pas de durée de vie fixée, l'appareil est remplacé s'il n'est plus en état.",
+        ],
+      },
+      {
+        h2: "Ce que vous pouvez vérifier entre deux visites",
+        bullets: [
+          "L'extincteur est à sa place, visible, signalé et facile à atteindre.",
+          "Le scellé et la goupille sont en place : sinon, l'appareil a peut-être servi.",
+          "L'aiguille du manomètre est dans la zone verte, pour les appareils qui en ont un.",
+          "L'étiquette de vérification date de moins d'un an.",
+          "Un extincteur qui a servi, même un peu, doit être rechargé avant d'être remis en place.",
         ],
       },
       {
         h2: "Que devient la vérification dans le registre ?",
         paragraphs: [
-          "Chaque vérification est notée sur l'appareil et consignée dans le registre de sécurité. MISI signe le registre à la fin du passage et envoie son rapport par e-mail.",
+          "Chaque vérification est notée sur l'appareil et consignée dans le registre de sécurité. MISI signe le registre à la fin du passage et envoie son rapport par e-mail. Le rapport signale les appareils à recharger, à réviser ou à remplacer, avec leur emplacement.",
         ],
       },
     ],
@@ -81,6 +122,9 @@ export const guides: Guide[] = [
     answer:
       "Un BAES se contrôle à trois rythmes : un essai de basculement chaque mois, un contrôle d'autonomie tous les six mois et une vérification générale chaque année.",
     prestation: "baes",
+    related: ["registre-de-securite", "obligations-securite-incendie-erp-entreprise-copropriete", "plan-evacuation-obligatoire"],
+    datePublished: "2026-11-06",
+    dateModified: "2026-12-03",
     sections: [
       {
         h2: "Le calendrier",
@@ -91,10 +135,41 @@ export const guides: Guide[] = [
         ],
       },
       {
+        h2: "BAES d'évacuation et BAES d'ambiance",
+        paragraphs: [
+          "Le BAES d'évacuation porte un pictogramme : il signale les sorties et le chemin pour les atteindre. Le BAES d'ambiance, dit anti-panique, éclaire les grands locaux de façon diffuse pour que les occupants ne se retrouvent pas dans le noir. Les deux se vérifient de la même façon.",
+        ],
+      },
+      {
         h2: "Qui fait quoi ?",
         paragraphs: [
           "Les contrôles mensuels et semestriels peuvent être faits par l'exploitant ou une personne qualifiée. Certains blocs dits SATI réalisent eux-mêmes une partie des tests, mais il faut en suivre les résultats. La vérification annuelle est faite par un technicien, ou par un organisme accrédité ou une personne qualifiée sur les lieux de travail.",
-          "MISI peut réaliser ces passages semestriels et annuels et les inscrire au registre de sécurité.",
+          "MISI réalise la vérification annuelle et, sur demande, le passage semestriel, et les inscrit au registre de sécurité. L'essai mensuel reste en général à la charge de l'exploitant.",
+        ],
+      },
+      {
+        h2: "Blocs SATI : ce qui change",
+        paragraphs: [
+          "Un bloc SATI teste tout seul sa lampe, sa charge et son autonomie d'une heure. Son voyant indique le résultat : vert, le bloc est bon ; jaune, il a un défaut à traiter. Ces tests automatiques ne dispensent pas de regarder les voyants régulièrement, ni de la vérification annuelle.",
+        ],
+      },
+      {
+        h2: "Ce que fait MISI pendant la vérification annuelle",
+        bullets: [
+          "Coupure de l'alimentation normale : tous les blocs doivent s'allumer.",
+          "Essai de la télécommande : mise au repos des blocs, puis remise en fonction.",
+          "Contrôle d'une autonomie d'au moins une heure et contrôle des batteries.",
+          "Nettoyage des blocs et contrôle des pictogrammes.",
+          "Remise en charge : il faut environ 12 heures pour que les blocs retrouvent leur pleine autonomie.",
+          "Étiquette de vérification, rapport d'intervention et mise à jour du registre de sécurité.",
+        ],
+      },
+      {
+        h2: "Bon à savoir",
+        bullets: [
+          "Après l'essai d'autonomie, les blocs sont déchargés pendant plusieurs heures : mieux vaut planifier ce contrôle en dehors des heures d'ouverture.",
+          "Une autonomie inférieure à une heure signale le plus souvent une batterie à remplacer.",
+          "Un bloc masqué par une étagère, une enseigne ou une cloison ne joue plus son rôle, même s'il fonctionne.",
         ],
       },
     ],
@@ -115,23 +190,52 @@ export const guides: Guide[] = [
       "Les fréquences de vérification à connaître pour les RIA, le désenfumage et les portes coupe-feu, selon le type de bâtiment.",
     answer:
       "En ERP, les équipements de sécurité se vérifient au moins une fois par an. Pour les portes coupe-feu, la fréquence dépend du bâtiment et du type de porte : il faut d'abord regarder les textes applicables.",
+    related: ["exutoires-desenfumage-verification", "registre-de-securite", "obligations-securite-incendie-erp-entreprise-copropriete"],
+    datePublished: "2026-11-06",
+    dateModified: "2026-12-03",
     sections: [
       {
         h2: "RIA",
         paragraphs: [
-          "La référence professionnelle (règle APSAD R5) prévoit une surveillance chaque trimestre, une maintenance chaque année et un contrôle de conformité après 10 ans.",
+          "La référence professionnelle (règle APSAD R5) prévoit une surveillance chaque trimestre, une maintenance chaque année et un contrôle de conformité après 10 ans. Voici ce que prévoit notre procédure de maintenance :",
+        ],
+        bullets: [
+          "Chaque trimestre : manœuvre des vannes, arrivée de l'eau jusqu'à la lance, essai à plein débit du RIA le plus défavorisé et d'un autre, et, s'il y a un surpresseur, démarrage, arrêt et pressions statique et dynamique.",
+          "Chaque année : vérification selon la norme NF EN 671-3, avec une pression d'au moins 0,25 MPa au RIA le plus éloigné, lance ouverte ; contrôle du clapet anti-retour, de l'anti-bélier et des moteurs de pompe.",
+          "Tous les 3 ans : nettoyage des réservoirs, s'il y en a.",
+          "Tous les 5 ans : remplacement de tous les joints.",
+          "Tous les 10 ans : analyse d'un échantillon de tuyauterie et rinçage du réseau.",
         ],
       },
       {
         h2: "Désenfumage",
         paragraphs: [
           "En ERP, le désenfumage se vérifie chaque année. Un contrôle tous les trois ans par un organisme agréé s'ajoute dans certains cas : désenfumage mécanique avec un système de sécurité incendie de catégorie A ou B. Dans les immeubles d'habitation concernés, l'arrêté de 1986 prévoit un contrôle au moins annuel.",
+          "Ce que nous contrôlons dépend du type de commande :",
+        ],
+        bullets: [
+          "Commande mécanique à câble : câble, poulies, fusible thermique, graissage et réarmement.",
+          "Commande pneumatique au CO₂ : cartouche de déclenchement, treuil, canalisations en cuivre.",
+          "Commande électrique : déclencheur, ventouse électromagnétique, détecteurs et liaison avec la centrale.",
         ],
       },
       {
         h2: "Portes coupe-feu",
         paragraphs: [
           "Nous n'avons pas trouvé de fréquence unique valable pour toutes les portes. L'exploitant doit s'assurer qu'elles fonctionnent correctement, et les portes automatiques des ERP demandent un contrat d'entretien. Nous définissons le suivi avec vous selon votre bâtiment.",
+        ],
+        bullets: [
+          "Porte battante : vantaux, joints intumescents, paumelles, ferme-porte et sa tension, jeux autour de la porte, dispositifs de déclenchement.",
+          "Porte coulissante : tablier, rails, câbles et fusibles, contrepoids, verrouillage, contacts de fin de course, déclencheurs thermiques ou électromagnétiques, vitesse de fermeture et synchronisation.",
+          "Dans les deux cas : réglage, lubrification et nettoyage.",
+        ],
+      },
+      {
+        h2: "Bon à savoir",
+        bullets: [
+          "Une porte coupe-feu calée ouverte ne protège plus rien. Si elle doit rester ouverte, elle doit être tenue par un dispositif qui la libère en cas d'alarme, comme une ventouse.",
+          "Un RIA dont l'accès est encombré ou dont le tuyau est mal enroulé perd de précieuses secondes le jour où il sert.",
+          "Après une rénovation de toiture, faites vérifier les exutoires : un ouvrant bloqué ou un câble arraché passe facilement inaperçu.",
         ],
       },
     ],
@@ -145,6 +249,9 @@ export const guides: Guide[] = [
       "Les principales obligations de sécurité incendie selon votre bâtiment : établissement recevant du public, lieu de travail ou immeuble d'habitation.",
     answer:
       "Les règles dépendent du bâtiment. Dans tous les cas, le responsable doit maintenir ses équipements en bon état et pouvoir prouver qu'ils sont vérifiés.",
+    related: ["verification-extincteurs-obligatoire", "registre-de-securite", "batiment-plusieurs-occupants-copropriete-securite-incendie"],
+    datePublished: "2026-11-06",
+    dateModified: "2026-11-26",
     sections: [
       {
         h2: "ERP",
@@ -208,6 +315,9 @@ export const guides: Guide[] = [
       "Le registre de sécurité rassemble les vérifications et travaux de sécurité incendie. Qui doit le tenir en ERP, en copropriété, et que contient-il ?",
     answer:
       "C'est le dossier qui prouve le suivi de la sécurité incendie d'un bâtiment. Il est exigé dans les ERP de catégories 1 à 4 et dans les immeubles d'habitation concernés par l'arrêté de 1986.",
+    related: ["obligations-securite-incendie-erp-entreprise-copropriete", "verification-extincteurs-obligatoire", "verification-baes"],
+    datePublished: "2026-11-06",
+    dateModified: "2026-12-03",
     sections: [
       {
         h2: "Qui doit le tenir ?",
@@ -220,13 +330,40 @@ export const guides: Guide[] = [
       {
         h2: "Que contient-il ?",
         paragraphs: [
-          "On y classe le dossier technique de l'installation, ainsi que les documents, rapports et attestations établis après une vérification ou des travaux (article MS 75).",
+          "On y classe le dossier technique de l'installation, ainsi que les documents, rapports et attestations établis après une vérification ou des travaux (article MS 75). Le Code de la construction et de l'habitation y ajoute les renseignements utiles au service de sécurité :",
+        ],
+        bullets: [
+          "l'état du personnel chargé du service incendie ;",
+          "les consignes générales et particulières en cas d'incendie ;",
+          "les dates des contrôles et vérifications, avec les observations faites ;",
+          "les dates, la nature des travaux d'aménagement et de transformation, et le nom des entreprises qui les ont réalisés.",
+        ],
+      },
+      {
+        h2: "Qui le consulte ?",
+        paragraphs: [
+          "Lors de ses visites, la commission de sécurité demande le registre : c'est lui qui montre que les équipements sont vérifiés et que les défauts relevés ont été traités. En cas de sinistre, c'est aussi la preuve que le suivi était fait.",
+        ],
+      },
+      {
+        h2: "Registre de sécurité et registre des exercices",
+        paragraphs: [
+          "Sur un lieu de travail, les essais et exercices d'évacuation, au moins tous les six mois, sont notés dans un registre tenu à la disposition de l'inspection du travail (article R4227-39). Beaucoup d'établissements les classent avec le registre de sécurité, pour tout avoir au même endroit.",
+        ],
+      },
+      {
+        h2: "Quelques conseils pour le tenir à jour",
+        bullets: [
+          "Un seul registre, rangé sur place et facile à trouver le jour d'une visite.",
+          "Un classement par équipement et par date : extincteurs, éclairage de sécurité, alarme, désenfumage, portes coupe-feu…",
+          "Pour chaque défaut relevé, la trace de sa correction : date, intervenant, travaux réalisés.",
+          "Les anciens rapports restent dans le registre : ils montrent le suivi dans la durée.",
         ],
       },
       {
         h2: "Comment MISI s'en occupe",
         paragraphs: [
-          "À la fin de l'intervention, le technicien signe le registre. Le rapport est ensuite envoyé par e-mail, pour être imprimé ou intégré au registre.",
+          "À la fin de l'intervention, le technicien inscrit dans le registre la date et la nature de la vérification, ainsi que ses observations, puis il le signe. Le rapport est ensuite envoyé par e-mail, pour être imprimé ou intégré au registre.",
         ],
       },
     ],
@@ -248,6 +385,9 @@ export const guides: Guide[] = [
     answer:
       "Oui, sous une forme qui dépend du bâtiment : consigne de sécurité incendie ou instructions d'évacuation sur les lieux de travail, plan d'intervention à chaque entrée dans les ERP, consignes et plans dans les halls des immeubles d'habitation.",
     prestation: "plans-signaletique",
+    related: ["obligations-securite-incendie-erp-entreprise-copropriete", "registre-de-securite", "verification-baes"],
+    datePublished: "2026-11-06",
+    dateModified: "2026-12-02",
     sections: [
       {
         h2: "Selon votre bâtiment",
@@ -329,6 +469,9 @@ export const guides: Guide[] = [
       "Tarif sur devis selon le nombre et le type d'équipements. Étude sur place pour un nouveau client, rapport envoyé sous 24 à 48 h pour un client suivi.",
     answer:
       "Le prix se fait sur devis, selon le nombre et le type d'équipements. Chaque intervention se fait sur rendez-vous. Pour un nouveau client, nous commençons par une étude sur place.",
+    related: ["verification-extincteurs-obligatoire", "verification-baes", "registre-de-securite"],
+    datePublished: "2026-11-06",
+    dateModified: "2026-12-03",
     sections: [
       {
         h2: "Vous êtes un nouveau client",
@@ -351,7 +494,44 @@ export const guides: Guide[] = [
       },
       {
         h2: "Ce qui détermine le prix",
-        paragraphs: ["Le nombre et le type d'équipements à traiter, ainsi que votre site. Le devis est gratuit."],
+        paragraphs: [
+          "Le devis est gratuit. Il dépend de plusieurs éléments :",
+        ],
+        bullets: [
+          "le nombre d'équipements à vérifier ;",
+          "leur type : un extincteur, un bloc d'éclairage, un RIA ou un poteau incendie ne demandent ni le même temps ni le même matériel ;",
+          "votre site : nombre de bâtiments, d'étages et facilité d'accès ;",
+          "les recharges, pièces ou appareils à remplacer, s'il y en a ;",
+          "une intervention ponctuelle ou un contrat de maintenance avec des passages planifiés.",
+        ],
+      },
+      {
+        h2: "Pourquoi nous n'affichons pas de prix",
+        paragraphs: [
+          "Deux sites avec le même nombre d'extincteurs peuvent demander un travail très différent, selon le type d'appareils, leur âge et leur accès. Un prix affiché au hasard serait faux pour la plupart des clients. Nous préférons un devis établi sur votre situation, détaillé poste par poste.",
+        ],
+      },
+      {
+        h2: "Nos délais",
+        bullets: [
+          "Réponse à votre demande sous 24 heures ouvrées.",
+          "Intervention sous 48 heures en cas d'urgence.",
+          "Rapport envoyé par e-mail sous 24 heures, 48 heures au maximum.",
+        ],
+      },
+      {
+        h2: "Pour préparer notre venue",
+        bullets: [
+          "Prévoir l'accès à tous les locaux concernés, y compris les locaux techniques.",
+          "Tenir le registre de sécurité à disposition du technicien.",
+          "Si vous changez de prestataire, nous transmettre le dernier rapport : il aide à repérer les échéances à venir.",
+        ],
+      },
+      {
+        h2: "Avec un contrat de maintenance",
+        paragraphs: [
+          "Les passages sont planifiés chaque année. Nous vous recontactons avant l'échéance suivante : vous n'avez pas à suivre vous-même les dates de vérification.",
+        ],
       },
     ],
     sources: [],
@@ -365,6 +545,9 @@ export const guides: Guide[] = [
     answer:
       "Un exutoire de fumée se vérifie au moins une fois par an, avec un essai de fonctionnement. C'est imposé dans les ERP et dans les immeubles d'habitation concernés, et c'est ce que demande l'INRS pour les lieux de travail.",
     prestation: "desenfumage",
+    related: ["verification-ria-desenfumage-portes-coupe-feu", "obligations-securite-incendie-erp-entreprise-copropriete", "registre-de-securite"],
+    datePublished: "2026-11-26",
+    dateModified: "2026-11-26",
     sections: [
       {
         h2: "À quoi sert un exutoire ?",
@@ -427,6 +610,9 @@ export const guides: Guide[] = [
       "Si le poteau ou la réserve d'eau vous appartient, l'entretien et les contrôles sont à votre charge. La fréquence dépend du règlement de votre département : au plus tous les trois ans dans l'Yonne, au moins tous les deux ans en Seine-et-Marne.",
     prestation: "hydrants",
     alsoFor: ["baches"],
+    related: ["obligations-securite-incendie-erp-entreprise-copropriete", "registre-de-securite", "prix-et-deroulement-intervention"],
+    datePublished: "2026-11-26",
+    dateModified: "2026-11-26",
     sections: [
       {
         h2: "Un point d'eau incendie, c'est quoi ?",
@@ -489,6 +675,9 @@ export const guides: Guide[] = [
       "Plusieurs ERP dans un bâtiment, commerce en pied d'immeuble, copropriété : qui est responsable de la sécurité incendie et des vérifications annuelles ?",
     answer:
       "Cela dépend du bâtiment. Plusieurs ERP regroupés dans un même bâtiment doivent avoir une direction unique, responsable de la sécurité. Dans un immeuble d'habitation, le propriétaire fait vérifier chaque année les équipements communs.",
+    related: ["obligations-securite-incendie-erp-entreprise-copropriete", "registre-de-securite", "plan-evacuation-obligatoire"],
+    datePublished: "2026-11-26",
+    dateModified: "2026-11-26",
     sections: [
       {
         h2: "Plusieurs ERP dans un même bâtiment",

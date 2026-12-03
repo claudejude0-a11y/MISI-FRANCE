@@ -5,7 +5,6 @@ import { Inview } from "@/components/animation/springs/in-view";
 import { AnimatedHeading } from "@/components/common/AnimatedHeading";
 import { Eyebrow } from "@/components/common/Eyebrow";
 import { IconArrowRight } from "@/components/icons";
-import { ClientsMarquee } from "@/components/home/ClientsMarquee";
 import { DevisForm } from "@/components/home/DevisForm";
 import { Faq } from "@/components/home/Faq";
 import { HeroSection } from "@/components/home/HeroSection";
@@ -16,8 +15,8 @@ import { Header } from "@/components/site/Header";
 import { secteurs } from "@/lib/prestations-data";
 
 const whyItems = [
-  { n: "01", title: "Expertise technique reconnue", text: "Nos techniciens sont formés et habilités sur l'ensemble des équipements. Nous restons à jour des évolutions réglementaires." },
-  { n: "02", title: "Conformité réglementaire garantie", text: "Chaque intervention est documentée. Registre de sécurité à jour, opposable lors des contrôles de commission de sécurité." },
+  { n: "01", title: "Expertise technique reconnue", text: "Nos techniciens sont formés et qualifiés sur l'ensemble des équipements. Nous restons à jour des évolutions réglementaires." },
+  { n: "02", title: "Conformité réglementaire documentée", text: "Chaque intervention est documentée. Registre de sécurité à jour, opposable lors des contrôles de commission de sécurité." },
   { n: "03", title: "Interlocuteur unique multiservices", text: "Un seul prestataire pour l'ensemble de vos équipements. Moins de coordination, plus d'efficacité." },
   { n: "04", title: "Réactivité & disponibilité", text: "Intervention sous 48h pour les urgences. Contrats de maintenance avec planification annuelle incluse." },
 ];
@@ -52,7 +51,7 @@ export const HomeView = () => {
         <div className="mx-auto flex max-w-[1240px] flex-wrap items-center justify-center gap-3.5 px-8 text-center">
           {[
             "Interventions conformes aux normes NF en vigueur",
-            "Techniciens habilités & assurés",
+            "Techniciens formés et qualifiés",
             "Registre de sécurité tenu à jour",
             "Rapport après chaque intervention",
           ].map((item, i, arr) => (
@@ -62,14 +61,6 @@ export const HomeView = () => {
             </span>
           ))}
         </div>
-      </section>
-
-      {/* CLIENTS — ils nous font confiance */}
-      <section className="border-b border-white/8 py-14">
-        <p className="font-tech mb-9 text-center text-[11px] tracking-[0.15em] text-white/60 uppercase">
-          Ils nous font confiance
-        </p>
-        <ClientsMarquee />
       </section>
 
       {/* SECTEURS */}

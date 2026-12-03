@@ -15,10 +15,9 @@ export const metadata: Metadata = buildMetadata({
   url: "/a-propos",
 });
 
-const interventions: { place: string; work: string; logo?: { src: string; alt: string } }[] = [
+const interventions: { place: string; work: string }[] = [
   {
-    place: "EHPAD Hovia à La Courneuve (93)",
-    logo: { src: "/images/clients/hovia.png", alt: "Logo Hovia" },
+    place: "EHPAD à La Courneuve (93)",
     work: "Vérification annuelle des extincteurs et vérification semestrielle des BAES : un passage tous les 6 mois pour l'éclairage de sécurité.",
   },
   {
@@ -27,12 +26,10 @@ const interventions: { place: string; work: string; logo?: { src: string; alt: s
   },
   {
     place: "Site classé ICPE à Gournay-Loizé (79)",
-    logo: { src: "/images/clients/scaprim-logo.jpg", alt: "Logo Groupe SCAPRIM" },
     work: "Vérification des extincteurs et des poteaux incendie.",
   },
   {
     place: "Site classé ICPE à Roullet-Saint-Estèphe (16)",
-    logo: { src: "/images/clients/scaprim-logo.jpg", alt: "Logo Groupe SCAPRIM" },
     work: "Vérification des extincteurs et des RIA.",
   },
 ];
@@ -105,7 +102,7 @@ export default function AProposPage() {
             <div>
               <h2 className="mb-3 text-2xl font-bold text-white">Notre équipe</h2>
               <p className="leading-7 text-white/60">
-                MISI a été créée en 2021. Notre équipe compte trois techniciens spécialisés en sécurité incendie.
+                MISI a été créée en 2021. Notre équipe compte trois techniciens spécialisés en sécurité incendie, formés et qualifiés sur l&apos;ensemble des équipements que nous vérifions.
                 Nous intervenons sur des sites variés : établissements recevant du public, sites patrimoniaux et
                 sites industriels classés ICPE.
               </p>
@@ -135,9 +132,6 @@ export default function AProposPage() {
               <ul className="grid gap-4 md:grid-cols-2">
                 {interventions.map((item) => (
                   <li key={item.place} className="rounded-2xl border border-white/8 bg-surface p-6">
-                    {item.logo && (
-                      <Image src={item.logo.src} alt={item.logo.alt} width={160} height={64} sizes="160px" className="mb-3 h-16 w-auto rounded bg-white p-1.5" />
-                    )}
                     <h3 className="mb-2 font-semibold text-white">{item.place}</h3>
                     <p className="text-sm leading-6 text-white/60">{item.work}</p>
                   </li>

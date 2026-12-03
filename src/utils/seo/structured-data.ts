@@ -107,6 +107,31 @@ export function getServiceStructuredData(name: string, description: string, path
   };
 }
 
+/** Article schema pour les guides, relié à l'organisation (auteur et éditeur). */
+export function getArticleStructuredData(a: {
+  headline: string;
+  description: string;
+  path: string;
+  datePublished: string;
+  dateModified: string;
+}) {
+  const { url } = siteConfig;
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: a.headline,
+    description: a.description,
+    url: `${url}${a.path}`,
+    mainEntityOfPage: `${url}${a.path}`,
+    inLanguage: "fr-FR",
+    datePublished: a.datePublished,
+    dateModified: a.dateModified,
+    image: `${url}${siteConfig.ogImage}`,
+    author: { "@type": "Organization", "@id": `${url}/#organization`, name: siteConfig.name, url },
+    publisher: { "@type": "Organization", "@id": `${url}/#organization`, name: siteConfig.name, logo: `${url}/logo.png` },
+  };
+}
+
 /** BreadcrumbList schema — le chemin de la page, de l'accueil à la page courante. */
 export function getBreadcrumbStructuredData(items: { name: string; path: string }[]) {
   return {

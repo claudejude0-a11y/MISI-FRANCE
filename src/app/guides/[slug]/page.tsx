@@ -7,7 +7,7 @@ import { FooterMini } from "@/components/site/FooterMini";
 import { Header } from "@/components/site/Header";
 import { getGuide, guides } from "@/lib/guides-data";
 import { generateMetadata as buildMetadata } from "@/utils/seo/generate-page-metadata";
-import { getBreadcrumbStructuredData } from "@/utils/seo/structured-data";
+import { getArticleStructuredData, getBreadcrumbStructuredData } from "@/utils/seo/structured-data";
 
 export function generateStaticParams() {
   return guides.map((g) => ({ slug: g.slug }));
@@ -28,6 +28,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   const { slug } = await params;
   const g = getGuide(slug);
   if (!g) notFound();
+  const related = g.related.map(getGuide).filter((r) => r !== undefined);
 
   return (
     <>
@@ -39,6 +40,20 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
               { name: "Guides", path: "/guides" },
               { name: g.title, path: `/guides/${g.slug}` },
             ]),
+          ),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            getArticleStructuredData({
+              headline: g.title,
+              description: g.description,
+              path: `/guides/${g.slug}`,
+              datePublished: g.datePublished,
+              dateModified: g.dateModified,
+            }),
           ),
         }}
       />
@@ -55,6 +70,12 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
             <Eyebrow className="mb-6">Guide</Eyebrow>
             <h1 className="text-3xl font-extrabold tracking-tight text-white md:text-5xl">{g.title}</h1>
             <p className="mt-5 text-lg text-white/70">{g.answer}</p>
+            <p className="mt-4 text-xs text-white/60">
+              Mis à jour le{" "}
+              <time dateTime={g.dateModified}>
+                {new Date(g.dateModified).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })}
+              </time>
+            </p>
           </div>
         </div>
 
@@ -96,6 +117,21 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
                 Demander un devis
               </Link>
             </div>
+
+            {related.length > 0 && (
+              <nav aria-label="Guides liés">
+                <h2 className="mb-3 text-xl font-bold text-white">À lire aussi</h2>
+                <ul className="flex flex-col gap-2">
+                  {related.map((r) => (
+                    <li key={r.slug}>
+                      <Link href={`/guides/${r.slug}`} className="inline-block py-1 text-white/70 underline hover:text-white">
+                        {r.title}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            )}
 
             {g.sources.length > 0 && (
               <div>
