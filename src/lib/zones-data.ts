@@ -161,11 +161,35 @@ export const zones: Zone[] = [
     label: "Yonne (89)",
     h1: "Sécurité incendie à Auxerre",
     intro:
-      "MISI accompagne les établissements d'Auxerre et de son agglomération pour la vérification, la maintenance et l'installation de leurs équipements de sécurité incendie.",
+      "MISI vérifie, entretient et installe les équipements de sécurité incendie des établissements d'Auxerre et de son agglomération, depuis son établissement de Dollot, dans le nord de l'Yonne.",
     h2: "Vos équipements de sécurité incendie à Auxerre",
     paragraphs: [
-      "Préfecture de l'Yonne, Auxerre concentre de nombreux ERP — commerces, bureaux, établissements scolaires, structures de santé — soumis à des obligations strictes de vérification incendie. MISI assure la conformité de vos extincteurs, BAES, RIA, portes coupe-feu et systèmes de désenfumage, avec un rapport d'intervention à chaque passage.",
-      "Basés dans l'Yonne, nous intervenons rapidement à Auxerre et dans les communes voisines (Monéteau, Appoigny, Saint-Georges-sur-Baulche, Perrigny) pour la maintenance périodique comme pour les installations neuves.",
+      "Préfecture de l'Yonne, Auxerre compte environ 35 000 habitants et de nombreux établissements recevant du public : commerces, bureaux, établissements scolaires, structures de santé. Leurs extincteurs, blocs de secours (BAES), robinets d'incendie armés (RIA), portes coupe-feu et systèmes de désenfumage doivent être vérifiés au moins une fois par an.",
+      "Notre établissement de Dollot se trouve à environ 60 km à vol d'oiseau d'Auxerre. Nous planifions vos vérifications annuelles et intervenons sous 48 heures en cas d'urgence, à Auxerre comme dans les communes voisines.",
+    ],
+    sections: [
+      {
+        h2: "ERP à Auxerre : ce que vérifie la commission de sécurité",
+        bullets: [
+          "Les équipements sont entretenus et vérifiés au moins une fois par an (articles MS 72 et MS 73 du règlement de sécurité).",
+          "Le registre de sécurité est obligatoire pour les ERP de catégories 1 à 4 : il rassemble les rapports de vérification et les travaux.",
+          "Pour la 5e catégorie, les règles sont adaptées, mais les moyens de secours doivent rester contrôlés et en état.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Intervenez-vous à Auxerre et dans son agglomération ?",
+        a: "Oui : Auxerre, Monéteau, Appoigny, Saint-Georges-sur-Baulche, Perrigny et les communes voisines, comme le reste de l'Yonne.",
+      },
+      {
+        q: "Mon commerce d'Auxerre doit-il avoir un registre de sécurité ?",
+        a: "Il est obligatoire pour les ERP de catégories 1 à 4. Pour un petit ERP de 5e catégorie sans locaux à sommeil, le règlement ne l'impose pas, mais il reste conseillé pour prouver le suivi de vos équipements.",
+      },
+      {
+        q: "Combien coûte une vérification à Auxerre ?",
+        a: "Le prix dépend du nombre et du type d'équipements, pas de la ville. Le devis est gratuit, après une étude sur place pour un nouveau client.",
+      },
     ],
     communes: ["Auxerre", "Monéteau", "Appoigny", "Saint-Georges-sur-Baulche", "Perrigny", "Venoy"],
     areaServed: "Auxerre",
@@ -233,11 +257,36 @@ export const zones: Zone[] = [
     label: "Yonne (89)",
     h1: "Sécurité incendie à Joigny",
     intro:
-      "MISI accompagne les professionnels et collectivités de Joigny pour la maintenance et l'installation de leurs équipements de sécurité incendie.",
+      "MISI vérifie, entretient et installe les équipements de sécurité incendie des entreprises, commerces et collectivités de Joigny et du Jovinien, depuis son établissement de Dollot.",
     h2: "Vos obligations incendie à Joigny",
     paragraphs: [
-      "À Joigny, les ERP, ateliers et locaux professionnels sont soumis à des vérifications périodiques obligatoires. MISI assure la maintenance de vos extincteurs, BAES, RIA, portes coupe-feu et exutoires de désenfumage, ainsi que l'installation de systèmes d'alarme incendie de type 4.",
-      "Entreprise locale de l'Yonne, nous garantissons des délais courts et un interlocuteur unique pour l'ensemble de vos équipements à Joigny et alentours.",
+      "À Joigny, environ 9 000 habitants, les commerces du centre, les ateliers, les bureaux et les bâtiments publics ont tous des équipements de sécurité incendie à faire vérifier : extincteurs, blocs de secours (BAES), robinets d'incendie armés (RIA), portes coupe-feu, désenfumage et alarmes incendie de type 4.",
+      "Joigny est à environ 34 km à vol d'oiseau de notre établissement de Dollot. Nous intervenons sous 48 heures en cas d'urgence et pouvons planifier vos passages annuels.",
+    ],
+    sections: [
+      {
+        h2: "Entreprises et ateliers : ce que prévoit le Code du travail",
+        bullets: [
+          "Au moins un extincteur portatif à eau pulvérisée pour 200 m² et par niveau, plus des appareils adaptés aux risques particuliers, comme un CO₂ près des armoires électriques (article R4227-29).",
+          "Une consigne de sécurité incendie ou des instructions d'évacuation, selon l'effectif et l'activité (article R4227-37).",
+          "Des essais et exercices au moins tous les six mois, notés dans un registre (article R4227-39).",
+          "Une vérification annuelle des extincteurs, référence de la norme NF S 61-919.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Intervenez-vous à Joigny et dans les communes autour ?",
+        a: "Oui : Joigny, Cézy, Saint-Aubin-sur-Yonne, Villecien, Brion et le reste de l'Yonne.",
+      },
+      {
+        q: "Combien d'extincteurs faut-il dans un atelier ?",
+        a: "Au moins un extincteur à eau pulvérisée pour 200 m² et par niveau, plus des appareils adaptés aux risques particuliers. Nous le vérifions lors de l'étude sur place.",
+      },
+      {
+        q: "Quand reçoit-on le rapport d'intervention ?",
+        a: "Par e-mail, sous 24 heures et au plus tard 48 heures après le passage du technicien.",
+      },
     ],
     communes: ["Joigny", "Migennes", "Cézy", "Saint-Aubin-sur-Yonne", "Villecien", "Brion"],
     areaServed: "Joigny",
@@ -252,11 +301,39 @@ export const zones: Zone[] = [
     label: "Yonne (89)",
     h1: "Sécurité incendie à Avallon",
     intro:
-      "MISI assure la conformité incendie des établissements d'Avallon et de l'Avallonnais : vérification, maintenance et installation de vos équipements.",
+      "MISI vérifie, entretient et installe les équipements de sécurité incendie des établissements d'Avallon et de l'Avallonnais, depuis son établissement de Dollot.",
     h2: "Sécurité incendie à Avallon et dans l'Avallonnais",
     paragraphs: [
-      "Au sud de l'Yonne, Avallon et ses communes rurales comptent de nombreux commerces, hébergements touristiques et établissements publics soumis à la réglementation incendie. MISI prend en charge la vérification de vos extincteurs, la maintenance des BAES, RIA et systèmes de désenfumage, ainsi que le contrôle des portes coupe-feu.",
-      "Notre implantation dans l'Yonne nous permet de desservir l'ensemble de l'Avallonnais avec réactivité, pour la maintenance périodique comme pour les projets d'installation.",
+      "Sous-préfecture du sud de l'Yonne, Avallon est la porte du Morvan et de Vézelay, dont la basilique est inscrite au patrimoine mondial de l'Unesco. Le secteur compte des commerces, des établissements publics et de nombreux hébergements touristiques, qui reçoivent du public et parfois le font dormir sur place.",
+      "Avallon se trouve à environ 100 km à vol d'oiseau de notre établissement de Dollot. Nous planifions vos vérifications annuelles et intervenons sous 48 heures en cas d'urgence.",
+    ],
+    sections: [
+      {
+        h2: "Hôtels, gîtes et établissements qui hébergent du public",
+        paragraphs: [
+          "Un établissement où le public dort a des enjeux particuliers : les occupants doivent être alertés et trouver la sortie, de nuit, dans des lieux qu'ils connaissent mal. Les points à suivre en priorité :",
+        ],
+        bullets: [
+          "l'alarme incendie et ses déclencheurs manuels, testés lors de la vérification ;",
+          "les blocs de secours (BAES), qui balisent les sorties si le courant est coupé ;",
+          "les plans d'évacuation affichés, à jour après chaque réaménagement ;",
+          "les extincteurs, vérifiés chaque année, et le registre de sécurité, où sont notées les vérifications.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Intervenez-vous à Avallon, Vézelay et dans le Morvan icaunais ?",
+        a: "Oui : Avallon, Vézelay, Sauvigny-le-Bois, Girolles, Sermizelles, Quarré-les-Tombes et le reste de l'Yonne.",
+      },
+      {
+        q: "Faites-vous les plans d'évacuation pour un hôtel ou un gîte ?",
+        a: "Oui. Nous relevons les locaux, concevons les plans d'évacuation et d'intervention, les imprimons sur un support durable et les posons.",
+      },
+      {
+        q: "À quelle fréquence vérifier les blocs de secours ?",
+        a: "Un essai chaque mois par l'exploitant, un contrôle d'autonomie tous les six mois et une vérification générale chaque année, que nous réalisons.",
+      },
     ],
     communes: ["Avallon", "Sauvigny-le-Bois", "Girolles", "Sermizelles", "Vézelay", "Quarré-les-Tombes"],
     areaServed: "Avallon",
@@ -271,11 +348,42 @@ export const zones: Zone[] = [
     label: "Yonne (89)",
     h1: "Sécurité incendie à Migennes",
     intro:
-      "MISI intervient à Migennes pour la maintenance et l'installation des équipements de sécurité incendie des ERP, industries et collectivités.",
+      "MISI vérifie, entretient et installe les équipements de sécurité incendie des entreprises, entrepôts, ERP et collectivités de Migennes, depuis son établissement de Dollot.",
     h2: "Maintenance incendie pour les entreprises de Migennes",
     paragraphs: [
-      "Ville industrielle et ferroviaire de l'Yonne, Migennes accueille ateliers, entrepôts et établissements recevant du public dont les équipements incendie doivent rester opérationnels en permanence. MISI assure la vérification des extincteurs et RIA, la maintenance des BAES et du désenfumage, et l'installation d'alarmes incendie.",
-      "Proches de Migennes, nous garantissons un suivi régulier et des interventions rapides sur l'ensemble de vos équipements.",
+      "Ville ferroviaire de l'Yonne, autour de la gare de Laroche-Migennes, Migennes accueille des ateliers, des entrepôts et des établissements recevant du public. Sur ces sites, les équipements à suivre sont souvent plus nombreux : robinets d'incendie armés, désenfumage, portes coupe-feu, poteaux incendie privés.",
+      "Migennes est à environ 44 km à vol d'oiseau de notre établissement de Dollot. Nous intervenons sous 48 heures en cas d'urgence et planifions vos vérifications périodiques.",
+    ],
+    sections: [
+      {
+        h2: "Ateliers et entrepôts : les équipements à suivre",
+        bullets: [
+          "RIA : surveillance chaque trimestre, vérification annuelle selon la norme NF EN 671-3, joints remplacés tous les 5 ans.",
+          "Désenfumage et exutoires : vérification au moins annuelle, avec un essai de fonctionnement.",
+          "Portes coupe-feu battantes ou coulissantes : contrôle des déclencheurs, du ferme-porte ou du contrepoids, de la fermeture complète.",
+          "Extincteurs : vérification annuelle, avec des appareils adaptés aux risques (CO₂ près des armoires électriques, poudre près des zones de stockage).",
+        ],
+      },
+      {
+        h2: "Poteaux incendie privés dans l'Yonne",
+        paragraphs: [
+          "Si un poteau incendie ou une réserve d'eau se trouve sur votre terrain et vous appartient, son entretien et ses contrôles sont à votre charge. Le règlement départemental de défense extérieure contre l'incendie de l'Yonne prévoit un contrôle technique au plus tous les trois ans, avec un compte rendu envoyé à la mairie, au service public de la DECI et au SDIS. Nous réalisons l'essai de débit et de pression et vous remettons le rapport avec les mesures.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Intervenez-vous à Migennes et dans les communes autour ?",
+        a: "Oui : Migennes, Laroche-Saint-Cydroine, Cheny, Bonnard, Charmoy, Épineau-les-Voves et le reste de l'Yonne.",
+      },
+      {
+        q: "Qui doit contrôler un poteau incendie situé sur le terrain d'une entreprise ?",
+        a: "S'il appartient à l'entreprise, c'est elle qui en a la charge. Nous réalisons le contrôle de débit et de pression et vous remettons un rapport avec les mesures.",
+      },
+      {
+        q: "Combien coûte la maintenance des RIA ?",
+        a: "Le prix dépend du nombre de RIA et de l'installation, avec ou sans surpresseur. Le devis est gratuit, après une étude sur place.",
+      },
     ],
     communes: ["Migennes", "Laroche-Saint-Cydroine", "Cheny", "Bonnard", "Charmoy", "Épineau-les-Voves"],
     areaServed: "Migennes",
