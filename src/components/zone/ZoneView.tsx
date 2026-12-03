@@ -6,7 +6,7 @@ import { Eyebrow } from "@/components/common/Eyebrow";
 import { IconArrowRight } from "@/components/icons";
 import { FooterMini } from "@/components/site/FooterMini";
 import { Header } from "@/components/site/Header";
-import { generalGuides } from "@/lib/guides-data";
+import { zoneGuides } from "@/lib/guides-data";
 import { InterventionSentence } from "@/components/common/InterventionSentence";
 import { getInterventionGroups, zoneDepartments } from "@/lib/interventions-data";
 import { zonePrestationLinks, zones, type Zone } from "@/lib/zones-data";
@@ -38,7 +38,7 @@ export function ZoneView({ z }: { z: Zone }) {
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_60%_80%_at_0%_50%,rgba(230,48,48,0.1)_0%,transparent_60%)]" />
         <div className="relative mx-auto max-w-[1240px] px-8">
           <div className="font-tech mb-6 flex items-center gap-2 text-[11px] text-white/60">
-            <Link href="/" className="hover:text-white">Accueil</Link>
+            <Link href="/" className="inline-block py-1.5 hover:text-white">Accueil</Link>
             <span className="text-red/50">/</span>
             <span className="text-white/50">Zones d&apos;intervention</span>
             <span className="text-red/50">/</span>
@@ -189,7 +189,7 @@ export function ZoneView({ z }: { z: Zone }) {
                 {otherZones.map((other) => (
                   <li key={other.slug} className="flex items-center gap-2.5 border-b border-white/8 py-2.5 text-sm last:border-0">
                     <span className="text-xs text-red">→</span>
-                    <Link href={`/zones/${other.slug}`} className="text-white/60 transition hover:text-white">
+                    <Link href={`/zones/${other.slug}`} className="inline-block py-1 text-white/60 transition hover:text-white">
                       {other.name}
                     </Link>
                   </li>
@@ -197,11 +197,11 @@ export function ZoneView({ z }: { z: Zone }) {
               </ul>
             </div>
             <div className="rounded-[20px] border border-white/8 bg-surface p-6">
-              <h3 className="mb-4 text-sm font-semibold text-white">Questions fréquentes</h3>
+              <h3 className="mb-4 text-sm font-semibold text-white">Guides pratiques</h3>
               <ul className="flex flex-col gap-3 text-sm">
-                {generalGuides.map((g) => (
+                {zoneGuides.map((g) => (
                   <li key={g.slug}>
-                    <Link href={`/guides/${g.slug}`} className="text-white/60 transition hover:text-white">
+                    <Link href={`/guides/${g.slug}`} className="inline-block py-1 text-white/60 transition hover:text-white">
                       {g.title}
                     </Link>
                   </li>

@@ -731,6 +731,19 @@ export function getGuide(slug: string) {
   return guides.find((g) => g.slug === slug);
 }
 
+/** Guides affichés sur les pages de zone : équipements courants + questions générales. */
+export const zoneGuides = [
+  "verification-extincteurs-obligatoire",
+  "verification-baes",
+  "verification-ria-desenfumage-portes-coupe-feu",
+  "poteau-bache-incendie-prive-controle",
+  "registre-de-securite",
+  "obligations-securite-incendie-erp-entreprise-copropriete",
+  "prix-et-deroulement-intervention",
+]
+  .map((slug) => guides.find((g) => g.slug === slug))
+  .filter((g): g is Guide => Boolean(g));
+
 /** Guides utiles quel que soit le service ou la zone. */
 export const generalGuides = guides.filter((g) =>
   [

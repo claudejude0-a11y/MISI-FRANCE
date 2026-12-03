@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   description: "Politique de confidentialité et protection des données personnelles du site MISI.",
   robots: { index: false },
   alternates: { canonical: "/politique-de-confidentialite" },
+  openGraph: { url: "/politique-de-confidentialite", title: "Politique de confidentialité | MISI" },
 };
 
 export default function ConfidentialitePage() {

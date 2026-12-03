@@ -12,7 +12,7 @@ import { IconCheckCircle } from "@/components/icons";
 const stats = [
   { num: "11", suffix: "+", label: "Types d'équipements" },
   { num: "100", suffix: "%", label: "Interventions avec rapport" },
-  { num: "48", suffix: "h", label: "Délai d'intervention" },
+  { num: "48", suffix: "h", label: "Intervention urgente" },
   { num: "24", suffix: "h", label: "Réponse devis" },
 ];
 
@@ -20,7 +20,7 @@ export function HeroSection() {
   const sectionRef = useRef<HTMLElement>(null);
 
   return (
-    <section ref={sectionRef} className="relative overflow-hidden pt-44 pb-24 text-center [perspective:1000px]">
+    <section ref={sectionRef} className="relative overflow-hidden pt-32 pb-24 text-center sm:pt-44 [perspective:1000px]">
       {/* Background photo — technician at work, full-bleed with slow parallax */}
       <SpringTrigger
         trigger={sectionRef as React.RefObject<HTMLElement>}
@@ -70,11 +70,11 @@ export function HeroSection() {
           className="misi-rise mb-8 inline-flex items-center gap-1.5 rounded-full border border-red/20 bg-red/8 px-4 py-2 text-xs font-semibold text-red/90 backdrop-blur-sm"
         >
           <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-red-strong" />
-          Spécialiste sécurité incendie — Techniciens expérimentés
+          Sécurité incendie — techniciens formés et qualifiés
         </div>
 
         <h1
-          className="misi-rise mx-auto max-w-3xl text-4xl leading-tight font-extrabold tracking-tight text-white sm:text-5xl md:text-6xl"
+          className="misi-rise mx-auto max-w-3xl text-3xl leading-tight font-extrabold tracking-tight text-white sm:text-5xl md:text-6xl"
           style={{ "--misi-delay": "60ms" } as React.CSSProperties}
         >
           Entreprise de sécurité incendie,
@@ -88,7 +88,7 @@ export function HeroSection() {
           </p>
         </div>
 
-        <div className="misi-rise mt-10 flex flex-wrap justify-center gap-3" style={{ "--misi-delay": "220ms" } as React.CSSProperties}>
+        <div className="misi-rise mt-8 flex flex-wrap justify-center gap-3" style={{ "--misi-delay": "220ms" } as React.CSSProperties}>
           <AnimatedButton href="#devis" className="inline-flex items-center gap-2 rounded-full bg-red-strong px-7 py-3.5 text-sm font-semibold text-white shadow-[0_0_0_0_rgba(230,48,48,0.4)] hover:shadow-[0_10px_30px_0_rgba(230,48,48,0.35)]">
             <IconCheckCircle width={15} height={15} />
             Demander un devis gratuit

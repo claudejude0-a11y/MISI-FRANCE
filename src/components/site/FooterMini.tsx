@@ -33,7 +33,7 @@ export function FooterMini() {
             {zones.map((z) => (
               <li key={z.slug} className="flex items-center gap-3 text-sm whitespace-nowrap">
                 {dot}
-                <Link href={`/zones/${z.slug}`} className="text-white/70 transition hover:text-white">
+                <Link href={`/zones/${z.slug}`} className="inline-block py-1.5 text-white/70 transition hover:text-white">
                   {z.name}
                 </Link>
               </li>
@@ -82,10 +82,10 @@ export function FooterMini() {
             <a href="tel:+33750644854" className="font-semibold text-white transition hover:text-red-light">
               07 50 64 48 54
             </a>
-            <Link href="/interventions" className="transition hover:text-white">
+            <Link href="/interventions" className="inline-block py-1.5 transition hover:text-white">
               Nos interventions
             </Link>
-            <Link href="/guides" className="transition hover:text-white">
+            <Link href="/guides" className="inline-block py-1.5 transition hover:text-white">
               Guides et questions
             </Link>
             <Link href="/" className="text-red transition hover:text-white">

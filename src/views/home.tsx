@@ -15,7 +15,7 @@ import { Header } from "@/components/site/Header";
 import { secteurs } from "@/lib/prestations-data";
 
 const whyItems = [
-  { n: "01", title: "Expertise technique reconnue", text: "Nos techniciens sont formés et qualifiés sur l'ensemble des équipements. Nous restons à jour des évolutions réglementaires." },
+  { n: "01", title: "Techniciens formés et qualifiés", text: "Nos techniciens sont formés et qualifiés sur l'ensemble des équipements. Nous restons à jour des évolutions réglementaires." },
   { n: "02", title: "Conformité réglementaire documentée", text: "Chaque intervention est documentée. Registre de sécurité à jour, opposable lors des contrôles de commission de sécurité." },
   { n: "03", title: "Interlocuteur unique multiservices", text: "Un seul prestataire pour l'ensemble de vos équipements. Moins de coordination, plus d'efficacité." },
   { n: "04", title: "Réactivité & disponibilité", text: "Intervention sous 48h pour les urgences. Contrats de maintenance avec planification annuelle incluse." },

@@ -9,7 +9,7 @@ import {
 import { HomeView } from "@/views/home";
 
 export const metadata: Metadata = buildMetadata({
-  title: "MISI — Sécurité incendie Yonne, Seine-et-Marne, Île-de-France",
+  title: "MISI — Sécurité incendie Yonne, 77 et Île-de-France",
   description:
     "Vente, pose et vérification d'extincteurs, RIA, BAES, désenfumage. Yonne, Seine-et-Marne, Île-de-France et partout en France. Devis gratuit.",
   url: "/",

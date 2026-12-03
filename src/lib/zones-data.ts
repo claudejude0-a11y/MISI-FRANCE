@@ -80,8 +80,47 @@ export const zones: Zone[] = [
       "MISI intervient à Paris pour la vérification, la maintenance et l'installation de vos équipements de sécurité incendie.",
     h2: "Vos équipements de sécurité incendie à Paris",
     paragraphs: [
-      "Commerces, bureaux, hôtels, restaurants, établissements recevant du public, copropriétés : MISI accompagne les professionnels parisiens dans le suivi de leurs équipements de sécurité incendie, dans tous les arrondissements.",
+      "Commerces, bureaux, hôtels, restaurants, établissements recevant du public, copropriétés : MISI accompagne les professionnels parisiens dans le suivi de leurs équipements de sécurité incendie.",
       "Extincteurs, RIA, BAES, désenfumage, portes coupe-feu, alarme incendie : chaque passage donne lieu à un rapport d'intervention et à la mise à jour de votre registre de sécurité. Vous pouvez demander un devis gratuit en ligne ou nous appeler au 07 50 64 48 54.",
+    ],
+    sections: [
+      {
+        h2: "Commerces, bureaux, ERP : les vérifications à prévoir",
+        bullets: [
+          "ERP : les extincteurs, BAES, RIA, portes coupe-feu et le désenfumage sont vérifiés au moins une fois par an (articles MS 72 et MS 73 du règlement de sécurité).",
+          "Bureaux et locaux de travail : au moins un extincteur à eau pulvérisée pour 200 m² et par niveau, plus des appareils adaptés aux risques particuliers, comme un CO₂ près des armoires électriques (article R4227-29 du Code du travail).",
+          "Blocs de secours (BAES) : un essai chaque mois par l'exploitant, un contrôle d'autonomie tous les six mois et une vérification générale chaque année.",
+          "Registre de sécurité : obligatoire pour les ERP de catégories 1 à 4, il rassemble les rapports de vérification.",
+        ],
+      },
+      {
+        h2: "Immeubles partagés et copropriétés",
+        paragraphs: [
+          "Dans un immeuble parisien occupé par plusieurs commerces, bureaux ou logements, chaque occupant reste responsable des équipements de ses propres locaux. Les équipements des parties communes, eux, relèvent du propriétaire ou du syndic. Nous pouvons suivre les uns comme les autres.",
+        ],
+      },
+      {
+        h2: "Comment se passe une intervention",
+        bullets: [
+          "Nouveau client : rendez-vous, puis étude sur place du matériel et des locaux. Le devis est gratuit.",
+          "Le technicien vérifie chaque équipement et remplit le registre de sécurité.",
+          "Rapport d'intervention envoyé par e-mail sous 24 heures, 48 heures au maximum.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Intervenez-vous dans tout Paris ?",
+        a: "Oui, dans tous les arrondissements, ainsi que dans le reste de l'Île-de-France.",
+      },
+      {
+        q: "À quelle fréquence faut-il vérifier les extincteurs d'un commerce ou d'un bureau ?",
+        a: "Au moins une fois par an. Entre deux visites, l'exploitant contrôle que les appareils sont en place, accessibles et que le scellé n'a pas été retiré.",
+      },
+      {
+        q: "Combien coûte une vérification à Paris ?",
+        a: "Le prix dépend du nombre et du type d'équipements. Le devis est gratuit, après une étude sur place pour un nouveau client.",
+      },
     ],
     communes: ["Paris (75)", "Tous les arrondissements, du 1er au 20e"],
     areaServed: "Paris",
@@ -99,8 +138,43 @@ export const zones: Zone[] = [
       "MISI est votre partenaire de proximité pour la sécurité incendie dans tout le département de l'Yonne : vérification, maintenance et installation de vos équipements, en conformité avec la réglementation ERP et Code du travail.",
     h2: "Votre spécialiste sécurité incendie de proximité dans l'Yonne",
     paragraphs: [
-      "Implantée dans l'Yonne, l'entreprise MISI intervient auprès des ERP, des collectivités, des industries et des commerces du département pour assurer la conformité de leurs équipements de sécurité incendie. Notre proximité garantit des délais d'intervention courts et un suivi régulier de votre parc d'équipements.",
+      "Implantée dans l'Yonne, l'entreprise MISI intervient auprès des ERP, des collectivités, des industries et des commerces du département pour assurer la conformité de leurs équipements de sécurité incendie. Notre établissement se trouve à Dollot, dans le nord du département : nous planifions vos vérifications annuelles et intervenons sous 48 heures en cas d'urgence.",
       "De la vérification annuelle des extincteurs à l'installation d'un système d'alarme, en passant par la maintenance des BAES, des RIA et du désenfumage, nous couvrons l'ensemble de vos obligations réglementaires. Chaque intervention donne lieu à un rapport détaillé pour la mise à jour de votre registre de sécurité.",
+    ],
+    sections: [
+      {
+        h2: "Extincteurs : ce qu'il faut savoir",
+        bullets: [
+          "Vérification au moins une fois par an dans les ERP (article MS 73) ; c'est aussi la référence de la norme NF S 61-919 pour les lieux de travail.",
+          "Au moins un extincteur à eau pulvérisée pour 200 m² et par niveau dans les locaux de travail (article R4227-29 du Code du travail).",
+          "Appareils à eau avec additif : charge renouvelée à 5 et 15 ans, révision en atelier à 10 ans, durée de vie de 20 ans.",
+          "Lors de la visite, chaque appareil est contrôlé un par un : scellé, état du corps, pesée des CO₂, joints, puis pose d'une étiquette datée.",
+        ],
+      },
+      {
+        h2: "Poteaux incendie privés",
+        paragraphs: [
+          "Si un poteau incendie ou une réserve d'eau se trouve sur votre terrain et vous appartient, son contrôle est à votre charge. Le règlement départemental de défense extérieure contre l'incendie de l'Yonne prévoit un contrôle technique au plus tous les trois ans. Nous réalisons l'essai de débit et de pression et vous remettons le rapport avec les mesures.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Intervenez-vous dans tout le département de l'Yonne ?",
+        a: "Oui : Sens, Auxerre, Joigny, Avallon, Migennes, Tonnerre, Saint-Florentin, Toucy et toutes les autres communes du département.",
+      },
+      {
+        q: "En combien de temps pouvez-vous intervenir en cas d'urgence ?",
+        a: "Sous 48 heures. Les vérifications périodiques sont planifiées avec vous à l'avance.",
+      },
+      {
+        q: "Mon entreprise n'est pas un ERP : dois-je faire vérifier mes extincteurs ?",
+        a: "Oui. Le Code du travail impose des extincteurs adaptés et en état de fonctionner ; la vérification annuelle est la référence de la norme NF S 61-919.",
+      },
+      {
+        q: "Combien coûte une vérification dans l'Yonne ?",
+        a: "Le prix dépend du nombre et du type d'équipements. Le devis est gratuit, après une étude sur place pour un nouveau client.",
+      },
     ],
     communes: [
       "Auxerre",
@@ -134,6 +208,45 @@ export const zones: Zone[] = [
       "Entreprises, établissements recevant du public, copropriétés, sites industriels et domaines privés : nous suivons leurs extincteurs, RIA, BAES, désenfumage, portes coupe-feu et alarmes incendie. En Seine-et-Marne, nous assurons par exemple la maintenance de la détection incendie d'un château : déclencheurs manuels et signaux sonores d'évacuation.",
       "Vous avez un poteau incendie ou une réserve d'eau privée ? Le règlement départemental de défense extérieure contre l'incendie de Seine-et-Marne prévoit un contrôle au moins tous les deux ans, à la charge du propriétaire. Nous réalisons l'essai de débit et de pression et vous remettons un rapport avec les mesures.",
       "Chaque passage donne lieu à un rapport d'intervention et à la mise à jour de votre registre de sécurité. Vous pouvez demander un devis gratuit en ligne ou nous appeler au 07 50 64 48 54.",
+    ],
+    sections: [
+      {
+        h2: "Blocs de secours (BAES) : les contrôles à prévoir",
+        paragraphs: [
+          "Les blocs autonomes d'éclairage de sécurité balisent les sorties et les circulations quand le courant est coupé. Ils doivent fonctionner le jour où il faut évacuer :",
+        ],
+        bullets: [
+          "un essai chaque mois par l'exploitant, pour vérifier que les blocs passent en mode secours ;",
+          "un contrôle d'autonomie tous les six mois ;",
+          "une vérification générale chaque année, que nous réalisons, avec remplacement des blocs ou des batteries défaillants.",
+        ],
+      },
+      {
+        h2: "Extincteurs et désenfumage",
+        bullets: [
+          "Extincteurs : vérification au moins une fois par an, avec des appareils adaptés aux risques de chaque local.",
+          "Désenfumage et exutoires : vérification au moins annuelle, avec un essai de fonctionnement.",
+          "Portes coupe-feu : contrôle des déclencheurs, du ferme-porte et de la fermeture complète.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Intervenez-vous dans toute la Seine-et-Marne ?",
+        a: "Oui : Montereau-Fault-Yonne, Provins, Fontainebleau, Melun, Nemours, Chelles, Pontault-Combault et le reste du département.",
+      },
+      {
+        q: "Tous les combien faut-il contrôler un poteau incendie privé en Seine-et-Marne ?",
+        a: "Le règlement départemental prévoit un contrôle au moins tous les deux ans, à la charge du propriétaire. Nous réalisons l'essai de débit et de pression et remettons un rapport avec les mesures.",
+      },
+      {
+        q: "Qui teste les blocs de secours chaque mois ?",
+        a: "L'exploitant, avec un simple essai de passage en mode secours. Nous réalisons la vérification annuelle et le contrôle d'autonomie.",
+      },
+      {
+        q: "Combien coûte une vérification en Seine-et-Marne ?",
+        a: "Le prix dépend du nombre et du type d'équipements. Le devis est gratuit, après une étude sur place pour un nouveau client.",
+      },
     ],
     communes: [
       "Montereau-Fault-Yonne",

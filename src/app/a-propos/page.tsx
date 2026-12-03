@@ -109,6 +109,56 @@ export default function AProposPage() {
             </div>
 
             <div>
+              <h2 className="mb-3 text-2xl font-bold text-white">Notre façon de travailler</h2>
+              <ol className="flex list-decimal flex-col gap-2 pl-5 leading-7 text-white/60">
+                <li>
+                  <strong className="text-white">Étude sur place.</strong> Pour un nouveau client, nous prenons
+                  rendez-vous et relevons le matériel, son emplacement, les locaux à risque et les circulations. Le
+                  devis est gratuit.
+                </li>
+                <li>
+                  <strong className="text-white">Vérification.</strong> Le technicien contrôle chaque équipement un par
+                  un, selon nos procédures de maintenance, et remplit le registre de sécurité.
+                </li>
+                <li>
+                  <strong className="text-white">Rapport.</strong> Le rapport d&apos;intervention vous est envoyé par
+                  e-mail sous 24 heures, 48 heures au maximum.
+                </li>
+                <li>
+                  <strong className="text-white">Suivi.</strong> Nous planifions les passages suivants. En cas
+                  d&apos;urgence, nous intervenons sous 48 heures.
+                </li>
+              </ol>
+            </div>
+
+            <div>
+              <h2 className="mb-3 text-2xl font-bold text-white">Ce que nous vérifions et installons</h2>
+              <p className="leading-7 text-white/60">
+                <Link href="/prestations/extincteurs" className="text-white hover:underline">Extincteurs</Link>,{" "}
+                <Link href="/prestations/baes" className="text-white hover:underline">blocs de secours (BAES)</Link>,{" "}
+                <Link href="/prestations/ria" className="text-white hover:underline">robinets d&apos;incendie armés</Link>,{" "}
+                <Link href="/prestations/desenfumage" className="text-white hover:underline">désenfumage</Link>,{" "}
+                <Link href="/prestations/portes-coupe-feu" className="text-white hover:underline">portes coupe-feu</Link>,{" "}
+                <Link href="/prestations/hydrants" className="text-white hover:underline">poteaux incendie</Link>,{" "}
+                <Link href="/prestations/ppms" className="text-white hover:underline">alarmes incendie de type 4</Link>{" "}
+                et <Link href="/prestations/plans-signaletique" className="text-white hover:underline">plans d&apos;évacuation</Link>.
+                Nos tarifs sont établis sur devis, selon le nombre et le type d&apos;équipements.
+              </p>
+            </div>
+
+            <div>
+              <h2 className="mb-3 text-2xl font-bold text-white">Où nous intervenons</h2>
+              <p className="leading-7 text-white/60">
+                Notre établissement est à Dollot, dans le nord de l&apos;Yonne. Nous intervenons dans{" "}
+                <Link href="/zones/yonne-89" className="text-white hover:underline">l&apos;Yonne</Link>, en{" "}
+                <Link href="/zones/seine-et-marne-77" className="text-white hover:underline">Seine-et-Marne</Link>, en{" "}
+                <Link href="/zones/ile-de-france" className="text-white hover:underline">Île-de-France</Link> et partout en
+                France. La liste des villes où nous avons réalisé des vérifications est sur la page{" "}
+                <Link href="/interventions" className="text-white hover:underline">Nos interventions</Link>.
+              </p>
+            </div>
+
+            <div>
               <h2 className="mb-5 text-2xl font-bold text-white">Sur le terrain</h2>
               <ul className="grid gap-4 md:grid-cols-2">
                 {photos.map((photo) => (

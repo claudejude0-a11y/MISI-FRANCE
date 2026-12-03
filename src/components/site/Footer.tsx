@@ -23,7 +23,7 @@ export function Footer() {
                 l'extrait Google (« 07 50 64 48 54direction@…comFormulaire »). */}
             <ul className="flex flex-col gap-0.5 text-sm text-white/45">
               <li><Link href="/prestations/extincteurs" className="inline-block py-1.5 transition hover:text-white">Extincteurs</Link></li>
-              <li><Link href="/prestations/ria" className="inline-block py-1.5 transition hover:text-white">RIA</Link></li>
+              <li><Link href="/prestations/ria" className="inline-block px-1 py-1.5 transition hover:text-white">RIA</Link></li>
               <li><Link href="/prestations/baes" className="inline-block py-1.5 transition hover:text-white">BAES</Link></li>
               <li><Link href="/prestations/hydrants" className="inline-block py-1.5 transition hover:text-white">Poteaux incendie</Link></li>
               <li><Link href="/prestations/portes-coupe-feu" className="inline-block py-1.5 transition hover:text-white">Portes coupe-feu</Link></li>
@@ -66,9 +66,9 @@ export function Footer() {
         <div className="flex flex-col items-center justify-between gap-2 border-t border-white/8 py-5 text-xs text-white/60 md:flex-row">
           <span>© 2026 MISI — Maintenance Installation Sécurité Incendie. Tous droits réservés.</span>
           <span className="flex gap-3">
-            <Link href="/mentions-legales" className="transition hover:text-white">Mentions légales</Link>
+            <Link href="/mentions-legales" className="inline-block py-1.5 transition hover:text-white">Mentions légales</Link>
             <span>·</span>
-            <Link href="/politique-de-confidentialite" className="transition hover:text-white">Confidentialité</Link>
+            <Link href="/politique-de-confidentialite" className="inline-block py-1.5 transition hover:text-white">Confidentialité</Link>
           </span>
         </div>
       </div>

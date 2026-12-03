@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   description: "Mentions légales du site MISI — Maintenance Installation Sécurité Incendie.",
   robots: { index: false },
   alternates: { canonical: "/mentions-legales" },
+  openGraph: { url: "/mentions-legales", title: "Mentions légales | MISI" },
 };
 
 export default function MentionsLegalesPage() {

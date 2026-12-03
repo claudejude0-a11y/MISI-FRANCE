@@ -62,9 +62,9 @@ export default function CatiPage() {
           <div className="grid items-center gap-16 md:grid-cols-2">
             <div>
               <div className="font-tech mb-6 flex items-center gap-2 text-[11px] text-white/60">
-                <Link href="/" className="hover:text-white">Accueil</Link>
+                <Link href="/" className="inline-block py-1.5 hover:text-white">Accueil</Link>
                 <span className="text-red/50">/</span>
-                <Link href="/#services" className="hover:text-white">Prestations</Link>
+                <Link href="/#services" className="inline-block py-1.5 hover:text-white">Prestations</Link>
                 <span className="text-red/50">/</span>
                 <span className="text-white/50">CATI</span>
               </div>

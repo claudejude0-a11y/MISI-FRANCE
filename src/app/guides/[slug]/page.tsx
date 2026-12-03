@@ -63,9 +63,9 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_60%_80%_at_0%_50%,rgba(230,48,48,0.1)_0%,transparent_60%)]" />
           <div className="relative mx-auto max-w-[880px] px-8">
             <div className="font-tech mb-6 flex items-center gap-2 text-[11px] text-white/60">
-              <Link href="/" className="hover:text-white">Accueil</Link>
+              <Link href="/" className="inline-block py-1.5 hover:text-white">Accueil</Link>
               <span className="text-red/50">/</span>
-              <Link href="/guides" className="hover:text-white">Guides</Link>
+              <Link href="/guides" className="inline-block py-1.5 hover:text-white">Guides</Link>
             </div>
             <Eyebrow className="mb-6">Guide</Eyebrow>
             <h1 className="text-3xl font-extrabold tracking-tight text-white md:text-5xl">{g.title}</h1>

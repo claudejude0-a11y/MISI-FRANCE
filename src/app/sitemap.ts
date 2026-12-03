@@ -22,11 +22,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/prestations/plans-signaletique",
   ];
   const zoneRoutes = zones.map((z) => `/zones/${z.slug}`);
-  const guideRoutes = guides.map((g) => `/guides/${g.slug}`);
-
-  return [...staticRoutes, ...prestationRoutes, ...zoneRoutes, ...guideRoutes].map((path) => ({
-    url: `${siteConfig.url}${path}`,
-    changeFrequency: "monthly" as const,
-    priority: path === "" ? 1 : 0.8,
+  // Les guides ont une vraie date de mise à jour ; les autres pages n'en ont pas
+  // de fiable, donc pas de lastmod inventé.
+  const guideEntries = guides.map((g) => ({
+    url: `${siteConfig.url}/guides/${g.slug}`,
+    lastModified: g.dateModified,
   }));
+
+  return [
+    ...[...staticRoutes, ...prestationRoutes, ...zoneRoutes].map((path) => ({ url: `${siteConfig.url}${path}` })),
+    ...guideEntries,
+  ];
 }
