@@ -6,7 +6,6 @@ import { useRef } from "react";
 import { Inview } from "@/components/animation/springs/in-view";
 import { SpringTrigger } from "@/components/animation/springs/spring-trigger";
 import { AnimatedButton } from "@/components/common/AnimatedButton";
-import { AnimatedHeading } from "@/components/common/AnimatedHeading";
 import { CountUp } from "@/components/common/CountUp";
 import { IconCheckCircle } from "@/components/icons";
 
@@ -67,48 +66,29 @@ export function HeroSection() {
 
       {/* Foreground content */}
       <div className="relative z-10 mx-auto max-w-[1240px] px-8">
-        <Inview
-          from={{ opacity: 0, y: 20, rotateX: -20 }}
-          to={{ opacity: 1, y: 0, rotateX: 0 }}
-          mode="once"
-          config={{ tension: 220, friction: 24 }}
-          style={{ transformStyle: "preserve-3d" }}
-          className="mb-8 inline-flex items-center gap-1.5 rounded-full border border-red/20 bg-red/8 px-4 py-2 text-xs font-semibold text-red/90 backdrop-blur-sm"
+        <div
+          className="misi-rise mb-8 inline-flex items-center gap-1.5 rounded-full border border-red/20 bg-red/8 px-4 py-2 text-xs font-semibold text-red/90 backdrop-blur-sm"
         >
           <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-red-strong" />
           Spécialiste sécurité incendie — Techniciens expérimentés
-        </Inview>
+        </div>
 
-        <AnimatedHeading
-          tag="h1"
-          delayIn={120}
-          className="mx-auto max-w-3xl text-4xl leading-tight font-extrabold tracking-tight text-white sm:text-5xl md:text-6xl"
+        <h1
+          className="misi-rise mx-auto max-w-3xl text-4xl leading-tight font-extrabold tracking-tight text-white sm:text-5xl md:text-6xl"
+          style={{ "--misi-delay": "60ms" } as React.CSSProperties}
         >
           Entreprise de sécurité incendie,
           <br />
           <em className="text-red not-italic">Yonne, Seine-et-Marne, Île-de-France</em>
-        </AnimatedHeading>
+        </h1>
 
-        <Inview
-          from={{ opacity: 0, y: 20 }}
-          to={{ opacity: 1, y: 0 }}
-          mode="once"
-          delayIn={220}
-          config={{ tension: 200, friction: 24 }}
-        >
+        <div className="misi-rise" style={{ "--misi-delay": "140ms" } as React.CSSProperties}>
           <p className="mx-auto mt-6 max-w-xl text-lg text-white/70">
             Installation, maintenance et vérification de l&apos;ensemble de vos équipements de protection incendie, pour tous types d&apos;établissements — ERP, IGH, industrie, collectivités.
           </p>
-        </Inview>
+        </div>
 
-        <Inview
-          from={{ opacity: 0, y: 20 }}
-          to={{ opacity: 1, y: 0 }}
-          mode="once"
-          delayIn={300}
-          config={{ tension: 200, friction: 24 }}
-          className="mt-10 flex flex-wrap justify-center gap-3"
-        >
+        <div className="misi-rise mt-10 flex flex-wrap justify-center gap-3" style={{ "--misi-delay": "220ms" } as React.CSSProperties}>
           <AnimatedButton href="#devis" className="inline-flex items-center gap-2 rounded-full bg-red-strong px-7 py-3.5 text-sm font-semibold text-white shadow-[0_0_0_0_rgba(230,48,48,0.4)] hover:shadow-[0_10px_30px_0_rgba(230,48,48,0.35)]">
             <IconCheckCircle width={15} height={15} />
             Demander un devis gratuit
@@ -116,7 +96,7 @@ export function HeroSection() {
           <AnimatedButton href="#services" className="inline-flex items-center rounded-full border border-white/10 bg-white/6 px-7 py-3.5 text-sm font-semibold text-white backdrop-blur-sm hover:bg-white/10">
             Voir nos prestations
           </AnimatedButton>
-        </Inview>
+        </div>
 
         <Inview
           from={{ opacity: 0, y: 24, rotateX: -15 }}

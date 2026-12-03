@@ -156,3 +156,66 @@ h4 {
     transform: translateX(-50%);
   }
 }
+
+/*
+ * Animations sans JavaScript : le texte est dans le HTML et visible dès le
+ * premier affichage. Les navigateurs sans « animation-timeline » ou avec
+ * « réduire les animations » affichent simplement le contenu, sans effet.
+ */
+@keyframes misi-reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes misi-rise {
+  from {
+    transform: translateY(18px);
+  }
+  to {
+    transform: none;
+  }
+}
+@keyframes misi-drift-a {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(60px, 40px, 0);
+  }
+}
+@keyframes misi-drift-b {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(-50px, 60px, 0);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  /* Titres : apparition liée au défilement. */
+  @supports (animation-timeline: view()) {
+    .misi-reveal {
+      animation: misi-reveal-up linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 80%;
+    }
+  }
+  /* Haut de l'accueil : léger mouvement, sans jamais masquer le texte. */
+  .misi-rise {
+    animation: misi-rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-delay: var(--misi-delay, 0ms);
+  }
+  .misi-drift-a {
+    animation: misi-drift-a 24s ease-in-out infinite;
+  }
+  .misi-drift-b {
+    animation: misi-drift-b 28s ease-in-out infinite;
+  }
+}
