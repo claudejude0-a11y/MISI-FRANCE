@@ -84,7 +84,7 @@ export function HeroSection() {
 
         <div className="misi-rise" style={{ "--misi-delay": "140ms" } as React.CSSProperties}>
           <p className="mx-auto mt-6 max-w-xl text-lg text-white/70">
-            Installation, maintenance et vérification de l&apos;ensemble de vos équipements de protection incendie, pour tous types d&apos;établissements — ERP, entreprises, industrie, collectivités et copropriétés.
+            Installation, maintenance et vérification de l&apos;ensemble de vos équipements de protection incendie, pour tous types d&apos;établissements — ERP, IGH, entreprises, industrie, collectivités et copropriétés.
           </p>
         </div>
 
