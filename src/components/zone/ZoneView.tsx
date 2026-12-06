@@ -8,13 +8,28 @@ import { FooterMini } from "@/components/site/FooterMini";
 import { Header } from "@/components/site/Header";
 import { zoneGuides } from "@/lib/guides-data";
 import { InterventionSentence } from "@/components/common/InterventionSentence";
-import { getInterventionGroups, zoneDepartments } from "@/lib/interventions-data";
+import {
+  distanceKm,
+  getInterventionGroups,
+  interventionCityCoords,
+  zoneCityCoords,
+  zoneDepartments,
+} from "@/lib/interventions-data";
 import { zonePrestationLinks, zones, type Zone } from "@/lib/zones-data";
 import { getFaqStructuredData, getLocalBusinessStructuredData } from "@/utils/seo/structured-data";
 
 export function ZoneView({ z }: { z: Zone }) {
   const otherZones = zones.filter((other) => other.slug !== z.slug);
   const interventions = getInterventionGroups(zoneDepartments[z.slug] ?? []);
+  const here = zoneCityCoords[z.slug];
+  const baseKm = here ? distanceKm(here, interventionCityCoords.Dollot) : null;
+  const nearby = here
+    ? interventions
+        .flatMap((g) => g.cities)
+        .filter((c) => interventionCityCoords[c.ville])
+        .map((c) => ({ ...c, km: distanceKm(here, interventionCityCoords[c.ville]) }))
+        .sort((a, b) => a.km - b.km)
+    : [];
 
   return (
     <>
@@ -86,7 +101,34 @@ export function ZoneView({ z }: { z: Zone }) {
               </div>
             ))}
 
-            {interventions.length > 0 && (
+            {nearby.length > 0 && (
+              <div className="my-8 rounded-2xl border border-white/8 bg-surface p-6">
+                <h3 className="mb-2 text-lg font-semibold text-white">
+                  Nos interventions les plus proches de {z.name}
+                </h3>
+                <p className="mb-4 text-sm text-white/60">
+                  Notre base de Dollot est à {baseKm} km de {z.name} à vol d&apos;oiseau. Voici les communes de
+                  l&apos;Yonne où nous avons réalisé des vérifications en 2026, de la plus proche à la plus éloignée.
+                </p>
+                <ul className="flex flex-col gap-3 text-sm text-white/60">
+                  {nearby.map((c) => (
+                    <li key={c.ville}>
+                      <span className="block font-semibold text-white">
+                        {c.km <= 3 ? `${c.ville} — sur place` : `${c.ville} — à ${c.km} km`}
+                      </span>
+                      <InterventionSentence types={c.types} />
+                    </li>
+                  ))}
+                </ul>
+                <p className="mt-4 text-sm text-white/60">
+                  <Link href="/interventions" className="inline-block py-1 text-white underline hover:text-red-light">
+                    Voir toutes nos interventions
+                  </Link>
+                </p>
+              </div>
+            )}
+
+            {!here && interventions.length > 0 && (
               <div className="my-8 rounded-2xl border border-white/8 bg-surface p-6">
                 <h3 className="mb-4 text-lg font-semibold text-white">Nos interventions dans le secteur</h3>
                 <div className="flex flex-col gap-4 text-sm">

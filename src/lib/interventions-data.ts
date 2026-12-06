@@ -143,3 +143,31 @@ export const interventionTypes: Record<string, { text: string; href: string }> =
   cati: { text: "de la centrale d'alarme technique (CATI)", href: "/prestations/centrales-qti" },
   rof: { text: "du système Réflex O Feu", href: "/prestations/reflex-o-feu" },
 };
+
+/** Coordonnées (longitude, latitude) des communes d'intervention de l'Yonne et de notre base. */
+export const interventionCityCoords: Record<string, [number, number]> = {
+  "Chéroy": [3.005, 48.2042],
+  Dollot: [3.0645, 48.2101],
+  "Savigny-sur-Clairis": [3.0843, 48.0774],
+  Sens: [3.3039, 48.1949],
+};
+
+/** Centre des villes qui ont leur propre page de zone. */
+export const zoneCityCoords: Record<string, [number, number]> = {
+  auxerre: [3.5673, 47.7986],
+  sens: [3.2834, 48.1975],
+  joigny: [3.3966, 47.9822],
+  avallon: [3.9081, 47.4902],
+  migennes: [3.518, 47.9653],
+};
+
+/** Distance à vol d'oiseau, arrondie au kilomètre. */
+export function distanceKm(a: [number, number], b: [number, number]) {
+  const rad = Math.PI / 180;
+  const [lon1, lat1] = a;
+  const [lon2, lat2] = b;
+  const c =
+    Math.sin(lat1 * rad) * Math.sin(lat2 * rad) +
+    Math.cos(lat1 * rad) * Math.cos(lat2 * rad) * Math.cos((lon2 - lon1) * rad);
+  return Math.round(6371 * Math.acos(Math.min(1, c)));
+}

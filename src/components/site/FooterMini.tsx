@@ -130,7 +130,7 @@ export function FooterMini() {
             <p className="mt-1">1 chemin de la Renauderie, 89150 Dollot — du lundi au vendredi, 8h30–17h30</p>
           </div>
           <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
-            <a href="tel:+33750644854" className="font-semibold text-white transition hover:text-red-light">
+            <a href="tel:+33750644854" className="inline-block py-1.5 font-semibold text-white transition hover:text-red-light">
               07 50 64 48 54
             </a>
             <Link href="/interventions" className="inline-block py-1.5 transition hover:text-white">
@@ -139,7 +139,7 @@ export function FooterMini() {
             <Link href="/guides" className="inline-block py-1.5 transition hover:text-white">
               Guides et questions
             </Link>
-            <Link href="/" className="text-red transition hover:text-white">
+            <Link href="/" className="inline-block py-1.5 text-red transition hover:text-white">
               ← Accueil
             </Link>
           </div>

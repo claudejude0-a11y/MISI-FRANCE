@@ -50,7 +50,7 @@ export const HomeView = () => {
       <section className="border-t border-b border-white/8 py-8">
         <div className="mx-auto flex max-w-[1240px] flex-wrap items-center justify-center gap-3.5 px-8 text-center">
           {[
-            "Interventions conformes aux normes NF en vigueur",
+            "Vérifications selon la réglementation en vigueur",
             "Techniciens formés et qualifiés",
             "Registre de sécurité tenu à jour",
             "Rapport après chaque intervention",

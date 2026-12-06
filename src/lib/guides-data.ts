@@ -736,8 +736,10 @@ export const zoneGuides = [
   "verification-extincteurs-obligatoire",
   "verification-baes",
   "verification-ria-desenfumage-portes-coupe-feu",
+  "exutoires-desenfumage-verification",
   "poteau-bache-incendie-prive-controle",
   "registre-de-securite",
+  "plan-evacuation-obligatoire",
   "obligations-securite-incendie-erp-entreprise-copropriete",
   "prix-et-deroulement-intervention",
 ]

@@ -10,65 +10,30 @@ import type { FaqItem } from "@/lib/faq-data";
 import { siteConfig } from "@/lib/site";
 
 /**
- * Organization + WebSite schema for the site root. Emit once, in the root
- * layout. The two nodes are linked by `@id` so crawlers treat them as related.
- */
-export function getSiteStructuredData() {
-  return {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": `${siteConfig.url}/#organization`,
-        name: siteConfig.name,
-        url: siteConfig.url,
-        // Logo carré sur fond transparent (rend proprement sur le fond blanc du
-        // panneau Google). 512×512 > minimum 112×112 recommandé par Google.
-        logo: `${siteConfig.url}/logo.png`,
-        email: siteConfig.business.email,
-        ...(siteConfig.business.phone ? { telephone: siteConfig.business.phone } : {}),
-      },
-      {
-        "@type": "WebSite",
-        "@id": `${siteConfig.url}/#website`,
-        name: siteConfig.name,
-        description: siteConfig.description,
-        url: siteConfig.url,
-        publisher: { "@id": `${siteConfig.url}/#organization` },
-      },
-    ],
-  };
-}
-
-/**
- * LocalBusiness schema — the key structured data for local SEO. Emitted on
- * zone pages so Google ties the business to its service areas (Yonne / Île-de-
- * France). Empty telephone/street fields are omitted so the JSON-LD stays
- * valid until they are confirmed in `siteConfig.business`.
+ * MISI décrite par UNE seule fiche (LocalBusiness, qui est une Organization),
+ * toujours sous le même `@id`. Les autres données (site, prestations, guides)
+ * y renvoient par cet `@id`.
  *
- * @param areaServed Optional page-specific area to emphasise (e.g. "Auxerre").
+ * @param areaServed Zone à mettre en avant sur une page ville (ex. « Auxerre »).
  */
-export function getLocalBusinessStructuredData(areaServed?: string) {
+function getBusinessNode(areaServed?: string) {
   const { business, name, url, description, ogImage } = siteConfig;
-  const areas = [
-    ...(areaServed ? [areaServed] : []),
-    ...business.areaServed,
-  ];
+  const areas = [...(areaServed ? [areaServed] : []), ...business.areaServed];
 
   return {
-    "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    "@id": `${url}/#localbusiness`,
+    "@id": `${url}/#organization`,
     name,
     legalName: business.legalName,
-    // L'établissement de Dollot appartient à la société (siège à Courtoin).
-    parentOrganization: { "@id": `${url}/#organization` },
     description,
     url,
     image: `${url}${ogImage}`,
+    // Logo carré sur fond transparent, 512×512 (> minimum 112×112 de Google).
     logo: `${url}/logo.png`,
     email: business.email,
     ...(business.phone ? { telephone: business.phone } : {}),
+    foundingDate: "2021",
+    employee: { "@type": "Person", name: "Vincent Adobet", jobTitle: "Président" },
     address: {
       "@type": "PostalAddress",
       streetAddress: business.address.street,
@@ -83,12 +48,31 @@ export function getLocalBusinessStructuredData(areaServed?: string) {
       opens: "08:30",
       closes: "17:30",
     },
-    // De-duplicated list of served administrative areas.
-    areaServed: [...new Set(areas)].map((a) => ({
-      "@type": "AdministrativeArea",
-      name: a,
-    })),
+    areaServed: [...new Set(areas)].map((a) => ({ "@type": "AdministrativeArea", name: a })),
   };
+}
+
+/** Fiche MISI + WebSite, émis une fois dans le layout racine (donc sur toutes les pages). */
+export function getSiteStructuredData() {
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      getBusinessNode(),
+      {
+        "@type": "WebSite",
+        "@id": `${siteConfig.url}/#website`,
+        name: siteConfig.name,
+        description: siteConfig.description,
+        url: siteConfig.url,
+        publisher: { "@id": `${siteConfig.url}/#organization` },
+      },
+    ],
+  };
+}
+
+/** La même fiche, avec la zone de la page mise en avant (pages villes et accueil). */
+export function getLocalBusinessStructuredData(areaServed?: string) {
+  return { "@context": "https://schema.org", ...getBusinessNode(areaServed) };
 }
 
 /** Service schema — décrit une prestation et l'entreprise qui la fournit. */
@@ -101,8 +85,8 @@ export function getServiceStructuredData(name: string, description: string, path
     description,
     url: `${url}${path}`,
     serviceType: name,
-    // Référence à l'entité complète publiée sur l'accueil et les pages villes.
-    provider: { "@type": "LocalBusiness", "@id": `${url}/#localbusiness`, name: siteConfig.name },
+    // Renvoie à la fiche MISI publiée sur toutes les pages (layout racine).
+    provider: { "@id": `${url}/#organization` },
     areaServed: business.areaServed.map((a) => ({ "@type": "AdministrativeArea", name: a })),
   };
 }
