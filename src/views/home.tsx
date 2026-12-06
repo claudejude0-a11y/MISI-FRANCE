@@ -10,7 +10,7 @@ import { Faq } from "@/components/home/Faq";
 import { HeroSection } from "@/components/home/HeroSection";
 import { SecteurCard } from "@/components/home/SecteurCard";
 import { ServicesBento } from "@/components/home/ServicesBento";
-import { Footer } from "@/components/site/Footer";
+import { FooterMini } from "@/components/site/FooterMini";
 import { Header } from "@/components/site/Header";
 import { secteurs } from "@/lib/prestations-data";
 
@@ -231,7 +231,7 @@ export const HomeView = () => {
       </section>
       </main>
 
-      <Footer />
+      <FooterMini home />
     </div>
   );
 };

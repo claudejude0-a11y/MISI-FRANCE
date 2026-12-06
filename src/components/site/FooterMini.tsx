@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 import { interventionGroups, interventionsCityCount, interventionsCount, zoneDepartments } from "@/lib/interventions-data";
@@ -29,7 +30,8 @@ const elsewhere = interventionGroups
   .filter((g) => g.code !== "89" && !ileDeFrance.includes(g.code))
   .map((g) => g.departement);
 
-export function FooterMini() {
+/** Bas de page commun à tout le site. `home` masque le lien « ← Accueil » sur l'accueil. */
+export function FooterMini({ home = false }: { home?: boolean }) {
   return (
     <footer className="border-t border-white/8 bg-surface">
       {/* Une seule zone « où intervenons-nous » : carte réelle (IGN Admin Express)
@@ -103,6 +105,32 @@ export function FooterMini() {
                 </Link>
               </div>
             </div>
+
+            <div className="mt-8 grid gap-4 border-t border-white/8 pt-6 sm:grid-cols-[auto_1fr] sm:items-center sm:gap-8">
+              <div>
+                <p className={label}>Contact</p>
+                <a href="tel:+33750644854" className="mt-2 inline-block py-1 text-2xl font-bold text-white transition hover:text-red-light">
+                  07 50 64 48 54
+                </a>
+                <p className="text-sm">
+                  <a href="mailto:direction@misifrance.com" className="inline-block py-1.5 text-white/60 transition hover:text-white">
+                    direction@misifrance.com
+                  </a>
+                </p>
+              </div>
+              <div className="text-sm leading-6 text-white/60">
+                <p>1 chemin de la Renauderie, 89150 Dollot</p>
+                <p>Du lundi au vendredi, 8h30–17h30</p>
+                <div className="mt-3 flex flex-wrap gap-3">
+                  <Link href="/#devis" className="inline-block rounded-xl bg-red-strong px-4 py-2.5 font-semibold text-white transition hover:bg-red-dark">
+                    Demander un devis
+                  </Link>
+                  <Link href="/contact" className="inline-block rounded-xl border border-white/16 px-4 py-2.5 text-white/80 transition hover:border-white/30 hover:text-white">
+                    Formulaire de contact
+                  </Link>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </nav>
@@ -124,25 +152,21 @@ export function FooterMini() {
       </nav>
 
       <div className="border-t border-white/8 py-5">
-        <div className="mx-auto flex max-w-[1240px] flex-col gap-4 px-8 text-sm text-white/60 md:flex-row md:items-center md:justify-between">
-          <div className="text-center md:text-left">
+        <div className="mx-auto flex max-w-[1240px] flex-col items-center gap-4 px-8 text-sm text-white/60 md:flex-row md:justify-between">
+          <div className="flex items-center gap-3">
+            <Image src="/images/logo-misi.png" alt="MISI" width={32} height={32} className="h-8 w-auto object-contain" />
             <p>© 2026 MISI — Maintenance Installation Sécurité Incendie</p>
-            <p className="mt-1">1 chemin de la Renauderie, 89150 Dollot — du lundi au vendredi, 8h30–17h30</p>
           </div>
-          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
-            <a href="tel:+33750644854" className="inline-block py-1.5 font-semibold text-white transition hover:text-red-light">
-              07 50 64 48 54
-            </a>
-            <Link href="/interventions" className="inline-block py-1.5 transition hover:text-white">
-              Nos interventions
-            </Link>
-            <Link href="/guides" className="inline-block py-1.5 transition hover:text-white">
-              Guides et questions
-            </Link>
-            <Link href="/" className="inline-block py-1.5 text-red transition hover:text-white">
-              ← Accueil
-            </Link>
-          </div>
+          <ul className="flex flex-wrap items-center justify-center gap-x-5 gap-y-1">
+            <li><Link href="/a-propos" className="inline-block py-1.5 transition hover:text-white">À propos</Link></li>
+            <li><Link href="/interventions" className="inline-block py-1.5 transition hover:text-white">Nos interventions</Link></li>
+            <li><Link href="/guides" className="inline-block py-1.5 transition hover:text-white">Guides et questions</Link></li>
+            <li><Link href="/mentions-legales" className="inline-block py-1.5 transition hover:text-white">Mentions légales</Link></li>
+            <li><Link href="/politique-de-confidentialite" className="inline-block py-1.5 transition hover:text-white">Confidentialité</Link></li>
+            {!home && (
+              <li><Link href="/" className="inline-block py-1.5 text-red transition hover:text-white">← Accueil</Link></li>
+            )}
+          </ul>
         </div>
       </div>
     </footer>
