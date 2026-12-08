@@ -16,17 +16,19 @@ import {
   zoneDepartments,
 } from "@/lib/interventions-data";
 import { zonePrestationLinks, zones, type Zone } from "@/lib/zones-data";
-import { getFaqStructuredData, getLocalBusinessStructuredData } from "@/utils/seo/structured-data";
+import { getFaqStructuredData, getZoneWebPageStructuredData } from "@/utils/seo/structured-data";
 
 export function ZoneView({ z }: { z: Zone }) {
   const otherZones = zones.filter((other) => other.slug !== z.slug);
   const interventions = getInterventionGroups(zoneDepartments[z.slug] ?? []);
   const here = zoneCityCoords[z.slug];
   const baseKm = here ? distanceKm(here, interventionCityCoords.Dollot) : null;
+  // « d'Auxerre », « de Sens » : élision devant une voyelle.
+  const deCity = /^[aeiouyéèêâîôh]/i.test(z.name) ? `d’${z.name}` : `de ${z.name}`;
   const nearby = here
     ? interventions
         .flatMap((g) => g.cities)
-        .filter((c) => interventionCityCoords[c.ville])
+        .filter((c) => c.ville !== "Dollot" && interventionCityCoords[c.ville])
         .map((c) => ({ ...c, km: distanceKm(here, interventionCityCoords[c.ville]) }))
         .sort((a, b) => a.km - b.km)
     : [];
@@ -36,7 +38,7 @@ export function ZoneView({ z }: { z: Zone }) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(getLocalBusinessStructuredData(z.areaServed)),
+          __html: JSON.stringify(getZoneWebPageStructuredData(`/zones/${z.slug}`, z.areaServed)),
         }}
       />
       {z.faq && (
@@ -67,6 +69,14 @@ export function ZoneView({ z }: { z: Zone }) {
             {z.h1}
           </AnimatedHeading>
           <p className="max-w-[620px] text-lg text-white/60">{z.intro}</p>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Link href="/#devis" className="inline-block rounded-xl bg-red-strong px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-red-dark">
+              Demander un devis gratuit
+            </Link>
+            <a href="tel:+33750644854" className="inline-block rounded-xl border border-white/16 px-6 py-3.5 text-sm font-semibold text-white transition hover:border-white/30">
+              07 50 64 48 54
+            </a>
+          </div>
         </div>
       </div>
 
@@ -104,11 +114,10 @@ export function ZoneView({ z }: { z: Zone }) {
             {nearby.length > 0 && (
               <div className="my-8 rounded-2xl border border-white/8 bg-surface p-6">
                 <h3 className="mb-2 text-lg font-semibold text-white">
-                  Nos interventions les plus proches de {z.name}
+                  {`Nos interventions les plus proches ${deCity}`}
                 </h3>
                 <p className="mb-4 text-sm text-white/60">
-                  Notre base de Dollot est à {baseKm} km de {z.name} à vol d&apos;oiseau. Voici les communes de
-                  l&apos;Yonne où nous avons réalisé des vérifications en 2026, de la plus proche à la plus éloignée.
+                  {`Notre base de Dollot est à ${baseKm} km ${deCity} à vol d’oiseau. Voici les communes de l’Yonne où nous avons réalisé des vérifications en 2026, de la plus proche à la plus éloignée.`}
                 </p>
                 <ul className="flex flex-col gap-3 text-sm text-white/60">
                   {nearby.map((c) => (

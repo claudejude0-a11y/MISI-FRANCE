@@ -2,10 +2,7 @@ import type { Metadata } from "next";
 
 import { faqs } from "@/lib/faq-data";
 import { generateMetadata as buildMetadata } from "@/utils/seo/generate-page-metadata";
-import {
-  getFaqStructuredData,
-  getLocalBusinessStructuredData,
-} from "@/utils/seo/structured-data";
+import { getFaqStructuredData } from "@/utils/seo/structured-data";
 import { HomeView } from "@/views/home";
 
 export const metadata: Metadata = buildMetadata({
@@ -18,12 +15,6 @@ export const metadata: Metadata = buildMetadata({
 export default function Home() {
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(getLocalBusinessStructuredData()),
-        }}
-      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

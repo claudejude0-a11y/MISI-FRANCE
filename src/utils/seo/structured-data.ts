@@ -48,7 +48,10 @@ function getBusinessNode(areaServed?: string) {
       opens: "08:30",
       closes: "17:30",
     },
-    areaServed: [...new Set(areas)].map((a) => ({ "@type": "AdministrativeArea", name: a })),
+    areaServed: [...new Set(areas)].map((a) => ({
+      "@type": a === "France" ? "Country" : "AdministrativeArea",
+      name: a,
+    })),
   };
 }
 
@@ -70,9 +73,22 @@ export function getSiteStructuredData() {
   };
 }
 
-/** La même fiche, avec la zone de la page mise en avant (pages villes et accueil). */
-export function getLocalBusinessStructuredData(areaServed?: string) {
-  return { "@context": "https://schema.org", ...getBusinessNode(areaServed) };
+/**
+ * Page de zone : décrit la page elle-même et renvoie à la fiche MISI (émise une
+ * seule fois, dans le layout), au lieu de répéter la fiche.
+ */
+export function getZoneWebPageStructuredData(path: string, place: string) {
+  const { url } = siteConfig;
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${url}${path}#webpage`,
+    url: `${url}${path}`,
+    inLanguage: "fr-FR",
+    isPartOf: { "@id": `${url}/#website` },
+    about: { "@id": `${url}/#organization` },
+    spatialCoverage: { "@type": "Place", name: place },
+  };
 }
 
 /** Service schema — décrit une prestation et l'entreprise qui la fournit. */
@@ -111,8 +127,9 @@ export function getArticleStructuredData(a: {
     datePublished: a.datePublished,
     dateModified: a.dateModified,
     image: `${url}${siteConfig.ogImage}`,
-    author: { "@type": "Organization", "@id": `${url}/#organization`, name: siteConfig.name, url },
-    publisher: { "@type": "Organization", "@id": `${url}/#organization`, name: siteConfig.name, logo: `${url}/logo.png` },
+    // Renvoient à la fiche MISI émise une fois par page (layout racine).
+    author: { "@id": `${url}/#organization` },
+    publisher: { "@id": `${url}/#organization` },
   };
 }
 
