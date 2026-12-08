@@ -265,6 +265,145 @@ export const zones: Zone[] = [
     areaServed: "Seine-et-Marne",
   },
   {
+    slug: "aube-10",
+    name: "Aube (10)",
+    kind: "department",
+    titleTag: "Sécurité incendie dans l'Aube (10) | MISI",
+    metaDescription:
+      "Extincteurs, RIA, BAES, désenfumage, poteaux incendie dans l'Aube (10) : MISI intervient sous 48 h à Troyes et dans tout le département. Devis gratuit.",
+    label: "Zone d'intervention",
+    h1: "Sécurité incendie dans l'Aube (10)",
+    intro:
+      "MISI intervient dans tout le département de l'Aube, sous 48 heures, pour la vente, l'installation, la vérification et la maintenance de vos équipements de sécurité incendie. Notre établissement de Dollot, dans le nord de l'Yonne, se trouve à environ 75 km de Troyes à vol d'oiseau.",
+    h2: "Votre entreprise de sécurité incendie dans l'Aube",
+    paragraphs: [
+      "Commerces et bureaux de l'agglomération troyenne, établissements recevant du public, entrepôts, sites industriels, collectivités et copropriétés : nous suivons leurs extincteurs, RIA, blocs de secours (BAES), désenfumage, portes coupe-feu et alarmes incendie.",
+      "Vous avez un poteau incendie ou une réserve d'eau privée ? Le règlement départemental de défense extérieure contre l'incendie de l'Aube prévoit des contrôles techniques périodiques au moins tous les deux ans, ou tous les trois ans pour les communes de plus de 300 points d'eau. Pour un poteau privé, ce contrôle est à la charge du propriétaire. Nous réalisons la mesure de débit et de pression et vous remettons un rapport avec les résultats.",
+      "Chaque passage donne lieu à un rapport d'intervention et à la mise à jour de votre registre de sécurité. Vous pouvez demander un devis gratuit en ligne ou nous appeler au 07 50 64 48 54.",
+    ],
+    sections: [
+      {
+        h2: "Blocs de secours (BAES) : les contrôles à prévoir",
+        paragraphs: [
+          "Les blocs autonomes d'éclairage de sécurité balisent les sorties quand le courant est coupé. Pour qu'ils fonctionnent le jour d'une évacuation :",
+        ],
+        bullets: [
+          "un essai chaque mois par l'exploitant, pour vérifier le passage en mode secours ;",
+          "un contrôle d'autonomie tous les six mois ;",
+          "une vérification générale chaque année, que nous réalisons, avec remplacement des blocs ou des batteries défaillants.",
+        ],
+      },
+      {
+        h2: "Extincteurs, RIA et désenfumage",
+        bullets: [
+          "Extincteurs : vérification au moins une fois par an, avec des appareils adaptés aux risques de chaque local.",
+          "RIA : vérification annuelle selon la norme NF EN 671-3, avec contrôle de la pression au robinet le plus éloigné.",
+          "Désenfumage et exutoires : vérification au moins annuelle, avec un essai de fonctionnement.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Intervenez-vous dans tout le département de l'Aube ?",
+        a: "Oui : Troyes et son agglomération, Romilly-sur-Seine, Nogent-sur-Seine, Bar-sur-Aube, Bar-sur-Seine, Brienne-le-Château et le reste du département.",
+      },
+      {
+        q: "Quel est votre délai d'intervention dans l'Aube ?",
+        a: "Nous intervenons sous 48 heures. Pour un nouveau client, nous commençons par une étude sur place, puis nous envoyons un devis gratuit.",
+      },
+      {
+        q: "Tous les combien faut-il contrôler un poteau incendie privé dans l'Aube ?",
+        a: "Le règlement départemental prévoit des contrôles techniques au moins tous les deux ans (tous les trois ans au-delà de 300 points d'eau sur la commune). Pour un poteau privé, c'est au propriétaire de les faire réaliser.",
+      },
+      {
+        q: "Combien coûte une vérification dans l'Aube ?",
+        a: "Le prix dépend du nombre et du type d'équipements. Le devis est gratuit.",
+      },
+    ],
+    communes: [
+      "Troyes",
+      "Romilly-sur-Seine",
+      "La Chapelle-Saint-Luc",
+      "Saint-André-les-Vergers",
+      "Sainte-Savine",
+      "Saint-Julien-les-Villas",
+      "Nogent-sur-Seine",
+      "Bar-sur-Aube",
+      "Bar-sur-Seine",
+      "Brienne-le-Château",
+      "Arcis-sur-Aube",
+      "Aix-Villemaur-Pâlis",
+    ],
+    areaServed: "Aube",
+  },
+  {
+    slug: "loiret-45",
+    name: "Loiret (45)",
+    kind: "department",
+    titleTag: "Sécurité incendie dans le Loiret (45) | MISI",
+    metaDescription:
+      "Extincteurs, RIA, BAES, désenfumage, CATI, poteaux incendie dans le Loiret (45) : MISI intervient sous 48 h à Orléans, Montargis, Gien. Devis gratuit.",
+    label: "Zone d'intervention",
+    h1: "Sécurité incendie dans le Loiret (45)",
+    intro:
+      "MISI intervient dans tout le Loiret, sous 48 heures, pour la vente, l'installation, la vérification et la maintenance de vos équipements de sécurité incendie. Notre établissement de Dollot, dans l'Yonne, se trouve à environ 35 km de Montargis et 90 km d'Orléans à vol d'oiseau.",
+    h2: "Votre entreprise de sécurité incendie dans le Loiret",
+    paragraphs: [
+      "Commerces, bureaux, établissements recevant du public, entrepôts logistiques, sites industriels, collectivités et copropriétés : nous suivons leurs extincteurs, RIA, blocs de secours (BAES), désenfumage, portes coupe-feu, alarmes et centrales d'alarme technique incendie (CATI). En 2026, nous avons par exemple vérifié une CATI à Meung-sur-Loire.",
+      "Vous avez un poteau incendie privé ? Le règlement départemental de défense extérieure contre l'incendie du Loiret prévoit un contrôle fonctionnel chaque année (accès, visibilité, présence d'eau, manœuvre) et une mesure de débit et de pression au moins tous les trois ans, ainsi qu'après toute modification du réseau. Pour un poteau privé, c'est au propriétaire de les faire réaliser. Nous pouvons nous en charger et vous remettre un rapport avec les mesures.",
+      "Chaque passage donne lieu à un rapport d'intervention et à la mise à jour de votre registre de sécurité. Vous pouvez demander un devis gratuit en ligne ou nous appeler au 07 50 64 48 54.",
+    ],
+    sections: [
+      {
+        h2: "Centrales d'alarme technique incendie (CATI)",
+        paragraphs: [
+          "La CATI commande la mise en sécurité du bâtiment en cas d'alarme : désenfumage, fermeture des portes coupe-feu, alarme d'évacuation. Lors de la vérification, nous contrôlons chaque détecteur, déclencheur manuel, sirène et flash, la centrale elle-même et les asservissements.",
+        ],
+      },
+      {
+        h2: "Blocs de secours, extincteurs et désenfumage",
+        bullets: [
+          "Blocs de secours (BAES) : un essai chaque mois par l'exploitant, un contrôle d'autonomie tous les six mois et une vérification générale chaque année.",
+          "Extincteurs : vérification au moins une fois par an, avec des appareils adaptés aux risques de chaque local.",
+          "Désenfumage et exutoires : vérification au moins annuelle, avec un essai de fonctionnement.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Intervenez-vous dans tout le Loiret ?",
+        a: "Oui : Orléans et sa métropole, Montargis, Gien, Pithiviers, Meung-sur-Loire, Briare et le reste du département.",
+      },
+      {
+        q: "Quel est votre délai d'intervention dans le Loiret ?",
+        a: "Nous intervenons sous 48 heures. Pour un nouveau client, nous commençons par une étude sur place, puis nous envoyons un devis gratuit.",
+      },
+      {
+        q: "Tous les combien faut-il contrôler un poteau incendie privé dans le Loiret ?",
+        a: "Le règlement départemental prévoit un contrôle fonctionnel chaque année et une mesure de débit et de pression au moins tous les trois ans. Pour un poteau privé, c'est au propriétaire de les faire réaliser.",
+      },
+      {
+        q: "Combien coûte une vérification dans le Loiret ?",
+        a: "Le prix dépend du nombre et du type d'équipements. Le devis est gratuit.",
+      },
+    ],
+    communes: [
+      "Orléans",
+      "Montargis",
+      "Gien",
+      "Pithiviers",
+      "Meung-sur-Loire",
+      "Fleury-les-Aubrais",
+      "Saran",
+      "Olivet",
+      "Saint-Jean-de-Braye",
+      "Amilly",
+      "Châlette-sur-Loing",
+      "Briare",
+    ],
+    areaServed: "Loiret",
+  },
+  {
     slug: "auxerre",
     name: "Auxerre",
     kind: "city",

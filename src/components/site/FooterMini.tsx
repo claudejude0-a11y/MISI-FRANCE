@@ -19,15 +19,20 @@ const serviceLinks = [
 ];
 
 const label = "font-tech shrink-0 text-[11px] font-medium tracking-[0.15em] text-red-light uppercase";
-const inYonne = (slug: string) => zoneDepartments[slug]?.includes("89") ?? false;
+const ileDeFrance = ["75", "77", "78", "91", "92", "93", "94", "95"];
+const deps = (slug: string) => zoneDepartments[slug] ?? [];
+const inYonne = (slug: string) => deps(slug).includes("89");
+const inIdf = (slug: string) => deps(slug).length > 0 && deps(slug).every((c) => ileDeFrance.includes(c));
 const zoneGroups = [
   { title: "Yonne", zones: zones.filter((z) => inYonne(z.slug)) },
-  { title: "Île-de-France", zones: zones.filter((z) => !inYonne(z.slug)) },
+  { title: "Île-de-France", zones: zones.filter((z) => inIdf(z.slug)) },
 ];
-// Départements où nous sommes réellement intervenus, hors Yonne et Île-de-France.
-const ileDeFrance = ["75", "77", "78", "91", "92", "93", "94", "95"];
+// Autres départements qui ont leur propre page (Aube, Loiret…).
+const otherZones = zones.filter((z) => !inYonne(z.slug) && !inIdf(z.slug));
+const otherZoneCodes = otherZones.flatMap((z) => deps(z.slug));
+// Départements où nous sommes réellement intervenus, hors Yonne, Île-de-France et pages ci-dessus.
 const elsewhere = interventionGroups
-  .filter((g) => g.code !== "89" && !ileDeFrance.includes(g.code))
+  .filter((g) => g.code !== "89" && !ileDeFrance.includes(g.code) && !otherZoneCodes.includes(g.code))
   .map((g) => g.departement);
 
 /** Bas de page commun à tout le site. `home` masque le lien « ← Accueil » sur l'accueil. */
@@ -99,7 +104,16 @@ export function FooterMini({ home = false }: { home?: boolean }) {
               ))}
               <div>
                 <p className="mb-2 text-sm font-semibold text-white">Partout en France</p>
-                <p className="text-sm leading-6 text-white/60">{elsewhere.join(", ")}…</p>
+                <ul className="flex flex-col text-sm">
+                  {otherZones.map((z) => (
+                    <li key={z.slug}>
+                      <Link href={`/zones/${z.slug}`} className="inline-block py-1.5 text-white/60 transition hover:text-white">
+                        {z.name}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+                <p className="mt-1 text-sm leading-6 text-white/60">{elsewhere.join(", ")}…</p>
                 <Link href="/interventions" className="mt-1 inline-block py-1.5 text-sm text-red-light transition hover:text-white">
                   Toutes nos interventions →
                 </Link>
