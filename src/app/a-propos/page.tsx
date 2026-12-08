@@ -15,9 +15,11 @@ export const metadata: Metadata = buildMetadata({
   url: "/a-propos",
 });
 
-const interventions: { place: string; work: string }[] = [
+// Logos affichés avec l'accord des clients (confirmé par le dirigeant le 8 décembre 2026).
+const interventions: { place: string; work: string; logo?: { src: string; alt: string } }[] = [
   {
-    place: "EHPAD à La Courneuve (93)",
+    place: "EHPAD Hovia à La Courneuve (93)",
+    logo: { src: "/images/clients/hovia.png", alt: "Logo Hovia" },
     work: "Vérification annuelle des extincteurs et vérification semestrielle des BAES : un passage tous les 6 mois pour l'éclairage de sécurité.",
   },
   {
@@ -26,10 +28,12 @@ const interventions: { place: string; work: string }[] = [
   },
   {
     place: "Site classé ICPE à Gournay-Loizé (79)",
+    logo: { src: "/images/clients/scaprim-logo.jpg", alt: "Logo Groupe SCAPRIM" },
     work: "Vérification des extincteurs et des poteaux incendie.",
   },
   {
     place: "Site classé ICPE à Roullet-Saint-Estèphe (16)",
+    logo: { src: "/images/clients/scaprim-logo.jpg", alt: "Logo Groupe SCAPRIM" },
     work: "Vérification des extincteurs et des RIA.",
   },
 ];
@@ -182,6 +186,9 @@ export default function AProposPage() {
               <ul className="grid gap-4 md:grid-cols-2">
                 {interventions.map((item) => (
                   <li key={item.place} className="rounded-2xl border border-white/8 bg-surface p-6">
+                    {item.logo && (
+                      <Image src={item.logo.src} alt={item.logo.alt} width={160} height={64} sizes="160px" className="mb-3 h-16 w-auto rounded bg-white p-1.5" />
+                    )}
                     <h3 className="mb-2 font-semibold text-white">{item.place}</h3>
                     <p className="text-sm leading-6 text-white/60">{item.work}</p>
                   </li>
