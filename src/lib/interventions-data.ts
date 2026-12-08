@@ -129,6 +129,8 @@ export const zoneDepartments: Record<string, string[]> = {
   "seine-et-marne-77": ["77"],
   "aube-10": ["10"],
   "loiret-45": ["45"],
+  "nievre-58": ["58"],
+  "cote-d-or-21": ["21"],
   paris: ["75"],
   "ile-de-france": ["75", "77", "91", "93", "94"],
 };

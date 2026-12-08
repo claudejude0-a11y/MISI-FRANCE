@@ -404,6 +404,146 @@ export const zones: Zone[] = [
     areaServed: "Loiret",
   },
   {
+    slug: "nievre-58",
+    name: "Nièvre (58)",
+    kind: "department",
+    titleTag: "Sécurité incendie dans la Nièvre (58) | MISI",
+    metaDescription:
+      "Extincteurs, RIA, BAES, désenfumage, poteaux incendie dans la Nièvre (58) : MISI intervient sous 48 h à Nevers, Cosne, Clamecy. Devis gratuit.",
+    label: "Zone d'intervention",
+    h1: "Sécurité incendie dans la Nièvre (58)",
+    intro:
+      "MISI intervient dans toute la Nièvre, sous 48 heures, pour la vente, l'installation, la vérification et la maintenance de vos équipements de sécurité incendie. Depuis notre établissement de Dollot, dans l'Yonne, Clamecy et Cosne-Cours-sur-Loire sont à environ 90 km à vol d'oiseau, Nevers à environ 135 km.",
+    h2: "Votre entreprise de sécurité incendie dans la Nièvre",
+    paragraphs: [
+      "Commerces et bureaux de Nevers et de son agglomération, établissements recevant du public, maisons de retraite, sites industriels, collectivités et copropriétés : nous suivons leurs extincteurs, RIA, blocs de secours (BAES), désenfumage, portes coupe-feu et alarmes incendie.",
+      "Vous avez un poteau ou une bouche d'incendie privés ? Le règlement départemental de défense extérieure contre l'incendie de la Nièvre précise que le contrôle technique (les mesures) est à la charge du propriétaire pour les points d'eau privés, et qu'il doit être réalisé au maximum tous les trois ans. Nous réalisons la mesure de débit et de pression et vous remettons un rapport avec les résultats.",
+      "Chaque passage donne lieu à un rapport d'intervention et à la mise à jour de votre registre de sécurité. Vous pouvez demander un devis gratuit en ligne ou nous appeler au 07 50 64 48 54.",
+    ],
+    sections: [
+      {
+        h2: "Comment se passe une intervention",
+        bullets: [
+          "Nouveau client : rendez-vous, puis étude sur place du matériel et des locaux. Le devis est gratuit.",
+          "Le technicien vérifie chaque équipement et remplit le registre de sécurité.",
+          "Rapport d'intervention envoyé par e-mail sous 24 heures, 48 heures au maximum.",
+        ],
+      },
+      {
+        h2: "Les vérifications à prévoir",
+        bullets: [
+          "Extincteurs : vérification au moins une fois par an, avec des appareils adaptés aux risques de chaque local.",
+          "Blocs de secours (BAES) : un essai chaque mois par l'exploitant, un contrôle d'autonomie tous les six mois et une vérification générale chaque année.",
+          "RIA : vérification annuelle selon la norme NF EN 671-3, avec contrôle de la pression au robinet le plus éloigné.",
+          "Désenfumage et exutoires : vérification au moins annuelle, avec un essai de fonctionnement.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Intervenez-vous dans toute la Nièvre ?",
+        a: "Oui : Nevers et son agglomération, Cosne-Cours-sur-Loire, Clamecy, Decize, La Charité-sur-Loire, Château-Chinon et le reste du département.",
+      },
+      {
+        q: "Quel est votre délai d'intervention dans la Nièvre ?",
+        a: "Nous intervenons sous 48 heures. Pour un nouveau client, nous commençons par une étude sur place, puis nous envoyons un devis gratuit.",
+      },
+      {
+        q: "Tous les combien faut-il contrôler un poteau incendie privé dans la Nièvre ?",
+        a: "Le règlement départemental prévoit un contrôle technique au maximum tous les trois ans, à la charge du propriétaire pour un poteau privé.",
+      },
+      {
+        q: "Combien coûte une vérification dans la Nièvre ?",
+        a: "Le prix dépend du nombre et du type d'équipements. Le devis est gratuit.",
+      },
+    ],
+    communes: [
+      "Nevers",
+      "Cosne-Cours-sur-Loire",
+      "Varennes-Vauzelles",
+      "Decize",
+      "Clamecy",
+      "La Charité-sur-Loire",
+      "Fourchambault",
+      "Imphy",
+      "Château-Chinon",
+      "Corbigny",
+      "Luzy",
+      "Cercy-la-Tour",
+    ],
+    areaServed: "Nièvre",
+  },
+  {
+    slug: "cote-d-or-21",
+    name: "Côte-d'Or (21)",
+    kind: "department",
+    titleTag: "Sécurité incendie en Côte-d'Or (21) | MISI",
+    metaDescription:
+      "Extincteurs, RIA, BAES, désenfumage, poteaux incendie en Côte-d'Or (21) : MISI intervient sous 48 h à Dijon, Beaune, Montbard. Devis gratuit.",
+    label: "Zone d'intervention",
+    h1: "Sécurité incendie en Côte-d'Or (21)",
+    intro:
+      "MISI intervient dans toute la Côte-d'Or, sous 48 heures, pour la vente, l'installation, la vérification et la maintenance de vos équipements de sécurité incendie. Depuis notre établissement de Dollot, dans l'Yonne, Montbard est à environ 115 km à vol d'oiseau et Dijon à environ 180 km.",
+    h2: "Votre entreprise de sécurité incendie en Côte-d'Or",
+    paragraphs: [
+      "Commerces et bureaux de la métropole dijonnaise, établissements recevant du public, hôtels et restaurants, entrepôts, sites industriels, collectivités et copropriétés : nous suivons leurs extincteurs, RIA, blocs de secours (BAES), désenfumage, portes coupe-feu et alarmes incendie.",
+      "Vous avez un poteau incendie privé ? Le règlement départemental de défense extérieure contre l'incendie de la Côte-d'Or confie le contrôle technique périodique des points d'eau privés à leur propriétaire, avec une périodicité maximale de trois ans. Ce contrôle peut être confié à un prestataire : nous réalisons la mesure de débit et de pression et vous remettons un rapport avec les résultats.",
+      "Chaque passage donne lieu à un rapport d'intervention et à la mise à jour de votre registre de sécurité. Vous pouvez demander un devis gratuit en ligne ou nous appeler au 07 50 64 48 54.",
+    ],
+    sections: [
+      {
+        h2: "Portes coupe-feu et désenfumage",
+        paragraphs: [
+          "En cas d'incendie, les portes coupe-feu doivent se fermer seules et le désenfumage doit s'ouvrir pour évacuer les fumées. Nous vérifions :",
+        ],
+        bullets: [
+          "les portes coupe-feu : déclencheurs, ferme-porte et fermeture complète ;",
+          "le désenfumage et les exutoires, au moins une fois par an, avec un essai de fonctionnement.",
+        ],
+      },
+      {
+        h2: "Extincteurs et blocs de secours",
+        bullets: [
+          "Extincteurs : vérification au moins une fois par an, avec des appareils adaptés aux risques de chaque local.",
+          "Blocs de secours (BAES) : un essai chaque mois par l'exploitant, un contrôle d'autonomie tous les six mois et une vérification générale chaque année, que nous réalisons.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Intervenez-vous dans toute la Côte-d'Or ?",
+        a: "Oui : Dijon et sa métropole, Beaune, Montbard, Châtillon-sur-Seine, Semur-en-Auxois, Auxonne et le reste du département.",
+      },
+      {
+        q: "Quel est votre délai d'intervention en Côte-d'Or ?",
+        a: "Nous intervenons sous 48 heures. Pour un nouveau client, nous commençons par une étude sur place, puis nous envoyons un devis gratuit.",
+      },
+      {
+        q: "Tous les combien faut-il contrôler un poteau incendie privé en Côte-d'Or ?",
+        a: "Le règlement départemental prévoit un contrôle technique au maximum tous les trois ans, à la charge du propriétaire pour un poteau privé. Il peut être réalisé par un prestataire comme MISI.",
+      },
+      {
+        q: "Combien coûte une vérification en Côte-d'Or ?",
+        a: "Le prix dépend du nombre et du type d'équipements. Le devis est gratuit.",
+      },
+    ],
+    communes: [
+      "Dijon",
+      "Beaune",
+      "Chenôve",
+      "Talant",
+      "Quetigny",
+      "Longvic",
+      "Chevigny-Saint-Sauveur",
+      "Montbard",
+      "Châtillon-sur-Seine",
+      "Semur-en-Auxois",
+      "Auxonne",
+      "Is-sur-Tille",
+    ],
+    areaServed: "Côte-d'Or",
+  },
+  {
     slug: "auxerre",
     name: "Auxerre",
     kind: "city",
