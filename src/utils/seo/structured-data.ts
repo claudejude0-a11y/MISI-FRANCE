@@ -29,9 +29,22 @@ function getBusinessNode(areaServed?: string) {
     url,
     image: `${url}${ogImage}`,
     // Logo carré sur fond transparent, 512×512 (> minimum 112×112 de Google).
-    logo: `${url}/logo.png`,
+    logo: { "@type": "ImageObject", url: `${url}/logo.png`, width: 512, height: 512 },
     email: business.email,
     ...(business.phone ? { telephone: business.phone } : {}),
+    ...(business.phone
+      ? {
+          contactPoint: {
+            "@type": "ContactPoint",
+            contactType: "customer service",
+            telephone: business.phone,
+            email: business.email,
+            areaServed: "FR",
+            availableLanguage: "fr",
+          },
+        }
+      : {}),
+    sameAs: business.sameAs,
     foundingDate: "2021",
     employee: { "@type": "Person", name: "Vincent Adobet", jobTitle: "Président" },
     address: {
@@ -103,7 +116,10 @@ export function getServiceStructuredData(name: string, description: string, path
     serviceType: name,
     // Renvoie à la fiche MISI publiée sur toutes les pages (layout racine).
     provider: { "@id": `${url}/#organization` },
-    areaServed: business.areaServed.map((a) => ({ "@type": "AdministrativeArea", name: a })),
+    areaServed: business.areaServed.map((a) => ({
+      "@type": a === "France" ? "Country" : "AdministrativeArea",
+      name: a,
+    })),
   };
 }
 

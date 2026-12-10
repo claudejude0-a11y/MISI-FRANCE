@@ -5,6 +5,7 @@ import { Inview } from "@/components/animation/springs/in-view";
 import { AnimatedHeading } from "@/components/common/AnimatedHeading";
 import { Eyebrow } from "@/components/common/Eyebrow";
 import { IconArrowRight } from "@/components/icons";
+import { AvisClient } from "@/components/home/AvisClient";
 import { ClientsMarquee } from "@/components/home/ClientsMarquee";
 import { DevisForm } from "@/components/home/DevisForm";
 import { Faq } from "@/components/home/Faq";
@@ -196,6 +197,9 @@ export const HomeView = () => {
           </div>
         </div>
       </section>
+
+      {/* AVIS — vrai avis PagesJaunes */}
+      <AvisClient />
 
       {/* DEVIS */}
       <section id="devis" className="relative py-28">

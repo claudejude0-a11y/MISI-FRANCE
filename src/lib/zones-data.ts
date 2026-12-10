@@ -222,10 +222,22 @@ export const zones: Zone[] = [
         ],
       },
       {
-        h2: "Extincteurs et désenfumage",
+        h2: "Désenfumage en Seine-et-Marne : entretien et vérification",
+        paragraphs: [
+          "En cas d'incendie, le désenfumage évacue les fumées et la chaleur pour que les escaliers et les circulations restent praticables pendant l'évacuation. Il doit être vérifié au moins une fois par an, avec un essai de fonctionnement. En 2026, nous avons par exemple vérifié le désenfumage de sites à Chelles et à Chanteloup-en-Brie.",
+          "Ce que nous contrôlons dépend du type de commande :",
+        ],
+        bullets: [
+          "commande mécanique à câble : ouverture de l'exutoire, câble, poulies de renvoi, fusible thermique, graissage et réarmement ;",
+          "commande pneumatique au CO₂ : cartouche de déclenchement, treuil et canalisations ;",
+          "commande électrique : déclencheur, ventouses, détecteurs et liaison avec la centrale ;",
+          "dans tous les cas, les amenées d'air en partie basse, puis un rapport qui liste les anomalies et nos préconisations.",
+        ],
+      },
+      {
+        h2: "Extincteurs et portes coupe-feu",
         bullets: [
           "Extincteurs : vérification au moins une fois par an, avec des appareils adaptés aux risques de chaque local.",
-          "Désenfumage et exutoires : vérification au moins annuelle, avec un essai de fonctionnement.",
           "Portes coupe-feu : contrôle des déclencheurs, du ferme-porte et de la fermeture complète.",
         ],
       },
@@ -283,22 +295,15 @@ export const zones: Zone[] = [
     ],
     sections: [
       {
-        h2: "Blocs de secours (BAES) : les contrôles à prévoir",
+        h2: "Commerces et magasins d'usine de l'agglomération troyenne",
         paragraphs: [
-          "Les blocs autonomes d'éclairage de sécurité balisent les sorties quand le courant est coupé. Pour qu'ils fonctionnent le jour d'une évacuation :",
+          "Troyes est connue pour ses magasins d'usine. Comme tous les magasins, ce sont des établissements recevant du public de type M. Leurs moyens de secours doivent être vérifiés au moins une fois par an (article MS 73 du règlement de sécurité), et les sorties doivent rester dégagées malgré les stocks et les présentoirs.",
         ],
         bullets: [
-          "un essai chaque mois par l'exploitant, pour vérifier le passage en mode secours ;",
-          "un contrôle d'autonomie tous les six mois ;",
-          "une vérification générale chaque année, que nous réalisons, avec remplacement des blocs ou des batteries défaillants.",
-        ],
-      },
-      {
-        h2: "Extincteurs, RIA et désenfumage",
-        bullets: [
-          "Extincteurs : vérification au moins une fois par an, avec des appareils adaptés aux risques de chaque local.",
-          "RIA : vérification annuelle selon la norme NF EN 671-3, avec contrôle de la pression au robinet le plus éloigné.",
-          "Désenfumage et exutoires : vérification au moins annuelle, avec un essai de fonctionnement.",
+          "Extincteurs répartis dans la surface de vente et les réserves, avec des CO₂ près des tableaux électriques ;",
+          "Blocs de secours au-dessus des sorties et le long des allées : un essai chaque mois par l'exploitant, une vérification générale chaque année ;",
+          "Désenfumage et alarme incendie vérifiés chaque année, avec un essai de fonctionnement ;",
+          "Registre de sécurité à jour, à présenter lors des visites de la commission de sécurité.",
         ],
       },
     ],
@@ -361,11 +366,15 @@ export const zones: Zone[] = [
         ],
       },
       {
-        h2: "Blocs de secours, extincteurs et désenfumage",
+        h2: "Entrepôts logistiques du Loiret",
+        paragraphs: [
+          "Autour d'Orléans, de Saran ou de Montargis, le Loiret accueille de nombreux entrepôts logistiques. Les grands entrepôts couverts relèvent de la réglementation des installations classées (rubrique 1510), qui impose notamment des moyens de lutte contre l'incendie et le désenfumage des cellules de stockage.",
+        ],
         bullets: [
-          "Blocs de secours (BAES) : un essai chaque mois par l'exploitant, un contrôle d'autonomie tous les six mois et une vérification générale chaque année.",
-          "Extincteurs : vérification au moins une fois par an, avec des appareils adaptés aux risques de chaque local.",
-          "Désenfumage et exutoires : vérification au moins annuelle, avec un essai de fonctionnement.",
+          "Extincteurs adaptés aux marchandises stockées et aux zones de charge des chariots ;",
+          "RIA : vérification annuelle, avec contrôle de la pression au robinet le plus éloigné ;",
+          "Désenfumage des cellules : exutoires et commandes vérifiés au moins une fois par an ;",
+          "Portes coupe-feu entre les cellules : contrôle des déclencheurs et de la fermeture complète.",
         ],
       },
     ],
@@ -430,12 +439,15 @@ export const zones: Zone[] = [
         ],
       },
       {
-        h2: "Les vérifications à prévoir",
+        h2: "Maisons de retraite, résidences et hôtels",
+        paragraphs: [
+          "EHPAD, résidences, hôtels : ces établissements ont des locaux à sommeil, où l'alerte et la mise en sécurité des personnes doivent être rapides. Nous connaissons ce type de site : nous assurons par exemple la maintenance d'un EHPAD à La Courneuve, en Seine-Saint-Denis.",
+        ],
         bullets: [
-          "Extincteurs : vérification au moins une fois par an, avec des appareils adaptés aux risques de chaque local.",
-          "Blocs de secours (BAES) : un essai chaque mois par l'exploitant, un contrôle d'autonomie tous les six mois et une vérification générale chaque année.",
-          "RIA : vérification annuelle selon la norme NF EN 671-3, avec contrôle de la pression au robinet le plus éloigné.",
-          "Désenfumage et exutoires : vérification au moins annuelle, avec un essai de fonctionnement.",
+          "Système de sécurité incendie : détecteurs, déclencheurs manuels, alarme et mise en sécurité du bâtiment ;",
+          "Portes coupe-feu maintenues ouvertes par des ventouses, qui doivent se fermer seules à l'alarme ;",
+          "Désenfumage des circulations, vérifié au moins une fois par an ;",
+          "Blocs de secours et extincteurs, vérifiés chaque année, avec mise à jour du registre de sécurité.",
         ],
       },
     ],
@@ -502,10 +514,15 @@ export const zones: Zone[] = [
         ],
       },
       {
-        h2: "Extincteurs et blocs de secours",
+        h2: "Hôtels, restaurants et caves : des risques particuliers",
+        paragraphs: [
+          "Dijon, Beaune et la route des Grands Crus accueillent de nombreux visiteurs. Les hôtels (ERP de type O) ont des locaux à sommeil, et les restaurants (type N) des cuisines où l'huile peut s'enflammer.",
+        ],
         bullets: [
-          "Extincteurs : vérification au moins une fois par an, avec des appareils adaptés aux risques de chaque local.",
-          "Blocs de secours (BAES) : un essai chaque mois par l'exploitant, un contrôle d'autonomie tous les six mois et une vérification générale chaque année, que nous réalisons.",
+          "Cuisines : extincteurs adaptés aux feux d'huiles et de graisses (classe F), et CO₂ près des équipements électriques ;",
+          "Hôtels : alarme incendie, portes coupe-feu des couloirs et blocs de secours vérifiés chaque année ;",
+          "Caves et salles de dégustation ouvertes au public : sorties balisées et extincteurs accessibles ;",
+          "Blocs de secours : un essai chaque mois par l'exploitant, une vérification générale chaque année, que nous réalisons.",
         ],
       },
     ],

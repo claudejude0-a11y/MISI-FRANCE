@@ -52,6 +52,10 @@ export const siteConfig = {
       region: "Bourgogne-Franche-Comté",
       country: "FR",
     },
+    /** Profils officiels de MISI sur d'autres sites (balise sameAs). N'ajouter que des fiches qui appartiennent à MISI. */
+    sameAs: ["https://www.pagesjaunes.fr/pros/65608564"],
+    /** Lien direct pour laisser un avis sur la fiche PagesJaunes. */
+    reviewUrl: "https://www.pagesjaunes.fr/contribution/votre-avis/65608564",
     /** Zones citées dans les données structurées : MISI intervient partout en France. */
     areaServed: [
       "Yonne",
@@ -59,6 +63,8 @@ export const siteConfig = {
       "Yvelines",
       "Aube",
       "Loiret",
+      "Nièvre",
+      "Côte-d'Or",
       "Paris",
       "Essonne",
       "Hauts-de-Seine",
