@@ -1,6 +1,6 @@
 # MISI — Maintenance et Installation Sécurité Incendie
 
-> MISI est une entreprise française de sécurité incendie : maintenance, installation et vérification des équipements de protection contre l'incendie. Intervention partout en France, notamment à Paris, en Île-de-France (75, 77, 78, 91, 92, 93, 94, 95), dans l'Yonne (89), l'Aube (10) et le Loiret (45).
+> MISI est une entreprise française de sécurité incendie : maintenance, installation et vérification des équipements de protection contre l'incendie. Intervention partout en France, notamment à Paris, en Île-de-France (75, 77, 78, 91, 92, 93, 94, 95), dans l'Yonne (89), l'Aube (10), le Loiret (45), la Nièvre (58) et la Côte-d'Or (21).
 
 Téléphone : 07 50 64 48 54
 E-mail : direction@misifrance.com
@@ -22,15 +22,20 @@ E-mail : direction@misifrance.com
 
 ## Zones
 
-- [Paris (75)](https://www.misifrance.fr/zones/paris)
-- [Yonne (89)](https://www.misifrance.fr/zones/yonne-89)
-- [Seine-et-Marne (77)](https://www.misifrance.fr/zones/seine-et-marne-77)
-- [Auxerre](https://www.misifrance.fr/zones/auxerre)
-- [Sens](https://www.misifrance.fr/zones/sens)
-- [Joigny](https://www.misifrance.fr/zones/joigny)
-- [Avallon](https://www.misifrance.fr/zones/avallon)
-- [Migennes](https://www.misifrance.fr/zones/migennes)
-- [Île-de-France](https://www.misifrance.fr/zones/ile-de-france)
+- [Paris (75)](https://www.misifrance.fr/zones/paris) : commerces, bureaux, ERP et immeubles partagés
+- [Île-de-France](https://www.misifrance.fr/zones/ile-de-france) : tous les départements franciliens
+- [Seine-et-Marne (77)](https://www.misifrance.fr/zones/seine-et-marne-77) : dont désenfumage et poteaux incendie privés
+- [Yonne (89)](https://www.misifrance.fr/zones/yonne-89) : département de notre établissement de Dollot
+- [Sens](https://www.misifrance.fr/zones/sens) : à environ 16 km de Dollot
+- [Joigny](https://www.misifrance.fr/zones/joigny) : à environ 34 km de Dollot
+- [Migennes](https://www.misifrance.fr/zones/migennes) : à environ 44 km de Dollot
+- [Auxerre](https://www.misifrance.fr/zones/auxerre) : préfecture de l'Yonne, à environ 60 km
+- [Avallon](https://www.misifrance.fr/zones/avallon) : sud de l'Yonne, à environ 100 km
+- [Aube (10)](https://www.misifrance.fr/zones/aube-10) : Troyes, commerces et magasins d'usine
+- [Loiret (45)](https://www.misifrance.fr/zones/loiret-45) : Orléans, Montargis, entrepôts logistiques
+- [Nièvre (58)](https://www.misifrance.fr/zones/nievre-58) : Nevers, établissements avec hébergement
+- [Côte-d'Or (21)](https://www.misifrance.fr/zones/cote-d-or-21) : Dijon, Beaune, hôtels et restaurants
+- [Nos interventions](https://www.misifrance.fr/interventions) : villes et types de vérifications réalisées
 
 ## Guides
 
@@ -45,8 +50,8 @@ E-mail : direction@misifrance.com
 - [Exutoires de désenfumage : quelles vérifications et quel entretien ?](https://www.misifrance.fr/guides/exutoires-desenfumage-verification)
 - [Poteau ou bâche incendie privé : qui le contrôle, et tous les combien ?](https://www.misifrance.fr/guides/poteau-bache-incendie-prive-controle)
 - [Plusieurs entreprises ou une copropriété dans un bâtiment : qui gère la sécurité incendie ?](https://www.misifrance.fr/guides/batiment-plusieurs-occupants-copropriete-securite-incendie)
-- [Nos interventions : villes et types de vérifications](https://www.misifrance.fr/interventions)
 
 ## Contact
 
-- [Formulaire de contact](https://www.misifrance.fr/contact)
+- [Formulaire de contact et devis gratuit](https://www.misifrance.fr/contact) : réponse sous 24 h ouvrées
+- [À propos](https://www.misifrance.fr/a-propos) : l'entreprise, créée en 2021, ses 3 techniciens et sa méthode

@@ -4,11 +4,11 @@ import { Fragment } from "react";
 import { interventionTypes } from "@/lib/interventions-data";
 
 /** « Vérification préventive des extincteurs et du désenfumage. », chaque équipement renvoyant à sa prestation. */
-export function InterventionSentence({ types }: { types: string[] }) {
+export function InterventionSentence({ types, lower = false }: { types: string[]; lower?: boolean }) {
   const parts = types.map((t) => interventionTypes[t]).filter(Boolean);
   return (
     <>
-      Vérification préventive{" "}
+      {lower ? "vérification préventive" : "Vérification préventive"}{" "}
       {parts.map((p, i) => (
         <Fragment key={p.href + i}>
           {i > 0 && (i === parts.length - 1 ? " et " : ", ")}

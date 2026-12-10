@@ -8,6 +8,7 @@ import { IconClock, IconMail, IconMapPin, IconPhone } from "@/components/icons";
 import { FooterMini } from "@/components/site/FooterMini";
 import { Header } from "@/components/site/Header";
 import { generateMetadata as buildMetadata } from "@/utils/seo/generate-page-metadata";
+import { getBreadcrumbStructuredData } from "@/utils/seo/structured-data";
 
 export const metadata: Metadata = buildMetadata({
   title: "Contact — MISI Sécurité Incendie",
@@ -27,6 +28,12 @@ const details: { Icon: typeof IconPhone; title: string; text: string; href?: str
 export default function ContactPage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(getBreadcrumbStructuredData([{ name: "Contact", path: "/contact" }])),
+        }}
+      />
       <Header />
       <main id="contenu">
 
@@ -36,6 +43,14 @@ export default function ContactPage() {
           <Eyebrow className="mb-6">Contact</Eyebrow>
           <AnimatedHeading tag="h1" className="mb-5 max-w-2xl text-4xl font-extrabold tracking-tight text-white md:text-5xl">Parlons de votre projet</AnimatedHeading>
           <p className="max-w-xl text-lg text-white/60">Une question, un devis, une urgence ? Notre équipe vous répond sous 24h ouvrées.</p>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <a href="#formulaire" className="inline-block rounded-xl bg-red-strong px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-red-dark">
+              Demander un devis gratuit
+            </a>
+            <a href="tel:+33750644854" className="inline-block rounded-xl border border-white/16 px-6 py-3.5 text-sm font-semibold text-white transition hover:border-white/30">
+              07 50 64 48 54
+            </a>
+          </div>
         </div>
       </div>
 
@@ -73,7 +88,9 @@ export default function ContactPage() {
             </div>
           </div>
 
-          <ContactForm />
+          <div id="formulaire" className="scroll-mt-28">
+            <ContactForm />
+          </div>
         </div>
       </section>
       </main>

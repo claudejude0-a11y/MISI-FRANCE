@@ -38,7 +38,7 @@ export default function MentionsLegalesPage() {
               <br />
               Établissement : 1 chemin de la Renauderie, 89150 Dollot — SIRET : 904 532 777 00037 — Code APE 80.20Z
               <br />
-              RCS Sens 904 532 777 — SIRET : 904 532 777 00029
+              RCS Sens 904 532 777 — SIRET du siège : 904 532 777 00029
               <br />
               Directeur de la publication : Vincent Adobet, président
               <br />

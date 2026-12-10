@@ -22,7 +22,6 @@ export function ZoneView({ z }: { z: Zone }) {
   const otherZones = zones.filter((other) => other.slug !== z.slug);
   const interventions = getInterventionGroups(zoneDepartments[z.slug] ?? []);
   const here = zoneCityCoords[z.slug];
-  const baseKm = here ? distanceKm(here, interventionCityCoords.Dollot) : null;
   // « d'Auxerre », « de Sens » : élision devant une voyelle.
   const deCity = /^[aeiouyéèêâîôh]/i.test(z.name) ? `d’${z.name}` : `de ${z.name}`;
   const nearby = here
@@ -116,16 +115,14 @@ export function ZoneView({ z }: { z: Zone }) {
                 <h3 className="mb-2 text-lg font-semibold text-white">
                   {`Nos interventions les plus proches ${deCity}`}
                 </h3>
-                <p className="mb-4 text-sm text-white/60">
-                  {`Notre base de Dollot est à ${baseKm} km ${deCity} à vol d’oiseau. Voici les communes de l’Yonne où nous avons réalisé des vérifications en 2026, de la plus proche à la plus éloignée.`}
-                </p>
-                <ul className="flex flex-col gap-3 text-sm text-white/60">
+                <ul className="flex flex-col gap-2 text-sm text-white/60">
                   {nearby.map((c) => (
                     <li key={c.ville}>
-                      <span className="block font-semibold text-white">
-                        {c.km <= 3 ? `${c.ville} — sur place` : `${c.ville} — à ${c.km} km`}
+                      <span className="font-semibold text-white">
+                        {c.km <= 3 ? `${c.ville} (sur place)` : `${c.ville}, à ${c.km} km ${deCity}`}
                       </span>
-                      <InterventionSentence types={c.types} />
+                      {" : "}
+                      <InterventionSentence types={c.types} lower />
                     </li>
                   ))}
                 </ul>

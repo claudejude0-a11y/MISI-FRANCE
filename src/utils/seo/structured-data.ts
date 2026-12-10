@@ -110,6 +110,7 @@ export function getServiceStructuredData(name: string, description: string, path
   return {
     "@context": "https://schema.org",
     "@type": "Service",
+    "@id": `${url}${path}#service`,
     name,
     description,
     url: `${url}${path}`,
