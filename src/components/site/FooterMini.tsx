@@ -42,7 +42,7 @@ export function FooterMini({ home = false }: { home?: boolean }) {
       {/* Une seule zone « où intervenons-nous » : carte réelle (IGN Admin Express)
           + liens fixes vers les pages de villes, sans défilement. */}
       <nav aria-labelledby="footer-zones" className="border-b border-white/8 py-10">
-        <div className="mx-auto grid max-w-[1240px] items-center gap-8 px-8 md:grid-cols-[minmax(0,560px)_minmax(0,1fr)] md:gap-14">
+        <div className="mx-auto grid max-w-[1080px] items-center gap-8 px-8 md:grid-cols-[minmax(0,560px)_minmax(0,420px)] md:justify-center md:gap-12">
           <figure className="order-2 md:order-1">
             <div className="flex flex-col gap-4 sm:flex-row sm:items-end">
               <img
@@ -87,63 +87,44 @@ export function FooterMini({ home = false }: { home?: boolean }) {
               Basés à Dollot, dans l&apos;Yonne, nous avons réalisé {interventionsCount} vérifications préventives
               dans {interventionsCityCount} villes en 2026.
             </p>
-            <div className="mt-6 grid gap-6 sm:grid-cols-3">
-              {zoneGroups.map((group) => (
-                <div key={group.title}>
-                  <p className="mb-2 text-sm font-semibold text-white">{group.title}</p>
-                  <ul className="flex flex-col text-sm">
+            <dl className="mt-5 flex flex-col gap-3 text-sm">
+              {[...zoneGroups, { title: "Partout en France", zones: otherZones }].map((group) => (
+                <div key={group.title} className="grid grid-cols-[110px_1fr] gap-3">
+                  <dt className="py-1 font-semibold text-white">{group.title}</dt>
+                  <dd className="flex flex-wrap gap-x-3">
                     {group.zones.map((z) => (
-                      <li key={z.slug}>
-                        <Link href={`/zones/${z.slug}`} className="inline-block py-1.5 text-white/60 transition hover:text-white">
-                          {z.name}
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
-              <div>
-                <p className="mb-2 text-sm font-semibold text-white">Partout en France</p>
-                <ul className="flex flex-col text-sm">
-                  {otherZones.map((z) => (
-                    <li key={z.slug}>
-                      <Link href={`/zones/${z.slug}`} className="inline-block py-1.5 text-white/60 transition hover:text-white">
+                      <Link key={z.slug} href={`/zones/${z.slug}`} className="inline-block py-1 text-white/60 transition hover:text-white">
                         {z.name}
                       </Link>
-                    </li>
-                  ))}
-                </ul>
-                <p className="mt-1 text-sm leading-6 text-white/60">{elsewhere.join(", ")}…</p>
-                <Link href="/interventions" className="mt-1 inline-block py-1.5 text-sm text-red-light transition hover:text-white">
-                  Toutes nos interventions →
-                </Link>
-              </div>
-            </div>
+                    ))}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+            <p className="mt-2 text-sm leading-6 text-white/60">
+              Aussi : {elsewhere.join(", ")}…{" "}
+              <Link href="/interventions" className="inline-block py-1 text-red-light transition hover:text-white">
+                Toutes nos interventions →
+              </Link>
+            </p>
 
-            <div className="mt-8 grid gap-4 border-t border-white/8 pt-6 sm:grid-cols-[auto_1fr] sm:items-center sm:gap-8">
-              <div>
-                <p className={label}>Contact</p>
-                <a href="tel:+33750644854" className="mt-2 inline-block py-1 text-2xl font-bold text-white transition hover:text-red-light">
+            <div className="mt-6 border-t border-white/8 pt-5">
+              <p className={label}>Contact</p>
+              <div className="mt-2 flex flex-wrap items-center gap-x-5 gap-y-2">
+                <a href="tel:+33750644854" className="inline-block py-1 text-2xl font-bold text-white transition hover:text-red-light">
                   07 50 64 48 54
                 </a>
-                <p className="text-sm">
-                  <a href="mailto:direction@misifrance.com" className="inline-block py-1.5 text-white/60 transition hover:text-white">
-                    direction@misifrance.com
-                  </a>
-                </p>
+                <Link href="/#devis" className="inline-block rounded-xl bg-red-strong px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-red-dark">
+                  Demander un devis
+                </Link>
               </div>
-              <div className="text-sm leading-6 text-white/60">
-                <p>1 chemin de la Renauderie, 89150 Dollot</p>
-                <p>Du lundi au vendredi, 8h30–17h30</p>
-                <div className="mt-3 flex flex-wrap gap-3">
-                  <Link href="/#devis" className="inline-block rounded-xl bg-red-strong px-4 py-2.5 font-semibold text-white transition hover:bg-red-dark">
-                    Demander un devis
-                  </Link>
-                  <Link href="/contact" className="inline-block rounded-xl border border-white/16 px-4 py-2.5 text-white/80 transition hover:border-white/30 hover:text-white">
-                    Formulaire de contact
-                  </Link>
-                </div>
-              </div>
+              <p className="mt-2 text-sm leading-6 text-white/60">
+                <a href="mailto:direction@misifrance.com" className="inline-block py-1 transition hover:text-white">direction@misifrance.com</a>
+                {" · "}
+                <Link href="/contact" className="inline-block py-1 transition hover:text-white">Formulaire de contact</Link>
+                <br />
+                1 chemin de la Renauderie, 89150 Dollot · Lun–ven, 8h30–17h30
+              </p>
             </div>
           </div>
         </div>
