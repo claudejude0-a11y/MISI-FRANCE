@@ -36,7 +36,7 @@ export default function MentionsLegalesPage() {
               <br />
               Siège social : 22 lieu-dit Les Chevillots, 89150 Courtoin
               <br />
-              Établissement : 1 chemin de la Renauderie, 89150 Dollot — SIRET : 904 532 777 00037 — Code APE 80.20Z
+              Établissement : 1 bis chemin de la Renauderie, 89150 Dollot — SIRET : 904 532 777 00037 — Code APE 80.20Z
               <br />
               RCS Sens 904 532 777 — SIRET du siège : 904 532 777 00029
               <br />

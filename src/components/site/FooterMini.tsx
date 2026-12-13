@@ -123,7 +123,7 @@ export function FooterMini({ home = false }: { home?: boolean }) {
                 {" · "}
                 <Link href="/contact" className="inline-block py-1 transition hover:text-white">Formulaire de contact</Link>
                 <br />
-                1 chemin de la Renauderie, 89150 Dollot · Lun–ven, 8h30–17h30
+                1 bis chemin de la Renauderie, 89150 Dollot · Lun–ven, 8h30–17h30
               </p>
             </div>
           </div>

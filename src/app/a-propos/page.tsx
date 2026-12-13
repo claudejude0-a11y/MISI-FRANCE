@@ -199,7 +199,7 @@ export default function AProposPage() {
             <div>
               <h2 className="mb-3 text-2xl font-bold text-white">Nous contacter</h2>
               <p className="leading-7 text-white/60">
-                1 chemin de la Renauderie, 89150 Dollot
+                1 bis chemin de la Renauderie, 89150 Dollot
                 <br />
                 Du lundi au vendredi, de 8h30 à 17h30
                 <br />
