@@ -15,6 +15,7 @@ import { AdaptiveGrid } from "@/components/common/grid";
 import { PageTransition } from "@/components/common/PageTransition";
 import { ReducedMotion } from "@/components/common/reduced-motion";
 import { ScrollProgress } from "@/components/common/ScrollProgress";
+import { ChristmasBanner } from "@/components/seasonal/ChristmasBanner";
 import { ScrollLayout } from "@/layouts/scroll-layout";
 
 import "@/app/globals.css";
@@ -78,6 +79,7 @@ export default function RootLayout({
             <PageTransition>{children}</PageTransition>
           </div>
         </ScrollLayout>
+        <ChristmasBanner />
         {/* Statistiques agrégées, sans cookie ni suivi individuel. */}
         <Script
           src="https://static.cloudflareinsights.com/beacon.min.js"
