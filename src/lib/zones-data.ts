@@ -129,11 +129,11 @@ export const zones: Zone[] = [
     slug: "yonne-89",
     name: "Yonne (89)",
     kind: "department",
-    titleTag: "Sécurité incendie dans l'Yonne (89) | MISI",
+    titleTag: "Maintenance et sécurité incendie dans l'Yonne (89) | MISI",
     metaDescription:
       "MISI, sécurité incendie dans l'Yonne (89) : maintenance et installation d'extincteurs, RIA, BAES, désenfumage, alarme incendie. Devis gratuit.",
     label: "Zone d'intervention",
-    h1: "Sécurité incendie dans l'Yonne (89)",
+    h1: "Maintenance et sécurité incendie dans l'Yonne (89)",
     intro:
       "MISI est votre partenaire de proximité pour la sécurité incendie dans tout le département de l'Yonne : vérification, maintenance et installation de vos équipements, en conformité avec la réglementation ERP et Code du travail.",
     h2: "Votre spécialiste sécurité incendie de proximité dans l'Yonne",
