@@ -84,8 +84,8 @@ export function FooterMini({ home = false }: { home?: boolean }) {
               Zones d&apos;intervention — partout en France
             </p>
             <p className="mt-3 text-sm leading-6 text-white/60">
-              Basés à Dollot, dans l&apos;Yonne, nous avons réalisé {interventionsCount} vérifications préventives
-              dans {interventionsCityCount} villes en 2026.
+              Basés à Dollot, dans l&apos;Yonne, nous avons réalisé {interventionsCount} interventions
+              dans {interventionsCityCount} villes en 2025 et 2026.
             </p>
             <dl className="mt-5 flex flex-col gap-3 text-sm">
               {[...zoneGroups, { title: "Partout en France", zones: otherZones }].map((group) => (

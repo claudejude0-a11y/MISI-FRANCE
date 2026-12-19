@@ -17,12 +17,12 @@ import { getBreadcrumbStructuredData } from "@/utils/seo/structured-data";
 export const metadata: Metadata = buildMetadata({
   title: "Nos interventions incendie : Yonne, Île-de-France | MISI",
   description:
-    "Villes où MISI est intervenue en 2026 : extincteurs, BAES, RIA, poteaux incendie, alarmes type 4, CATI et désenfumage, de l'Yonne à l'Île-de-France.",
+    "Villes où MISI est intervenue en 2025 et 2026 : extincteurs, BAES, RIA, poteaux incendie, alarmes type 4, CATI et désenfumage, de l'Yonne à l'Île-de-France.",
   url: "/interventions",
 });
 
 const proches = ["89", "77"];
-const ileDeFrance = ["75", "91", "93", "94"];
+const ileDeFrance = ["75", "78", "91", "93", "94"];
 
 const sections: { titre: string; groupes: InterventionGroup[] }[] = [
   {
@@ -53,8 +53,8 @@ export default function InterventionsPage() {
             <Eyebrow className="mb-6">Références</Eyebrow>
             <h1 className="text-4xl font-extrabold tracking-tight text-white md:text-5xl">Nos interventions</h1>
             <p className="mt-5 text-lg text-white/70">
-              Les villes où les techniciens MISI sont intervenus en 2026, et ce qu&apos;ils y ont réalisé :{" "}
-              {`${interventionsCount} vérifications préventives dans ${interventionsCityCount} villes`}, de l&apos;Yonne à
+              Les villes où les techniciens MISI sont intervenus en 2025 et 2026, et ce qu&apos;ils y ont réalisé :{" "}
+              {`${interventionsCount} interventions dans ${interventionsCityCount} villes`}, de l&apos;Yonne à
               l&apos;Île-de-France et partout en France.
             </p>
           </div>

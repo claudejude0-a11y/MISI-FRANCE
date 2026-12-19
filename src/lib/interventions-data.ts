@@ -1,20 +1,34 @@
 /**
- * Villes où MISI a réalisé des vérifications préventives (planning 2026).
+ * Villes où MISI est intervenue en 2025 et 2026 (planning).
  * Données agrégées : jamais de nom de client ni d'adresse. « EAT » du planning = alarme type 4.
  */
 
 export type InterventionCity = { ville: string; types: string[] };
 export type InterventionGroup = { code: string; departement: string; cities: InterventionCity[] };
 
-export const interventionsCount = 65;
-export const interventionsCityCount = 30;
+export const interventionsCount = 287;
+export const interventionsCityCount = 64;
 
 export const interventionGroups: InterventionGroup[] = [
+  {
+    code: "10",
+    departement: "Aube",
+    cities: [
+      { ville: "Lusigny-sur-Barse", types: ["desenfumage"] },
+    ],
+  },
+  {
+    code: "11",
+    departement: "Aude",
+    cities: [
+      { ville: "Gruissan", types: ["plans"] },
+    ],
+  },
   {
     code: "16",
     departement: "Charente",
     cities: [
-      { ville: "Roullet-Saint-Estèphe", types: ["extincteurs", "baes", "ria", "poteaux", "compartimentage"] },
+      { ville: "Roullet-Saint-Estèphe", types: ["extincteurs", "baes", "ria", "poteaux", "desenfumage", "portes-coupe-feu", "compartimentage", "cati", "plans"] },
     ],
   },
   {
@@ -28,7 +42,35 @@ export const interventionGroups: InterventionGroup[] = [
     code: "25",
     departement: "Doubs",
     cities: [
-      { ville: "Valdahon", types: ["extincteurs"] },
+      { ville: "Valdahon", types: ["extincteurs", "plans"] },
+    ],
+  },
+  {
+    code: "26",
+    departement: "Drôme",
+    cities: [
+      { ville: "Loriol-sur-Drôme", types: ["poteaux", "desenfumage"] },
+    ],
+  },
+  {
+    code: "31",
+    departement: "Haute-Garonne",
+    cities: [
+      { ville: "Toulouse", types: ["ria"] },
+    ],
+  },
+  {
+    code: "34",
+    departement: "Hérault",
+    cities: [
+      { ville: "Pézenas", types: ["ria", "poteaux", "desenfumage"] },
+    ],
+  },
+  {
+    code: "38",
+    departement: "Isère",
+    cities: [
+      { ville: "Saint-Quentin-Fallavier", types: ["cati"] },
     ],
   },
   {
@@ -36,44 +78,112 @@ export const interventionGroups: InterventionGroup[] = [
     departement: "Loiret",
     cities: [
       { ville: "Meung-sur-Loire", types: ["cati"] },
+      { ville: "Saran", types: ["cati"] },
+    ],
+  },
+  {
+    code: "49",
+    departement: "Maine-et-Loire",
+    cities: [
+      { ville: "Angers", types: ["plans"] },
+    ],
+  },
+  {
+    code: "56",
+    departement: "Morbihan",
+    cities: [
+      { ville: "Saint-Gérand-Croixanvec", types: ["extincteurs", "baes", "ria", "poteaux", "desenfumage"] },
+    ],
+  },
+  {
+    code: "60",
+    departement: "Oise",
+    cities: [
+      { ville: "Le Plessis-Belleville", types: ["plans"] },
     ],
   },
   {
     code: "66",
     departement: "Pyrénées-Orientales",
     cities: [
-      { ville: "Rivesaltes", types: ["extincteurs", "baes", "desenfumage"] },
+      { ville: "Rivesaltes", types: ["extincteurs", "baes", "desenfumage", "plans"] },
+      { ville: "Saint-Pierre-dels-Forcats", types: ["cati"] },
+    ],
+  },
+  {
+    code: "69",
+    departement: "Rhône",
+    cities: [
+      { ville: "Corbas", types: ["plans"] },
+      { ville: "Givors", types: ["cati"] },
+      { ville: "Saint-Priest", types: ["plans"] },
+    ],
+  },
+  {
+    code: "71",
+    departement: "Saône-et-Loire",
+    cities: [
+      { ville: "Autun", types: ["cati"] },
     ],
   },
   {
     code: "75",
     departement: "Paris",
     cities: [
-      { ville: "Paris", types: ["extincteurs"] },
+      { ville: "Paris", types: ["extincteurs", "plans"] },
     ],
   },
   {
     code: "77",
     departement: "Seine-et-Marne",
     cities: [
+      { ville: "Avon", types: ["plans"] },
       { ville: "Bois-le-Roi", types: ["extincteurs"] },
       { ville: "Bray-sur-Seine", types: ["extincteurs"] },
+      { ville: "Bussy-Saint-Georges", types: ["plans"] },
       { ville: "Chanteloup-en-Brie", types: ["extincteurs", "desenfumage"] },
       { ville: "Chelles", types: ["extincteurs", "desenfumage"] },
+      { ville: "Collégien", types: ["extincteurs"] },
+      { ville: "Écuelles", types: ["extincteurs"] },
+      { ville: "Fontainebleau", types: ["extincteurs"] },
+      { ville: "Mitry-Mory", types: ["cati"] },
       { ville: "Montereau-Fault-Yonne", types: ["extincteurs", "alarme4"] },
+      { ville: "Moussy-le-Neuf", types: ["plans"] },
+      { ville: "Nangis", types: ["plans"] },
       { ville: "Pontault-Combault", types: ["poteaux"] },
       { ville: "Provins", types: ["alarme4", "cati"] },
       { ville: "Thomery", types: ["extincteurs"] },
       { ville: "Varennes-sur-Seine", types: ["extincteurs"] },
+      { ville: "Ville-Saint-Jacques", types: ["extincteurs"] },
       { ville: "Voisenon", types: ["cati"] },
-      { ville: "Écuelles", types: ["extincteurs"] },
+    ],
+  },
+  {
+    code: "78",
+    departement: "Yvelines",
+    cities: [
+      { ville: "Chatou", types: ["desenfumage"] },
     ],
   },
   {
     code: "79",
     departement: "Deux-Sèvres",
     cities: [
-      { ville: "Gournay-Loizé", types: ["baes", "ria", "poteaux", "compartimentage"] },
+      { ville: "Gournay-Loizé", types: ["baes", "ria", "poteaux", "desenfumage", "portes-coupe-feu", "compartimentage", "plans"] },
+    ],
+  },
+  {
+    code: "83",
+    departement: "Var",
+    cities: [
+      { ville: "Bandol", types: ["plans"] },
+    ],
+  },
+  {
+    code: "84",
+    departement: "Vaucluse",
+    cities: [
+      { ville: "La Tour-d'Aigues", types: ["plans"] },
     ],
   },
   {
@@ -81,8 +191,9 @@ export const interventionGroups: InterventionGroup[] = [
     departement: "Yonne",
     cities: [
       { ville: "Chéroy", types: ["extincteurs"] },
-      { ville: "Dollot", types: ["extincteurs", "baes"] },
-      { ville: "Savigny-sur-Clairis", types: ["extincteurs", "poteaux"] },
+      { ville: "Dollot", types: ["extincteurs", "baes", "plans"] },
+      { ville: "Domecy-sur-Cure", types: ["extincteurs"] },
+      { ville: "Savigny-sur-Clairis", types: ["extincteurs", "poteaux", "cati", "plans"] },
       { ville: "Sens", types: ["extincteurs"] },
     ],
   },
@@ -101,15 +212,22 @@ export const interventionGroups: InterventionGroup[] = [
     code: "93",
     departement: "Seine-Saint-Denis",
     cities: [
-      { ville: "La Courneuve", types: ["extincteurs", "baes"] },
+      { ville: "Drancy", types: ["baes", "cati", "rof", "compartimentage"] },
+      { ville: "La Courneuve", types: ["extincteurs", "baes", "rof", "plans"] },
       { ville: "Saint-Ouen", types: ["cati", "rof"] },
+      { ville: "Tremblay-en-France", types: ["extincteurs", "baes", "rof"] },
+      { ville: "Villepinte", types: ["extincteurs"] },
     ],
   },
   {
     code: "94",
     departement: "Val-de-Marne",
     cities: [
-      { ville: "Joinville-le-Pont", types: ["extincteurs", "cati"] },
+      { ville: "Charenton-le-Pont", types: ["plans"] },
+      { ville: "Joinville-le-Pont", types: ["extincteurs", "cati", "alarme4"] },
+      { ville: "Maisons-Alfort", types: ["extincteurs"] },
+      { ville: "Saint-Mandé", types: ["plans"] },
+      { ville: "Saint-Maur-des-Fossés", types: ["extincteurs"] },
     ],
   },
 ];
@@ -146,6 +264,8 @@ export const interventionTypes: Record<string, { text: string; href: string }> =
   alarme4: { text: "de l'alarme incendie type 4", href: "/prestations/ppms" },
   cati: { text: "de la centrale d'alarme technique (CATI)", href: "/prestations/centrales-qti" },
   rof: { text: "du système Réflex O Feu", href: "/prestations/reflex-o-feu" },
+  plans: { text: "des plans d'évacuation", href: "/prestations/plans-signaletique" },
+  "portes-coupe-feu": { text: "des portes coupe-feu", href: "/prestations/portes-coupe-feu" },
 };
 
 /** Coordonnées (longitude, latitude) des communes d'intervention de l'Yonne et de notre base. */
