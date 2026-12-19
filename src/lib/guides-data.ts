@@ -928,6 +928,224 @@ export const guides: Guide[] = [
       },
     ],
   },
+  {
+    slug: "securite-incendie-ecole-creche",
+    title: "Sécurité incendie dans une école ou une crèche : quelles obligations ?",
+    titleTag: "Sécurité incendie école, crèche : obligations, exercices | MISI",
+    description:
+      "École, crèche, centre de loisirs : exercices d'évacuation, vérifications annuelles, alarme, visites de la commission de sécurité. Ce qu'il faut savoir.",
+    answer:
+      "Les écoles et les crèches sont des établissements recevant du public de type R. Elles doivent organiser des exercices d'évacuation pendant l'année, le premier dans le mois qui suit la rentrée, et faire vérifier leurs équipements de sécurité incendie au moins une fois par an.",
+    alsoFor: ["extincteurs", "baes"],
+    related: ["commission-de-securite-avis-defavorable-fermeture", "plan-evacuation-obligatoire", "registre-de-securite"],
+    datePublished: "2026-12-19",
+    dateModified: "2026-12-19",
+    sections: [
+      {
+        h2: "Quels établissements sont concernés ?",
+        paragraphs: [
+          "Le type R du règlement de sécurité regroupe les établissements d'enseignement et d'accueil des enfants : écoles, collèges, lycées, crèches, haltes-garderies, centres de loisirs… Ils suivent les règles communes à tous les ERP, plus des règles propres au type R.",
+        ],
+      },
+      {
+        h2: "Les exercices d'évacuation",
+        bullets: [
+          "Des exercices pratiques d'évacuation doivent avoir lieu au cours de l'année scolaire (article R 33).",
+          "Le premier doit se dérouler dans le mois qui suit la rentrée.",
+          "Si l'établissement a des locaux réservés au sommeil, comme un internat, des exercices de nuit doivent aussi être organisés.",
+          "Ces exercices sont différents des exercices PPMS (risques majeurs, attentat-intrusion), qui ont leurs propres règles.",
+        ],
+      },
+      {
+        h2: "Les vérifications annuelles",
+        paragraphs: [
+          "Comme dans tout ERP, les équipements de sécurité sont vérifiés au moins une fois par an, en cours d'exploitation (article MS 73) : extincteurs, éclairage de sécurité, alarme, désenfumage, portes coupe-feu… Chaque vérification est notée dans le registre de sécurité.",
+        ],
+      },
+      {
+        h2: "Les visites de la commission de sécurité",
+        paragraphs: [
+          "Les établissements de type R de la 1re à la 3e catégorie sont visités par la commission de sécurité tous les 3 ans (article GE 4). Elle vérifie notamment le registre et l'état des équipements.",
+        ],
+      },
+      {
+        h2: "Les points d'attention avec des enfants",
+        bullets: [
+          "Des extincteurs accessibles aux adultes, mais fixés et hors de portée des jeux.",
+          "Des sorties et circulations toujours dégagées : pas de poussettes, de jouets ou de mobilier devant les issues.",
+          "Des portes coupe-feu qui se referment bien, jamais calées ouvertes.",
+          "Des plans d'évacuation et des consignes à jour, connus de tout le personnel.",
+          "Une alarme que tout le monde reconnaît, testée régulièrement.",
+        ],
+      },
+      {
+        h2: "Les équipements que nous vérifions",
+        links: [
+          { text: "Extincteurs", href: "/prestations/extincteurs" },
+          { text: "Éclairage de sécurité (BAES)", href: "/prestations/baes" },
+          { text: "Alarme incendie type 4 et PPMS", href: "/prestations/ppms" },
+          { text: "Portes coupe-feu", href: "/prestations/portes-coupe-feu" },
+          { text: "Désenfumage", href: "/prestations/desenfumage" },
+          { text: "Plans d'évacuation et signalétique", href: "/prestations/plans-signaletique" },
+        ],
+      },
+      {
+        h2: "Comment MISI vous aide",
+        paragraphs: [
+          "Nous pouvons intervenir pendant les vacances scolaires ou en dehors des heures d'accueil, pour ne pas gêner les enfants. Nos 3 techniciens formés et qualifiés vérifient vos équipements, notent le passage dans le registre de sécurité et vous envoient le rapport par e-mail. Intervention sous 48 h, partout en France.",
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: "Légifrance, article R 33 du règlement de sécurité ERP (exercices d'évacuation, type R)",
+        url: "https://www.legifrance.gouv.fr/codes/section_lc/JORFTEXT000000290033/LEGISCTA000020334983/",
+      },
+      {
+        label: "Assemblée nationale, réponse à la question écrite n° 13186 (exercices de sécurité dans les écoles)",
+        url: "https://questions.assemblee-nationale.fr/q15/15-13186QE.htm",
+      },
+      {
+        label: "Légifrance, article GE 4 du règlement de sécurité ERP (visites périodiques)",
+        url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029642660",
+      },
+      MS,
+    ],
+  },
+  {
+    slug: "apres-depart-de-feu-extincteurs-remise-en-service",
+    title: "Après un départ de feu : que faire de vos extincteurs et équipements ?",
+    titleTag: "Après un départ de feu : recharge d'extincteurs, remise en service | MISI",
+    description:
+      "Extincteur utilisé, alarme déclenchée, désenfumage ouvert : les étapes pour remettre vos équipements de sécurité incendie en état après un départ de feu.",
+    answer:
+      "Un extincteur utilisé, même un peu, doit être rechargé ou remplacé tout de suite : il n'est plus fiable. Après un départ de feu, il faut aussi faire contrôler l'alarme, le désenfumage et les portes coupe-feu, et tout noter dans le registre de sécurité.",
+    alsoFor: ["extincteurs", "desenfumage"],
+    related: ["verification-extincteurs-obligatoire", "registre-de-securite", "prix-et-deroulement-intervention"],
+    datePublished: "2026-12-19",
+    dateModified: "2026-12-19",
+    sections: [
+      {
+        h2: "D'abord, la sécurité",
+        bullets: [
+          "Appelez les pompiers (18 ou 112), même si le feu semble éteint : il peut reprendre dans un faux plafond ou une gaine.",
+          "Aérez et ne laissez personne revenir dans la zone tant qu'elle n'est pas sûre.",
+          "Ne remettez pas en route une machine ou une installation électrique touchée par le feu sans l'avis d'un professionnel.",
+        ],
+      },
+      {
+        h2: "Les extincteurs utilisés",
+        paragraphs: [
+          "Un extincteur qui a servi, même quelques secondes, a perdu une partie de sa pression ou de sa charge. Il ne fonctionnera pas correctement la prochaine fois. Le Code du travail impose des extincteurs en bon état de fonctionnement (article R4227-29) : il faut donc le recharger ou le remplacer sans attendre la prochaine visite annuelle.",
+          "En attendant, ne le raccrochez pas à sa place comme s'il était bon : mettez-le de côté, pour que personne ne compte dessus.",
+        ],
+      },
+      {
+        h2: "Les autres équipements à contrôler",
+        bullets: [
+          "L'alarme ou la centrale d'alarme : elle doit être réarmée et testée après son déclenchement.",
+          "Le désenfumage : les exutoires et volets ouverts doivent être refermés et réarmés.",
+          "Les portes coupe-feu : elles ont pu se fermer automatiquement ; vérifiez qu'elles fonctionnent toujours.",
+          "L'éclairage de sécurité (BAES) : les blocs ont pu se décharger s'il y a eu une coupure de courant.",
+          "Les RIA utilisés : ils doivent être enroulés, vérifiés et remis en état.",
+        ],
+      },
+      {
+        h2: "Noter dans le registre de sécurité",
+        paragraphs: [
+          "Notez la date, ce qui s'est passé, les équipements utilisés et les travaux de remise en état. C'est la preuve que tout a été remis en service, utile lors d'une visite de la commission de sécurité ou d'un contrôle.",
+        ],
+      },
+      {
+        h2: "En savoir plus sur chaque équipement",
+        links: [
+          { text: "Extincteurs", href: "/prestations/extincteurs" },
+          { text: "Désenfumage", href: "/prestations/desenfumage" },
+          { text: "Portes coupe-feu", href: "/prestations/portes-coupe-feu" },
+          { text: "Éclairage de sécurité (BAES)", href: "/prestations/baes" },
+          { text: "Robinets d'incendie armés (RIA)", href: "/prestations/ria" },
+          { text: "Centrale d'alarme technique (CATI)", href: "/prestations/centrales-qti" },
+        ],
+      },
+      {
+        h2: "Comment MISI vous aide",
+        paragraphs: [
+          "Nous rechargeons ou remplaçons vos extincteurs, contrôlons et réarmons vos équipements, puis notons l'intervention dans votre registre de sécurité. Intervention sous 48 h, partout en France. Appelez-nous au 07 50 64 48 54.",
+        ],
+      },
+    ],
+    sources: [{ label: "Code du travail, article R4227-29", url: "https://code.travail.gouv.fr/code-du-travail/r4227-29" }, MS],
+  },
+  {
+    slug: "permis-de-feu-travaux-par-points-chauds",
+    title: "Permis de feu : quand est-il obligatoire pour des travaux ?",
+    titleTag: "Permis de feu : travaux par points chauds, obligations | MISI",
+    description:
+      "Soudage, meulage, découpage : le permis de feu encadre les travaux par points chauds. Ce que disent le Code du travail, l'INRS et le règlement des ERP.",
+    answer:
+      "Le permis de feu est un document écrit qui autorise des travaux par points chauds (soudure, meulage, découpe…) et fixe les précautions à prendre. L'INRS le présente comme obligatoire pour tous ces travaux, et les travaux dangereux sont interdits en présence du public dans un ERP.",
+    alsoFor: ["extincteurs"],
+    related: ["apres-depart-de-feu-extincteurs-remise-en-service", "verification-extincteurs-obligatoire", "obligations-securite-incendie-erp-entreprise-copropriete"],
+    datePublished: "2026-12-19",
+    dateModified: "2026-12-19",
+    sections: [
+      {
+        h2: "Les travaux concernés",
+        paragraphs: [
+          "On parle de travaux par points chauds quand ils produisent des flammes, des étincelles ou de la chaleur : soudage, découpage au chalumeau, meulage, brasage, travaux de toiture au chalumeau… Une seule étincelle peut couver plusieurs heures avant de déclencher un incendie.",
+        ],
+      },
+      {
+        h2: "Ce que disent les textes",
+        bullets: [
+          "Code du travail : quand une entreprise extérieure intervient, un plan de prévention est établi par écrit pour les travaux dangereux listés par l'arrêté du 19 mars 1993, qui cite les « travaux de soudage oxyacétylénique exigeant le recours à un permis de feu ».",
+          "INRS : le permis de feu est présenté comme obligatoire pour tous les travaux par points chauds, qu'ils soient faits par l'entreprise elle-même ou par une entreprise extérieure.",
+          "ERP : l'article GN 13 du règlement de sécurité interdit les travaux dangereux en présence du public.",
+          "Certains arrêtés, notamment pour les installations classées, imposent aussi le permis de feu.",
+        ],
+      },
+      {
+        h2: "Ce que contient un permis de feu",
+        bullets: [
+          "Le lieu, la date, la durée et la nature des travaux.",
+          "Les risques repérés : produits inflammables, poussières, isolants, faux plafonds…",
+          "Les précautions avant les travaux : dégager ou protéger les matériaux combustibles, prévoir des extincteurs adaptés à portée de main.",
+          "La surveillance pendant les travaux, et après : une ronde est prévue une fois les travaux finis, car le feu peut couver.",
+          "Les signatures du donneur d'ordre et de l'exécutant.",
+        ],
+      },
+      {
+        h2: "Les extincteurs pendant les travaux",
+        paragraphs: [
+          "Le permis de feu prévoit des moyens d'extinction sur place. Ils doivent être vérifiés, chargés et adaptés au type de feu possible. Après les travaux, un extincteur utilisé doit être rechargé ou remplacé.",
+        ],
+        links: [
+          { text: "Nos vérifications d'extincteurs", href: "/prestations/extincteurs" },
+          { text: "Après un départ de feu : que faire ?", href: "/guides/apres-depart-de-feu-extincteurs-remise-en-service" },
+        ],
+      },
+      {
+        h2: "Comment MISI vous aide",
+        paragraphs: [
+          "Avant des travaux, nous pouvons vérifier vos extincteurs et vous conseiller sur les appareils adaptés au chantier. Nos 3 techniciens formés et qualifiés interviennent sous 48 h, partout en France.",
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: "INRS, brochure ED 6030, « Le permis de feu »",
+        url: "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6030-2.pdf",
+      },
+      {
+        label: "Légifrance, arrêté du 19 mars 1993 fixant la liste des travaux dangereux (plan de prévention)",
+        url: "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000179892",
+      },
+      {
+        label: "Légifrance, règlement de sécurité ERP, article GN 13",
+        url: "https://www.legifrance.gouv.fr/codes/section_lc/JORFTEXT000000290033/LEGISCTA000020303815/",
+      },
+    ],
+  },
 ];
 
 export function getGuide(slug: string) {
