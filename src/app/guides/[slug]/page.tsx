@@ -94,6 +94,18 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
                     ))}
                   </ul>
                 )}
+                {s.links && (
+                  <ul className="mt-2 flex list-disc flex-col gap-2 pl-5 leading-7 text-white/60">
+                    {s.links.map((l) => (
+                      <li key={l.href}>
+                        <Link href={l.href} className="text-white underline decoration-white/30 underline-offset-2 hover:text-red-light">
+                          {l.text}
+                        </Link>
+                        {l.note && <> : {l.note}</>}
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </div>
             ))}
 

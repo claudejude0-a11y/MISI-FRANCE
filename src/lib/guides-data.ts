@@ -4,7 +4,8 @@
  * erreur réglementaire nuit à la crédibilité du site.
  */
 
-export type GuideSection = { h2: string; paragraphs?: string[]; bullets?: string[] };
+export type GuideLink = { text: string; href: string; note?: string };
+export type GuideSection = { h2: string; paragraphs?: string[]; bullets?: string[]; links?: GuideLink[] };
 export type GuideSource = { label: string; url: string };
 
 export type Guide = {
@@ -315,7 +316,7 @@ export const guides: Guide[] = [
       "Le registre de sécurité rassemble les vérifications et travaux de sécurité incendie. Qui doit le tenir en ERP, en copropriété, et que contient-il ?",
     answer:
       "C'est le dossier qui prouve le suivi de la sécurité incendie d'un bâtiment. Il est exigé dans les ERP de catégories 1 à 4 et dans les immeubles d'habitation concernés par l'arrêté de 1986.",
-    related: ["obligations-securite-incendie-erp-entreprise-copropriete", "verification-extincteurs-obligatoire", "verification-baes"],
+    related: ["commission-de-securite-avis-defavorable-fermeture", "obligations-securite-incendie-erp-entreprise-copropriete", "verification-extincteurs-obligatoire"],
     datePublished: "2026-11-06",
     dateModified: "2026-12-03",
     sections: [
@@ -725,6 +726,117 @@ export const guides: Guide[] = [
       HABITATION,
     ],
   },
+  {
+    slug: "commission-de-securite-avis-defavorable-fermeture",
+    title: "Commission de sécurité : pourquoi un établissement peut-il être fermé ?",
+    titleTag: "Commission de sécurité, avis défavorable, fermeture d'ERP | MISI",
+    description:
+      "Visite de la commission de sécurité, avis défavorable, arrêté de fermeture : ce que dit la loi, et comment la maintenance incendie évite d'en arriver là.",
+    answer:
+      "Un établissement recevant du public (ERP) peut être fermé par arrêté du maire ou du préfet s'il ne respecte pas les règles de sécurité incendie, après avis de la commission de sécurité et une mise en demeure restée sans effet. Des équipements vérifiés et un registre de sécurité à jour sont la meilleure façon d'éviter d'en arriver là.",
+    alsoFor: ["extincteurs", "baes", "ria", "desenfumage", "portes-coupe-feu", "centrales-qti"],
+    related: ["registre-de-securite", "obligations-securite-incendie-erp-entreprise-copropriete", "verification-extincteurs-obligatoire"],
+    datePublished: "2026-12-19",
+    dateModified: "2026-12-19",
+    sections: [
+      {
+        h2: "La commission de sécurité, c'est quoi ?",
+        paragraphs: [
+          "C'est un groupe de spécialistes, avec notamment des sapeurs-pompiers préventionnistes, qui visite les établissements recevant du public. Elle ne décide pas seule : elle donne un avis, et c'est le maire, ou le préfet, qui prend la décision.",
+          "Les établissements de la 1re à la 4e catégorie sont visités périodiquement, tous les 3 ou 5 ans selon leur type et leur catégorie (article GE 4 du règlement de sécurité). Après deux avis favorables de suite, le délai peut être allongé jusqu'à 5 ans pour un établissement sans hébergement. Le maire ou le préfet peut aussi décider de visites plus fréquentes.",
+        ],
+      },
+      {
+        h2: "Ce que la commission regarde",
+        paragraphs: [
+          "Lors de la visite, elle demande le registre de sécurité : c'est lui qui prouve que les équipements ont été vérifiés et que les défauts relevés ont été corrigés. Elle regarde aussi l'état des installations sur place.",
+        ],
+        bullets: [
+          "Les rapports de vérification des équipements, rangés dans le registre.",
+          "Les extincteurs : présents, accessibles, vérifiés dans l'année.",
+          "L'éclairage de sécurité (BAES) : en état de fonctionner.",
+          "L'alarme et, s'il y en a, la centrale d'alarme technique (CATI).",
+          "Le désenfumage, les portes coupe-feu, les RIA et les points d'eau incendie quand le bâtiment en a.",
+          "Les plans et consignes d'évacuation.",
+        ],
+      },
+      {
+        h2: "Avis favorable ou défavorable",
+        paragraphs: [
+          "À la fin de la visite, la commission donne un avis favorable ou défavorable à la poursuite de l'exploitation. Un avis défavorable s'accompagne de prescriptions : les travaux ou corrections à faire, et souvent un délai.",
+          "Un avis défavorable n'entraîne pas automatiquement la fermeture. Mais si rien n'est fait, il peut y conduire.",
+        ],
+      },
+      {
+        h2: "Quand un établissement peut-il être fermé ?",
+        paragraphs: [
+          "Le Code de la construction et de l'habitation (article L143-3) permet au maire ou au préfet d'ordonner par arrêté la fermeture d'un ERP en infraction avec les règles de sécurité, jusqu'à ce que les travaux de mise en conformité soient faits.",
+        ],
+        bullets: [
+          "L'arrêté est pris après avis de la commission de sécurité.",
+          "Il vient après une mise en demeure restée sans effet : l'exploitant ou le propriétaire avait un délai pour faire les travaux et ne les a pas faits.",
+          "L'arrêté peut fixer les travaux à réaliser et leurs délais (article R143-45).",
+          "Il peut prévoir une astreinte, jusqu'à 500 € par jour de retard si l'établissement ne ferme pas.",
+          "Refuser de fermer malgré une mise en demeure est puni de 10 000 € d'amende.",
+        ],
+      },
+      {
+        h2: "Ce qui pose souvent problème",
+        paragraphs: [
+          "Sur le terrain, les difficultés viennent souvent de choses simples, liées au suivi des équipements :",
+        ],
+        bullets: [
+          "Des vérifications annuelles non faites, ou faites mais non notées dans le registre.",
+          "Des défauts signalés lors d'une vérification, mais jamais corrigés.",
+          "Des blocs de secours qui ne s'allument plus, un extincteur manquant ou hors délai.",
+          "Une porte coupe-feu calée ouverte ou qui ne se referme plus.",
+          "Un désenfumage qui ne s'ouvre pas, une alarme en défaut.",
+        ],
+      },
+      {
+        h2: "Sans maintenance, quels risques ?",
+        paragraphs: [
+          "Le premier risque est simple : le jour d'un départ de feu, un équipement non entretenu peut ne pas fonctionner. Un extincteur vide, une alarme muette ou un couloir sans éclairage de sécurité mettent en danger les personnes présentes.",
+          "Le second est administratif : sans preuve de vérification, la commission peut rendre un avis défavorable, avec à la clé des travaux à faire en urgence, et dans le pire des cas une fermeture.",
+        ],
+      },
+      {
+        h2: "Les équipements à faire vérifier",
+        paragraphs: ["Chaque équipement a ses propres règles. Pour en savoir plus :"],
+        links: [
+          { text: "Extincteurs", href: "/prestations/extincteurs", note: "vérification tous les ans" },
+          { text: "Éclairage de sécurité (BAES)", href: "/prestations/baes" },
+          { text: "Robinets d'incendie armés (RIA)", href: "/prestations/ria" },
+          { text: "Désenfumage", href: "/prestations/desenfumage" },
+          { text: "Portes coupe-feu", href: "/prestations/portes-coupe-feu" },
+          { text: "Centrale d'alarme technique (CATI)", href: "/prestations/centrales-qti" },
+          { text: "Poteaux et bâches incendie", href: "/prestations/hydrants" },
+          { text: "Le registre de sécurité", href: "/guides/registre-de-securite" },
+        ],
+      },
+      {
+        h2: "Comment MISI vous aide",
+        paragraphs: [
+          "Nos 3 techniciens formés et qualifiés vérifient vos équipements, notent chaque vérification dans le registre de sécurité et vous envoient le rapport par e-mail. Si un défaut est relevé, nous vous proposons sa correction sur devis. Vous avez une visite de commission bientôt ? Nous intervenons sous 48 h, partout en France.",
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: "Légifrance, article L143-3 du Code de la construction et de l'habitation (fermeture, astreinte, amende)",
+        url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041566328",
+      },
+      {
+        label: "Légifrance, article R143-45 du Code de la construction et de l'habitation",
+        url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043819041",
+      },
+      {
+        label: "Légifrance, article GE 4 du règlement de sécurité ERP (visites périodiques)",
+        url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029642660",
+      },
+      MS,
+    ],
+  },
 ];
 
 export function getGuide(slug: string) {
@@ -752,6 +864,7 @@ export const generalGuides = guides.filter((g) =>
     "obligations-securite-incendie-erp-entreprise-copropriete",
     "batiment-plusieurs-occupants-copropriete-securite-incendie",
     "registre-de-securite",
+    "commission-de-securite-avis-defavorable-fermeture",
     "prix-et-deroulement-intervention",
   ].includes(g.slug),
 );
