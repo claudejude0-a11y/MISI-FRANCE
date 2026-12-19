@@ -14,7 +14,7 @@ import { generateMetadata as buildMetadata } from "@/utils/seo/generate-page-met
 import { getBreadcrumbStructuredData, getServiceStructuredData } from "@/utils/seo/structured-data";
 
 export const metadata: Metadata = buildMetadata({
-  title: "CATI, centrale d'alarme incendie — Yonne, Île-de-France",
+  title: "Installation et maintenance de CATI — Yonne, IDF | MISI",
   description:
     "CATI radio : installation, programmation et vérification des détecteurs, déclencheurs et sirènes, piles et batteries. Yonne, Île-de-France.",
   url: "/prestations/centrales-qti",
@@ -69,7 +69,7 @@ export default function CatiPage() {
                 <span className="text-white/50">CATI</span>
               </div>
               <Eyebrow className="mb-6">Supervision &amp; Gestion technique</Eyebrow>
-              <AnimatedHeading tag="h1" className="mt-4 mb-1 text-4xl font-extrabold tracking-tight text-white md:text-5xl">CATI</AnimatedHeading>
+              <AnimatedHeading tag="h1" className="mt-4 mb-1 text-4xl font-extrabold tracking-tight text-white md:text-5xl">Installation et maintenance de CATI</AnimatedHeading>
               <p className="-mt-1 mb-4 text-lg text-white/70">Centrale d&apos;Alarme Technique Incendie</p>
               <p className="max-w-[560px] text-lg text-white/60">
                 Pilotez l&apos;ensemble de la sécurité de votre bâtiment depuis un seul point. La CATI centralise en temps réel toutes vos alarmes, vos équipements de protection incendie et vos installations techniques — pour ne jamais rater un signal critique.

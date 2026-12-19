@@ -196,7 +196,7 @@ export const zones: Zone[] = [
     slug: "seine-et-marne-77",
     name: "Seine-et-Marne (77)",
     kind: "department",
-    titleTag: "Sécurité incendie en Seine-et-Marne (77) | MISI",
+    titleTag: "Maintenance sécurité incendie en Seine-et-Marne (77) | MISI",
     metaDescription:
       "Extincteurs, RIA, BAES, désenfumage, poteaux incendie en Seine-et-Marne (77). MISI est basée à Dollot, près du 77. Devis gratuit.",
     label: "Zone d'intervention",
@@ -564,7 +564,7 @@ export const zones: Zone[] = [
     slug: "auxerre",
     name: "Auxerre",
     kind: "city",
-    titleTag: "Sécurité incendie à Auxerre (89) | MISI",
+    titleTag: "Extincteurs et sécurité incendie à Auxerre (89) | MISI",
     metaDescription:
       "Maintenance et installation d'équipements de sécurité incendie à Auxerre : extincteurs, RIA, BAES, désenfumage, alarme. Devis gratuit.",
     label: "Yonne (89)",
@@ -607,7 +607,7 @@ export const zones: Zone[] = [
     slug: "sens",
     name: "Sens",
     kind: "city",
-    titleTag: "Sécurité incendie à Sens (89) | MISI",
+    titleTag: "Extincteurs et sécurité incendie à Sens (89) | MISI",
     metaDescription:
       "MISI, près de Sens : vérification et installation d'extincteurs, BAES, RIA, alarmes et poteaux incendie. Devis gratuit.",
     label: "Yonne (89)",
@@ -660,7 +660,7 @@ export const zones: Zone[] = [
     slug: "joigny",
     name: "Joigny",
     kind: "city",
-    titleTag: "Sécurité incendie à Joigny (89) | MISI",
+    titleTag: "Extincteurs et sécurité incendie à Joigny (89) | MISI",
     metaDescription:
       "Sécurité incendie à Joigny (89) : maintenance et installation d'extincteurs, RIA, BAES, désenfumage, alarme incendie. Devis gratuit.",
     label: "Yonne (89)",
@@ -704,7 +704,7 @@ export const zones: Zone[] = [
     slug: "avallon",
     name: "Avallon",
     kind: "city",
-    titleTag: "Sécurité incendie à Avallon (89) | MISI",
+    titleTag: "Extincteurs et sécurité incendie à Avallon (89) | MISI",
     metaDescription:
       "MISI intervient à Avallon et dans l'Avallonnais : extincteurs, RIA, BAES, désenfumage et alarme incendie. Devis gratuit.",
     label: "Yonne (89)",
@@ -751,7 +751,7 @@ export const zones: Zone[] = [
     slug: "migennes",
     name: "Migennes",
     kind: "city",
-    titleTag: "Sécurité incendie à Migennes (89) | MISI",
+    titleTag: "Extincteurs et sécurité incendie à Migennes (89) | MISI",
     metaDescription:
       "Maintenance et installation d'extincteurs, RIA, BAES, désenfumage et alarme incendie à Migennes, pour ERP et industries. Devis gratuit.",
     label: "Yonne (89)",

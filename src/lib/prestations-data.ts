@@ -64,7 +64,7 @@ export const prestations: Prestation[] = [
     title: "Extincteurs",
     h1: "Vente, installation et vérification d'extincteurs",
     serviceNoun: "la vente, l'installation, la vérification et la maintenance d'extincteurs",
-    titleTag: "Vente et vérification d'extincteurs — Yonne, Île-de-France",
+    titleTag: "Vérification et maintenance d'extincteurs — Yonne, 77 | MISI",
     metaDescription:
       "Vente, pose et vérification annuelle d'extincteurs, recharge à 5 et 15 ans, révision à 10 ans. Yonne, Seine-et-Marne, Île-de-France. Devis gratuit.",
     label: "Premier secours",
@@ -167,7 +167,7 @@ export const prestations: Prestation[] = [
     title: "RIA — Robinets d'Incendie Armés",
     h1: "Installation et entretien des RIA incendie",
     serviceNoun: "l'installation et l'entretien des RIA (robinets d'incendie armés)",
-    titleTag: "RIA, robinets d'incendie armés — Yonne, Île-de-France | MISI",
+    titleTag: "Maintenance RIA, robinets d'incendie armés — Yonne, IDF | MISI",
     metaDescription:
       "Vérification des RIA selon la NF EN 671-3 : contrôles trimestriels, essai annuel de pression, joints à 5 ans, surpresseur. Yonne, Île-de-France.",
     label: "Eau sous pression",
@@ -223,7 +223,7 @@ export const prestations: Prestation[] = [
     title: "BAES — Blocs d'éclairage de sécurité",
     h1: "Vérification et remplacement des BAES",
     serviceNoun: "la vérification et le remplacement des BAES (blocs d'éclairage de sécurité)",
-    titleTag: "BAES, éclairage de sécurité — Yonne, Île-de-France | MISI",
+    titleTag: "Contrôle et maintenance BAES — Yonne, Île-de-France | MISI",
     metaDescription:
       "Vérification annuelle des BAES : coupure secteur, autonomie d'une heure, batteries, pictogrammes, registre. Yonne, Seine-et-Marne, Île-de-France.",
     label: "Éclairage de sécurité",
@@ -430,7 +430,7 @@ export const prestations: Prestation[] = [
     title: "Désenfumage",
     h1: "Vérification et entretien du désenfumage",
     serviceNoun: "la vérification et l'entretien des installations de désenfumage",
-    titleTag: "Maintenance du désenfumage — Yonne, Île-de-France | MISI",
+    titleTag: "Vérification du désenfumage — Yonne, Île-de-France | MISI",
     metaDescription:
       "Vérification annuelle du désenfumage et des exutoires : commandes mécaniques, pneumatiques et électriques. Yonne, Seine-et-Marne, Île-de-France.",
     label: "Désenfumage",
