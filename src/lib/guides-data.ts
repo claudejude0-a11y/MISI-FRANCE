@@ -837,6 +837,97 @@ export const guides: Guide[] = [
       MS,
     ],
   },
+  {
+    slug: "icpe-inspection-dreal-securite-incendie",
+    title: "Site classé ICPE : que contrôle la DREAL, et que risquez-vous ?",
+    titleTag: "ICPE et inspection DREAL : sécurité incendie, sanctions | MISI",
+    description:
+      "Installations classées (ICPE) : rôle de la DREAL, contrôles périodiques, mise en demeure et sanctions. Et pourquoi vos équipements incendie doivent être suivis.",
+    answer:
+      "Une ICPE (installation classée pour la protection de l'environnement) est surveillée par l'inspection des installations classées, assurée le plus souvent par la DREAL. En cas d'écart, le préfet peut mettre l'exploitant en demeure, puis suspendre l'activité ou prononcer une amende allant jusqu'à 45 000 €.",
+    alsoFor: ["extincteurs", "ria", "desenfumage", "hydrants"],
+    related: ["commission-de-securite-avis-defavorable-fermeture", "registre-de-securite", "poteau-bache-incendie-prive-controle"],
+    datePublished: "2026-12-19",
+    dateModified: "2026-12-19",
+    sections: [
+      {
+        h2: "ICPE, DREAL : de quoi parle-t-on ?",
+        paragraphs: [
+          "Une ICPE est une activité qui peut présenter des risques pour son voisinage ou pour l'environnement : entrepôt, atelier, stockage de produits, chaufferie importante, station-service… Selon son importance, elle relève de la déclaration, de l'enregistrement ou de l'autorisation.",
+          "La DREAL (direction régionale de l'environnement, de l'aménagement et du logement) est le service de l'État dont les inspecteurs contrôlent la plupart de ces installations, pour le compte du préfet. Ce n'est pas la commission de sécurité : celle-ci s'occupe des établissements qui reçoivent du public. Un même site peut avoir affaire aux deux.",
+        ],
+      },
+      {
+        h2: "Les contrôles",
+        bullets: [
+          "Installations soumises à autorisation ou à enregistrement : visites de l'inspection des installations classées, annoncées ou non.",
+          "Certaines installations soumises à déclaration (« DC ») : contrôle périodique par un organisme agréé, au plus tard tous les 5 ans (10 ans avec une certification ISO 14001).",
+          "Après un contrôle périodique, les non-conformités majeures doivent être traitées : l'exploitant envoie un échéancier de corrections dans les 3 mois.",
+          "Les 2 derniers rapports de contrôle sont à garder et à présenter à l'inspection si elle les demande.",
+        ],
+      },
+      {
+        h2: "Et la sécurité incendie dans tout ça ?",
+        paragraphs: [
+          "Les arrêtés qui encadrent les installations classées imposent souvent des moyens de lutte contre l'incendie adaptés au risque : extincteurs, RIA, poteaux ou réserves d'eau, désenfumage, détection ou alarme. Ils demandent aussi que ces équipements soient entretenus et vérifiés régulièrement, avec une trace écrite.",
+          "Lors d'une inspection, ce sont souvent ces preuves qui sont demandées : rapports de vérification, dates, défauts relevés et corrigés. Les prescriptions exactes dépendent de votre activité et de l'arrêté qui s'applique à votre site.",
+        ],
+      },
+      {
+        h2: "Que se passe-t-il en cas d'écart ?",
+        paragraphs: [
+          "Le Code de l'environnement (article L171-8) prévoit une procédure en deux temps. D'abord, le préfet met l'exploitant en demeure de se mettre en règle dans un délai donné. Si rien n'est fait à la fin du délai, il peut :",
+        ],
+        bullets: [
+          "obliger l'exploitant à consigner une somme correspondant au montant des travaux à réaliser ;",
+          "faire réaliser les travaux d'office, aux frais de l'exploitant ;",
+          "suspendre le fonctionnement de l'installation jusqu'à la mise en conformité ;",
+          "prononcer une amende jusqu'à 45 000 € et une astreinte jusqu'à 4 500 € par jour.",
+        ],
+      },
+      {
+        h2: "Ce qui pose souvent problème",
+        bullets: [
+          "Des équipements incendie présents mais jamais vérifiés, ou des vérifications sans rapport écrit.",
+          "Des défauts relevés lors d'un contrôle et restés sans suite.",
+          "Un poteau ou une réserve d'eau incendie dont le débit n'a pas été contrôlé.",
+          "Des extincteurs qui ne correspondent plus aux produits stockés, après un changement d'activité.",
+        ],
+      },
+      {
+        h2: "Les équipements que nous vérifions",
+        paragraphs: ["Pour en savoir plus sur chaque équipement :"],
+        links: [
+          { text: "Extincteurs", href: "/prestations/extincteurs" },
+          { text: "Robinets d'incendie armés (RIA)", href: "/prestations/ria" },
+          { text: "Poteaux et bâches incendie", href: "/prestations/hydrants" },
+          { text: "Désenfumage", href: "/prestations/desenfumage" },
+          { text: "Éclairage de sécurité (BAES)", href: "/prestations/baes" },
+          { text: "Centrale d'alarme technique (CATI)", href: "/prestations/centrales-qti" },
+        ],
+      },
+      {
+        h2: "Comment MISI vous aide",
+        paragraphs: [
+          "Nous ne remplaçons ni l'inspection, ni l'organisme agréé : nous nous occupons de vos équipements de sécurité incendie. Nos 3 techniciens formés et qualifiés les vérifient, vous remettent un rapport écrit et vous proposent la correction des défauts sur devis. Vous avez ainsi les preuves à présenter le jour d'une inspection. Intervention sous 48 h, partout en France.",
+        ],
+      },
+    ],
+    sources: [
+      {
+        label: "Légifrance, article L171-8 du Code de l'environnement (mise en demeure et sanctions)",
+        url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048248715",
+      },
+      {
+        label: "Service-public.fr, Installations classées pour la protection de l'environnement (ICPE)",
+        url: "https://entreprendre.service-public.fr/vosdroits/F33414",
+      },
+      {
+        label: "Ministère de la Transition écologique, Tout savoir sur les ICPE",
+        url: "https://www.ecologie.gouv.fr/politiques-publiques/installations-classees-protection-lenvironnement",
+      },
+    ],
+  },
 ];
 
 export function getGuide(slug: string) {
